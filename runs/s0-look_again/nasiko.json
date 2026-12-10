@@ -1,0 +1,239 @@
+{
+ "server": "self-hosted",
+ "agent": "look-again",
+ "runs": {
+  "s0-look_again-121058": {
+   "instance": "s0-look_again-121058",
+   "trace_id": "b7b1de5169de56db92d4f0f520c725d8",
+   "http_status": 200,
+   "spans": 3395,
+   "error_spans": 38,
+   "error_examples": [
+    {
+     "name": "retry read_offer:approval line 122",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 121",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 128",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 125",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 148",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 138",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 144",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 146",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 132",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 134",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "worker boot 1 (a6175d63) killed",
+     "reason": "worker killed (SIGKILL)"
+    },
+    {
+     "name": "retry read_offer:approval line 142",
+     "reason": "RATE_LIMIT"
+    }
+   ],
+   "boots": [
+    "worker boot 1 (a6175d63) killed",
+    "worker boot 2 (2abdd45d)"
+   ],
+   "span_names": {
+    "relate save_offer": 335,
+    "rules check": 326,
+    "relate save_decision": 324,
+    "tool read_offer:approval": 198,
+    "rules note": 168,
+    "relate order_get": 163,
+    "relate approval_and_budget": 163,
+    "step submit_order": 162,
+    "tool submit_order": 162,
+    "relate order_begin": 162,
+    "step read_offer:pre_order": 161,
+    "tool read_offer:pre_order": 161,
+    "kept read_offer:approval": 161,
+    "relate order_complete": 161,
+    "step read_offer:approval": 161,
+    "kept read_offer:pre_order": 123,
+    "kept place_order": 122,
+    "retry read_offer:approval": 37,
+    "request": 17,
+    "step read_offer:compare": 12,
+    "tool read_offer:compare": 12,
+    "gen_ai.chat": 12,
+    "agent Line matcher": 9,
+    "relate ask_create": 7,
+    "version retry-safe-reads": 6
+   },
+   "tokens": {
+    "input": 16116,
+    "output": 17178
+   },
+   "models": [
+    "gemini-4-hydrogen"
+   ],
+   "latency_ms": 238283.0,
+   "session": "s0-look_again-121058",
+   "nasiko_recorded": {
+    "router": {
+     "all": {
+      "calls": 12,
+      "input_tokens": 16116,
+      "output_tokens": 17178,
+      "cost_usd": 0.153015,
+      "unpriced_calls": 0
+     },
+     "before_kill": {
+      "calls": 9,
+      "input_tokens": 12748,
+      "output_tokens": 13284,
+      "cost_usd": 0.118757,
+      "unpriced_calls": 0
+     },
+     "after_kill": {
+      "calls": 3,
+      "input_tokens": 3368,
+      "output_tokens": 3894,
+      "cost_usd": 0.034258,
+      "unpriced_calls": 0
+     },
+     "by_boot": {
+      "a6175d63": {
+       "calls": 9,
+       "input_tokens": 12748,
+       "output_tokens": 13284,
+       "cost_usd": 0.118757,
+       "unpriced_calls": 0
+      },
+      "2abdd45d": {
+       "calls": 3,
+       "input_tokens": 3368,
+       "output_tokens": 3894,
+       "cost_usd": 0.034258,
+       "unpriced_calls": 0
+      }
+     },
+     "models": [
+      "look-again-fal-converter/gemini-4-hydrogen"
+     ],
+     "window": [
+      1796847069.512,
+      1796847258.246
+     ],
+     "by_agent": {
+      "Card writer": {
+       "all": {
+        "calls": 3,
+        "input_tokens": 3368,
+        "output_tokens": 3894,
+        "cost_usd": 0.034258,
+        "unpriced_calls": 0
+       },
+       "before_kill": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0,
+        "unpriced_calls": 0
+       },
+       "after_kill": {
+        "calls": 3,
+        "input_tokens": 3368,
+        "output_tokens": 3894,
+        "cost_usd": 0.034258,
+        "unpriced_calls": 0
+       },
+       "by_boot": {
+        "2abdd45d": {
+         "calls": 3,
+         "input_tokens": 3368,
+         "output_tokens": 3894,
+         "cost_usd": 0.034258,
+         "unpriced_calls": 0
+        }
+       }
+      },
+      "Line matcher": {
+       "all": {
+        "calls": 9,
+        "input_tokens": 12748,
+        "output_tokens": 13284,
+        "cost_usd": 0.118757,
+        "unpriced_calls": 0
+       },
+       "before_kill": {
+        "calls": 9,
+        "input_tokens": 12748,
+        "output_tokens": 13284,
+        "cost_usd": 0.118757,
+        "unpriced_calls": 0
+       },
+       "after_kill": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0,
+        "unpriced_calls": 0
+       },
+       "by_boot": {
+        "a6175d63": {
+         "calls": 9,
+         "input_tokens": 12748,
+         "output_tokens": 13284,
+         "cost_usd": 0.118757,
+         "unpriced_calls": 0
+        }
+       }
+      }
+     }
+    },
+    "gateway_requests": {
+     "all": 5,
+     "before_kill": 0,
+     "after_kill": 5,
+     "by_boot": {
+      "2abdd45d": 5
+     }
+    },
+    "server_requests": {
+     "POST /v1/chat/completions": 12,
+     "POST /api/mcp": 5
+    }
+   }
+  }
+ },
+ "router_cost": {
+  "agent_cost_usd": 0.153015,
+  "estimated_usd": 0.153015,
+  "unpriced_calls": 0,
+  "operations": 12,
+  "cost_estimated": true
+ },
+ "kills": [
+  1796847188.182333
+ ]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See exactly where an e-bike purchasing agent crashed, how it recovered, and what the recorded run proves.">
+  <title>Look Again — Run, break, recover</title>
+  <link rel="stylesheet" href="recovery.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><span aria-hidden="true" class="brand-dot"></span>Look Again</a>
+    <nav aria-label="Demo links">
+      <a href="watch.html">Watch video</a>
+      <a class="live-link" href="live.html">Live Demo <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <article id="stage" class="stage" aria-labelledby="scene-title">
+      <div class="stage-top">
+        <ol class="phases" aria-label="Demo phases">
+          <li>Run</li><li>Break</li><li>Recover</li>
+        </ol>
+        <span class="recorded"><span class="capture-brand">Look Again · </span>Recorded simulation</span>
+      </div>
+      <div class="scene" id="scene" aria-live="polite">
+        <h1 id="scene-title">Loading recorded run…</h1>
+      </div>
+    </article>
+    <div class="controls" aria-label="Presentation controls">
+      <button id="back" aria-label="Previous scene">←</button>
+      <button id="play">Play</button>
+      <button id="next" aria-label="Next scene">→</button>
+      <span id="counter" class="counter" aria-live="off"></span>
+    </div>
+  </main>
+  <noscript>Turn on JavaScript to step through the recorded run, or use the Watch video link.</noscript>
+  <script type="module" src="recovery.js"></script>
+</body>
+</html>

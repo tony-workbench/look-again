@@ -1,0 +1,5195 @@
+{
+ "execution": {
+  "workflowId": "break-07-002544",
+  "appId": "look-again",
+  "name": "purchase_run",
+  "status": "completed",
+  "createdAt": "2026-12-09T08:25:45.563876314Z",
+  "startAt": "2026-12-09T08:25:45.570019272Z",
+  "endAt": "2026-12-09T08:29:04.181743214Z",
+  "executionTimeMs": 198612
+ },
+ "event_count": 1400,
+ "history": [
+  {
+   "date": "2026-12-09T08:29:04.181743214Z",
+   "type": "ExecutionCompleted",
+   "name": "purchase_run"
+  },
+  {
+   "date": "2026-12-09T08:29:04.001918195Z",
+   "type": "TaskCompleted",
+   "name": "finish"
+  },
+  {
+   "date": "2026-12-09T08:29:03.82234495Z",
+   "type": "TaskScheduled",
+   "name": "finish"
+  },
+  {
+   "date": "2026-12-09T08:29:03.618946199Z",
+   "type": "ChildWorkflowInstanceCompleted",
+   "name": "clear_to_build"
+  },
+  {
+   "date": "2026-12-09T08:28:35.858206722Z",
+   "type": "ChildWorkflowInstanceCreated",
+   "name": "clear_to_build"
+  },
+  {
+   "date": "2026-12-09T08:28:35.651330182Z",
+   "type": "TaskCompleted",
+   "name": "reconcile"
+  },
+  {
+   "date": "2026-12-09T08:28:33.622282295Z",
+   "type": "TaskScheduled",
+   "name": "reconcile"
+  },
+  {
+   "date": "2026-12-09T08:28:33.43284628Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:33.190344318Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:33.001292234Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:32.812573162Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:32.610695628Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:32.350509976Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:32.151215101Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:31.900809216Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:31.721045166Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:31.509991728Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:31.324557462Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:31.14061083Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:30.954292187Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:30.702179637Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:30.500108432Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:30.292098479Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:30.094030604Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:29.850969626Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:29.653357486Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:29.451449291Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:29.261877402Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:29.024215938Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:28.786088578Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:28.583513378Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:28.394973189Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:28.16071521Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:27.9722204Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:27.766453304Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:27.577341421Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:27.334420894Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:27.150214908Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:26.951878222Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:26.767949208Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:26.521004569Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:26.33243872Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:26.138087594Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:25.961303106Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:25.75022492Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:25.571032093Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:25.363722115Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:25.166220656Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:24.90946017Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:24.702938559Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:24.492041134Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:24.302475876Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:24.061147422Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:23.869832679Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:23.662475203Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:23.463345589Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:23.210441984Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:23.024056062Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:22.822997134Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:22.628337375Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:22.381512067Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:22.175643253Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:21.981342687Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:21.800264726Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:21.582737199Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:21.409579499Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:21.201040452Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:21.013155238Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:20.765573454Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:20.568238895Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:20.383406625Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:20.208156589Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:19.991893221Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:19.976637371Z",
+   "type": "ChildWorkflowInstanceCompleted",
+   "name": "ask_line"
+  },
+  {
+   "date": "2026-12-09T08:28:19.808405962Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:19.623958254Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:19.433133987Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:19.213353091Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:19.014843303Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:18.822107741Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:18.618980206Z",
+   "type": "ExecutionResumed",
+   "name": null
+  },
+  {
+   "date": "2026-12-09T08:28:16.400421342Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:12.473934444Z",
+   "type": "ExecutionSuspended",
+   "name": null
+  },
+  {
+   "date": "2026-12-09T08:28:10.572473184Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:10.370439462Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:10.182011848Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:10.001231114Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:09.763653073Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:09.561000728Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:09.354472711Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:09.164109142Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:08.954933995Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:08.772156685Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:08.590531813Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:08.382007662Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:08.150322118Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:07.943310299Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:07.74166278Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:07.542385311Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:07.290987163Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:07.092150168Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:06.891574948Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:06.707497787Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:06.450818638Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:06.252568238Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:06.058286987Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:05.869810092Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:05.623719506Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:05.426749864Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:05.227058612Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:05.04275408Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:04.796887246Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:04.608067248Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:04.428084599Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:04.239266761Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:04.008439125Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:03.819740978Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:03.621448737Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:03.438958009Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:03.228226069Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:03.048265751Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:02.869142479Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:02.689261091Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:02.43737848Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:02.264242775Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:02.031088831Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:01.854872162Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:01.630740198Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:01.442027281Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:01.230522606Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:01.230515016Z",
+   "type": "ChildWorkflowInstanceCreated",
+   "name": "ask_line"
+  },
+  {
+   "date": "2026-12-09T08:28:01.019398804Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:00.81310517Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:28:00.622948353Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:00.385163613Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:28:00.192051053Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:59.981106784Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:59.761045133Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:59.509833488Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:59.313844285Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:59.102894516Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:58.909675405Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:58.683748477Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:58.482717175Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:58.282943343Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:58.100341975Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:57.871487485Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:57.691908521Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:57.114367973Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:56.920544527Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:56.673798088Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:56.470211256Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:56.270399903Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:56.08325302Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:55.835027727Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:55.640528286Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:55.444481583Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:55.250637037Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:55.021882409Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:54.824323373Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:54.613282254Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:53.491900682Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:51.783349691Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:51.608532523Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:51.401307623Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:51.212784208Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:50.968182095Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:50.777273953Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:50.565637107Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:50.37675152Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:50.130871497Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:49.937197362Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:49.732195738Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:49.552253402Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:49.301295169Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:49.10070626Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:48.903254526Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:48.714532241Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:48.462554629Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:48.274040515Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:48.07135126Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:47.891851956Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:47.663023656Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:47.433177859Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:47.222030798Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:47.028331223Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:46.777121127Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:46.582372034Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:46.391219679Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:46.210626868Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:45.996243101Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:45.811050023Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:45.604732479Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:45.416188215Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:45.168414566Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:44.97461585Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:44.76855354Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:44.583409763Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:44.307454887Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:44.109955503Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:43.902927565Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:43.71407721Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:43.462944987Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:43.25105076Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:43.040200663Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:42.859859923Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:42.619115872Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:42.406341359Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:42.103345742Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:41.923081263Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:41.692206779Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:41.503390733Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:41.303528722Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:41.110010488Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:40.871783157Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:40.682964862Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:40.495006983Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:40.310066307Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:40.066348373Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:39.878468365Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:39.662356835Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:39.473788891Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:39.232127714Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:39.023983156Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:38.818108139Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:38.619291114Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:38.36152675Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:38.172539613Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:37.961812276Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:37.7820243Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:37.523568792Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:37.324485405Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:37.053721439Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:36.865042555Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:36.613704421Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:36.421897512Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:36.219358399Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:36.021907245Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:35.793051407Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:35.6000488Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:35.392779669Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:35.20094518Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:34.983501741Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:34.80418499Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:34.60217735Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:34.409639805Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:34.162977339Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:33.96993003Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:33.774463631Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:33.590604076Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:33.357249093Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:33.168693138Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:32.97057364Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:32.77720496Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:32.542582954Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:32.345385505Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:32.121190383Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:31.941624629Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:31.68961836Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:31.492055776Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:31.283293164Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:31.091756347Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:30.85395508Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:30.665298505Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:30.478347033Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:30.286781767Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:30.033134725Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:29.844801282Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:29.632933288Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:29.453171682Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:29.232595218Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:29.050948148Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:28.853246944Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:28.673769212Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:28.423971321Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:28.239920095Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:28.032791618Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:27.833114338Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:27.590756116Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:27.392952871Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:27.161193602Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:26.972580819Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:26.730431197Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:26.541531003Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:26.325554267Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:25.914771167Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:25.622339784Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:25.423905195Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:25.210170956Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:25.022148737Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:24.801663275Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:24.613087693Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:24.409483984Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:24.21191304Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:23.972559931Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:23.792248544Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:23.603888443Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:23.428815696Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:23.172846966Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:22.983470518Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:22.781617922Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:22.597781277Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:22.341149511Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:22.141190991Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:21.952000164Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:21.76335781Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:21.523782501Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:21.333354502Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:21.120977914Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:20.932115959Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:20.701926452Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:20.513290649Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:20.303184328Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:20.109963451Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:19.871580789Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:19.682951356Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:19.4786497Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:19.280293682Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:19.023024412Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:18.83957839Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:18.651283428Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:18.461712579Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:18.233092524Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:18.051295495Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:17.853835933Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:17.674139548Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:17.422094472Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:17.223062286Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:16.991805021Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:16.810856167Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:16.563740967Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:16.370109836Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:16.15169923Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:15.964033976Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:15.733562456Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:15.541194623Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:15.334097177Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:15.146778434Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:14.894145551Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:14.701121424Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:14.493946275Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:14.300743767Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:14.060835313Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:13.8645065Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:13.671769606Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:13.492217904Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:13.26254328Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:13.075898933Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:12.862277444Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:12.673813857Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:12.455206315Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:12.274165995Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:12.080596358Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:11.894102307Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:11.651195345Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:11.390644346Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:11.200604028Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:11.021061999Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:10.770338558Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:10.582045143Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:10.370044003Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:10.181734976Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:09.932672427Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:09.743456875Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:09.541338462Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:09.360844756Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:09.12103845Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:08.932178118Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:08.726706509Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:08.532089585Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:08.280116403Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:08.093663681Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:07.900700909Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:07.712077291Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:07.469752364Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:07.271579912Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:07.062940028Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:06.880180534Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:06.663411238Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:06.483565017Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:06.27204Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:06.083321442Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:05.823847803Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:05.639850909Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:05.437947327Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:05.258291199Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:05.002253865Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:04.808777809Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:04.606001431Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:04.421949689Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:04.193712442Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:04.018019803Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:03.801595429Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:03.622156283Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:03.370833017Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:03.195040387Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:02.99360171Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:02.800020773Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:02.58380558Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:02.390728796Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:02.191718306Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:02.003941806Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:01.75270722Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:01.573040171Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:01.370288513Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:01.194994547Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:00.97299887Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:00.792700486Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:00.590778525Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:27:00.402303017Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:27:00.151184572Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:59.954664412Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:59.75139407Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:59.563483436Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:59.310809519Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:59.123515713Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:58.912037836Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:58.723484359Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:58.480488226Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:58.291783258Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:58.083165924Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:57.892286187Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:57.65364742Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:57.478703927Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:57.266763827Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:57.083099259Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:56.849150447Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:56.669879942Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:56.462458774Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:56.27843979Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:56.039948862Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:55.863309526Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:55.670487404Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:55.493723156Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:55.273862603Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:55.094258734Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:54.884139355Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:54.693918124Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:54.441145665Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:54.252459934Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:54.043150652Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:53.854626873Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:53.593023996Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:53.413114054Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:53.223940299Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:53.039671633Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:52.793331103Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:52.591095656Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:52.387699793Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:52.181686737Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:51.941566585Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:51.751565354Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:51.545021816Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:51.360323657Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:51.143418315Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:50.963827346Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:50.752109237Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:50.550391294Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:50.301266013Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:50.122986464Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:49.896307008Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:49.725675938Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:49.519288359Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:49.342522462Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:49.130309748Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:48.946261574Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:48.694035368Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:48.510043745Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:48.309072298Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:48.127667655Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:47.881048773Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:47.692326742Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:47.489645562Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:47.274034552Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:47.01326038Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:46.820057096Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:46.622535356Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:46.44207955Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:46.213304277Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:46.03011292Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:45.810754409Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:45.622228859Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:45.400694424Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:45.212327216Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:45.001347823Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:44.799325838Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:44.543514634Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:44.363742573Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:44.172490802Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:43.991394541Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:43.781767869Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:43.59714825Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:43.410483245Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:43.224678997Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:42.972464651Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:42.794430944Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:42.586525234Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:42.401642323Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:41.772471871Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:41.58380217Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:41.390871056Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:41.210499491Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:40.959173872Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:40.761585323Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:40.55978094Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:40.3704816Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:40.123584502Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:39.931964995Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:39.742106953Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:39.553266898Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:39.302956692Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:39.114379209Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:38.902563416Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:38.723249544Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:38.51139048Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:38.320538519Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:38.134374933Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:37.950292877Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:37.70260399Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:37.513995089Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:37.280731316Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:37.101059442Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:36.853232377Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:36.663529565Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:36.461319414Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:36.274389904Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:36.031312465Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:35.844130935Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:35.633335147Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:35.453614762Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:35.21517157Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:35.031077862Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:34.814916744Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:34.630744916Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:34.392942868Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:34.210295592Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:34.021998679Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:33.831726365Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:33.589644372Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:33.354420405Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:33.151904884Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:32.97219015Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:32.763445978Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:32.583099801Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:32.380485268Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:32.19256614Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:31.923345347Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:31.734130638Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:31.532077861Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:31.352467487Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:31.101036562Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:30.911831354Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:30.700677626Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:30.524252397Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:30.282758262Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:30.085234637Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:29.859986278Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:29.671593456Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:29.423900411Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:29.240937153Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:29.033290701Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:28.850641625Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:28.616210724Z",
+   "type": "TimerFired",
+   "name": null
+  },
+  {
+   "date": "2026-12-09T08:26:28.612964738Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:28.432557848Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:28.222393305Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:28.032999157Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:27.777223209Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:27.574002041Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:27.374780156Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:27.023806184Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:27.023014608Z",
+   "type": "TimerFired",
+   "name": null
+  },
+  {
+   "date": "2026-12-09T08:26:26.810361076Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:26.623598196Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:26.41791982Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:26.232329911Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:25.984171012Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:25.790117227Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:25.574826135Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:25.381638795Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:25.142330656Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:24.961303491Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:24.750491265Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:24.560943705Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:24.314296288Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:24.123202093Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:23.914632712Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:23.720810646Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:23.473918066Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:23.290059718Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:23.084886395Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:22.905321041Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:22.68033494Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:22.498452379Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:22.253814687Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:22.060122112Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:21.83093271Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:21.651711409Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:21.464428073Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:21.279841871Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:21.050915031Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:20.871242546Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:20.670213083Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:20.493429122Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:20.244491485Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:20.06473199Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:19.853892781Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:19.663780215Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:19.414090842Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:19.230026863Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:19.024568757Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:18.840129675Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:18.593229994Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:18.408943054Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:18.195348261Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:18.011032902Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:17.764215662Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:17.589274034Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:17.386583779Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:17.215218678Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:16.98641547Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:16.80612485Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:16.608374694Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:16.433543455Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:16.201676413Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:16.030862759Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:15.844660722Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:15.674005027Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:15.446607599Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:15.262805683Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:15.063556745Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:14.881146909Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:14.622143623Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:14.428445887Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:14.213081854Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:14.023637164Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:13.770063352Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:13.590543668Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:13.386336701Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:13.200705918Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:12.981550065Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:12.80053202Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:12.594305377Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:12.40400841Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:12.15329138Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:11.970012775Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:11.772523733Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:11.592332283Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:11.381025571Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:11.190448819Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:10.993066167Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:10.813446083Z",
+   "type": "TaskCompleted",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:10.554635349Z",
+   "type": "TaskScheduled",
+   "name": "place_order"
+  },
+  {
+   "date": "2026-12-09T08:26:10.370658251Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:10.186616Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:26:10.00101348Z",
+   "type": "TaskCompleted",
+   "name": "record_receipts"
+  },
+  {
+   "date": "2026-12-09T08:26:09.733071845Z",
+   "type": "TaskScheduled",
+   "name": "record_receipts"
+  },
+  {
+   "date": "2026-12-09T08:26:09.53024822Z",
+   "type": "EventRaised",
+   "name": "director_approval"
+  },
+  {
+   "date": "2026-12-09T08:26:08.763721766Z",
+   "type": "TimerCreated",
+   "name": null
+  },
+  {
+   "date": "2026-12-09T08:26:08.763719816Z",
+   "type": "TimerCreated",
+   "name": null
+  },
+  {
+   "date": "2026-12-09T08:26:08.512438361Z",
+   "type": "TaskCompleted",
+   "name": "request_approval"
+  },
+  {
+   "date": "2026-12-09T08:26:08.323565595Z",
+   "type": "TaskScheduled",
+   "name": "request_approval"
+  },
+  {
+   "date": "2026-12-09T08:26:08.127623291Z",
+   "type": "EventRaised",
+   "name": "po_approval"
+  },
+  {
+   "date": "2026-12-09T08:26:07.211295312Z",
+   "type": "TimerCreated",
+   "name": null
+  },
+  {
+   "date": "2026-12-09T08:26:07.211292892Z",
+   "type": "TimerCreated",
+   "name": null
+  },
+  {
+   "date": "2026-12-09T08:26:07.021836302Z",
+   "type": "TaskCompleted",
+   "name": "request_approval"
+  },
+  {
+   "date": "2026-12-09T08:26:06.820065306Z",
+   "type": "TaskScheduled",
+   "name": "request_approval"
+  },
+  {
+   "date": "2026-12-09T08:26:06.464575469Z",
+   "type": "TaskCompleted",
+   "name": "approval_package"
+  },
+  {
+   "date": "2026-12-09T08:26:06.05888871Z",
+   "type": "TaskScheduled",
+   "name": "approval_package"
+  },
+  {
+   "date": "2026-12-09T08:26:05.844591895Z",
+   "type": "TaskCompleted",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:26:05.68285677Z",
+   "type": "TaskCompleted",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:26:04.351826142Z",
+   "type": "TaskCompleted",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:26:04.001772487Z",
+   "type": "TaskCompleted",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:26:03.44427476Z",
+   "type": "TaskCompleted",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:26:02.943290186Z",
+   "type": "TaskCompleted",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:26:02.573599618Z",
+   "type": "TaskCompleted",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:26:01.967363462Z",
+   "type": "TaskCompleted",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:26:01.691576657Z",
+   "type": "TaskCompleted",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:25:55.002211963Z",
+   "type": "TaskScheduled",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:25:55.002211813Z",
+   "type": "TaskScheduled",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:25:55.002211653Z",
+   "type": "TaskScheduled",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:25:55.002211353Z",
+   "type": "TaskScheduled",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:25:55.002211023Z",
+   "type": "TaskScheduled",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:25:55.002210653Z",
+   "type": "TaskScheduled",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:25:55.002209773Z",
+   "type": "TaskScheduled",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:25:55.002209323Z",
+   "type": "TaskScheduled",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:25:55.002206883Z",
+   "type": "TaskScheduled",
+   "name": "match_batch"
+  },
+  {
+   "date": "2026-12-09T08:25:54.633648303Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.633646703Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.633645063Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.62034496Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.620207349Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.620206489Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.620121888Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.620118008Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.620114388Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.620055348Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.620054108Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.620047948Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440163752Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440163492Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440163252Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440162812Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440162662Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440162512Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440162312Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440162052Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440161892Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440161312Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440160852Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.440157712Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.201288584Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.201275774Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.201251694Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.201241974Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.188274632Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.183708157Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.183688047Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.183647366Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.183610386Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.183606276Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:54.183605126Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.991801837Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.991781367Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.991776817Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.991775837Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.991764427Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.970238821Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.970223471Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.97020823Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.960846167Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.960821107Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.960783377Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.960779207Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.960778237Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.960773557Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.794885499Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.741190761Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.741178921Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.74116854Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.74116591Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.732427192Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.732412002Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.732395652Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.732390052Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.732367551Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.732356711Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.732351311Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.732332411Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.732331401Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.613366381Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:53.550519021Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.292127175Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.292110595Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.292088335Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.292086525Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.140748021Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.132011852Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.132008962Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.132007782Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.132006682Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.132005262Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.100539315Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.100535765Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.100534905Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.100533185Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.082889318Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.082886028Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.082845157Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:49.082843237Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.929946693Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.929945913Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.929944333Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.912784039Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.912782579Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.912781029Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.903005732Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.902974102Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.902953332Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.902937842Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.873350831Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.873349411Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.873348041Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.873346871Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.732424027Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.732405297Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.732404277Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.718664009Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.709779931Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.709773881Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.701018413Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.701017583Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.701016343Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.701015343Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.669846169Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.669800329Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.669786509Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.669785429Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.537840167Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.537839227Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.529028118Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.528988318Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.528914997Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.519758205Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.50232475Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.50228695Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.502244039Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.502242289Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.474997816Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.467719099Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.467656898Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.467655828Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.359964536Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.350904415Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.324044015Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.324022495Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.324019124Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.324018224Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.301658189Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.301656399Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.301598979Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.301575018Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.261496477Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.261426037Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.261394856Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.261393226Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.187301595Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.17267401Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.132366797Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.10978873Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.10978676Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.1097806Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.101282684Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.101274343Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.101272863Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.101271873Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.060210723Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.060152352Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.060151192Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.060146442Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:48.001390143Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.992703905Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.952261208Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.916259946Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.916217395Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.907167446Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.891845127Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.891841717Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.891823397Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.891788617Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.884653501Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.867085813Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.867085413Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.867084483Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.821809188Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.812881618Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.781508704Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.723078776Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.696244297Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.696213287Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.687525619Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.682867952Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.682843622Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.682838772Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.682822482Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.674160934Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.674154084Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.674153364Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.63778872Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.632913382Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.601501896Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:47.543074639Z",
+   "type": "TaskCompleted",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761369777Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761369637Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761369497Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761369337Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761369167Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761369007Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761368867Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761368727Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761368567Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761368427Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761368277Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761368137Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761367997Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761367837Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761367697Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761367557Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761367407Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761366117Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761365977Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761365817Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761365677Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761365537Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761365387Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761365227Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761365067Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761364927Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761364767Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761364637Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761364497Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761364317Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761364177Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761364037Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761363887Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761363747Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761363607Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761363467Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761363277Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761363137Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761362997Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761362857Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761362707Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761362547Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761362407Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761362257Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761362117Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761361967Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761361817Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761361657Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761361497Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761361337Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761361187Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761361047Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761360887Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761360747Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761360607Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761360457Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761360317Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761360147Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761360007Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761359747Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761359497Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761358957Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761358817Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761358657Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761358517Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761358367Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761358227Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761357157Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761356947Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761356777Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761356637Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761356497Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761356287Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761356147Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761355987Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761354907Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761354767Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761354627Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761354377Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761354027Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761353027Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761352767Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761352527Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761352377Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761352237Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761351957Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761351147Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761350787Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761350447Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761350307Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761350157Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761349987Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761349847Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761349687Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761349547Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761349387Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761349027Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761348877Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761348737Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761348577Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761348377Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761348237Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761348097Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761347947Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761347797Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761347657Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761347497Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761347347Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761347197Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761347027Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761346867Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761346707Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761346537Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761346407Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761346267Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761346107Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761345917Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761345767Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761345627Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761345477Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761345237Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761345067Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761344277Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761343337Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761343197Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761343047Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761342907Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761342767Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761342447Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761342307Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761342157Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761342017Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761341877Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761341737Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761341577Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761341267Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761341127Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761340987Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761340847Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761340697Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761340557Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761340387Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761338457Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761338317Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761338137Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761337997Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761337857Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761337707Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761337557Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761337397Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761337117Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761335647Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761334747Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761334557Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761334307Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761334157Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761333957Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761333787Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761333317Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761333087Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.761331027Z",
+   "type": "TaskScheduled",
+   "name": "read_offer"
+  },
+  {
+   "date": "2026-12-09T08:25:46.232922446Z",
+   "type": "TaskCompleted",
+   "name": "expand_bom"
+  },
+  {
+   "date": "2026-12-09T08:25:45.750813877Z",
+   "type": "TaskScheduled",
+   "name": "expand_bom"
+  },
+  {
+   "date": "2026-12-09T08:25:45.563876314Z",
+   "type": "ExecutionStarted",
+   "name": "purchase_run"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "brief", "phase": "Run", "title": "Buy the parts for 500 e-bikes",
+    "say": "Meet Look Again, a purchasing agent for an e-bike assembly line. It has to source a hundred and sixty-one lines of parts, stay inside what people approved, and keep production on schedule. Then we kill its worker while an order is in flight."
+  },
+  {
+    "id": "durability", "phase": "Run", "title": "We put recovery to the test",
+    "say": "We compared four recovery strategies on the same crash. We also tested interruptions at different points, delayed approval, and supplier failures. Finally, we replayed the saved trace to verify which orders were approved, which were sent, and whether anything ran twice."
+  },
+  {
+    "id": "compare", "phase": "Run", "videoOnly": true, "title": "Starting over buys parts twice",
+    "say": "Here's why recovery matters for a buyer. In our comparison, restarting from scratch created a hundred and twenty-three duplicate orders. Look Again had none. Both runs faced the same interruption. The difference was how they handled work the supplier had already received."
+  },
+  {
+    "id": "ordering", "phase": "Run", "title": "Approve the purchase, then send",
+    "say": "Crew A I matches offers to parts. The manager and director approve the purchase. Diagrid Catalyst keeps the workflow history as the agent places each order. At this point, a hundred and twenty-two lines are already recorded."
+  },
+  {
+    "id": "break", "phase": "Break", "title": "The worker dies after send",
+    "say": "Here is the break. The display order, line one twenty-three, has left for the supplier. Before its reply can be stored, we kill the worker. The agent cannot yet tell whether the supplier has the order."
+  },
+  {
+    "id": "unknown", "phase": "Break", "videoOnly": true, "title": "One missing reply, two possibilities",
+    "say": "From the buyer's point of view, both outcomes look the same. The supplier might already have accepted the request, or it might never have arrived. Sending again could buy a second set. Skipping the order could leave the build short of displays."
+  },
+  {
+    "id": "resume", "phase": "Recover", "title": "A new worker takes over",
+    "say": "Diagrid Catalyst hands the same workflow instance to the replacement worker. Four hundred and twenty completed steps are recovered from history, including the earlier model work. The worker picks up at the interrupted order."
+  },
+  {
+    "id": "memory", "phase": "Recover", "title": "Recover what we knew",
+    "say": "The worker reads Relate, Neo four J's graph database. It finds the order-begun record and reads the approval and budget. The record says we started the order. It does not say the supplier confirmed it."
+  },
+  {
+    "id": "lookup", "phase": "Recover", "title": "Check the supplier first",
+    "say": "Rule gate sees a possible resend and requires a lookup. The agent asks the supplier about the display order. The original order is already there."
+  },
+  {
+    "id": "skip", "phase": "Recover", "title": "Record the order · skip the resend",
+    "say": "The worker records the order it found, then moves on. The supplier receives one order for the displays. Recovery keeps the original purchase and avoids buying a second set."
+  },
+  {
+    "id": "approval", "phase": "Recover", "title": "Re-approve only the changed line",
+    "say": "While the worker was down, battery stock fell. The existing approval no longer covers that line. The manager gets one card and approves splitting the order across two suppliers. The other lines keep their approvals."
+  },
+  {
+    "id": "isolate", "phase": "Recover", "videoOnly": true, "title": "One line waits. The rest moves.",
+    "say": "The battery question is its own child workflow. That line can wait for the manager while the main workflow continues ordering the other parts. The approval is recorded for the battery line, so the agent can finish it with the two authorized suppliers."
+  },
+  {
+    "id": "track", "phase": "Recover", "videoOnly": true, "title": "Keep watching after checkout",
+    "say": "Placing the orders is only part of the job. A durable timer wakes the delivery workflow each simulated week to check when parts will arrive. Two parts would miss production, so the workflow requests approval to expedite them."
+  },
+  {
+    "id": "delivery", "phase": "Recover", "title": "Finish the job after recovery",
+    "say": "The workflow completes the remaining purchases and follows deliveries. Two late parts are expedited, each paid for once. All five hundred bikes are cleared to build in the planned week."
+  },
+  {
+    "id": "audit", "phase": "Recover", "videoOnly": true, "title": "Replay the evidence",
+    "say": "We verify the outcome separately from the worker. A fresh Rule gate replays the saved facts and rechecks three hundred and twenty-six decisions. None comes out differently. We also match the trace against Nasiko's copy, which spans both worker processes."
+  },
+  {
+    "id": "proof", "phase": "Recover", "title": "Two workers. One workflow.",
+    "say": "Nasiko keeps the trace across the crash. Replaying it confirms the result: two workers, one workflow, zero duplicate orders, and zero orders without approval. The live demo lets you start the workflow and pull the plug yourself."
+  }
+]

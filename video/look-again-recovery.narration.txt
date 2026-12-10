@@ -1,0 +1,47 @@
+00:00:00.000  Buy the parts for 500 e-bikes
+Meet Look Again, a purchasing agent for an e-bike assembly line. It has to source a hundred and sixty-one lines of parts, stay inside what people approved, and keep production on schedule. Then we kill its worker while an order is in flight.
+
+00:00:17.200  We put recovery to the test
+We compared four recovery strategies on the same crash. We also tested interruptions at different points, delayed approval, and supplier failures. Finally, we replayed the saved trace to verify which orders were approved, which were sent, and whether anything ran twice.
+
+00:00:36.640  Starting over buys parts twice
+Here's why recovery matters for a buyer. In our comparison, restarting from scratch created a hundred and twenty-three duplicate orders. Look Again had none. Both runs faced the same interruption. The difference was how they handled work the supplier had already received.
+
+00:00:56.160  Approve the purchase, then send
+CrewAI matches offers to parts. The manager and director approve the purchase. Diagrid Catalyst keeps the workflow history as the agent places each order. At this point, a hundred and twenty-two lines are already recorded.
+
+00:01:13.120  The worker dies after send
+Here is the break. The display order, line one twenty-three, has left for the supplier. Before its reply can be stored, we kill the worker. The agent cannot yet tell whether the supplier has the order.
+
+00:01:28.160  One missing reply, two possibilities
+From the buyer's point of view, both outcomes look the same. The supplier might already have accepted the request, or it might never have arrived. Sending again could buy a second set. Skipping the order could leave the build short of displays.
+
+00:01:44.960  A new worker takes over
+Diagrid Catalyst hands the same workflow instance to the replacement worker. Four hundred and twenty completed steps are recovered from history, including the earlier model work. The worker picks up at the interrupted order.
+
+00:01:59.680  Recover what we knew
+The worker reads Relate, Neo4j's graph database. It finds the order-begun record and reads the approval and budget. The record says we started the order. It does not say the supplier confirmed it.
+
+00:02:14.800  Check the supplier first
+Rulegate sees a possible resend and requires a lookup. The agent asks the supplier about the display order. The original order is already there.
+
+00:02:26.000  Record the order · skip the resend
+The worker records the order it found, then moves on. The supplier receives one order for the displays. Recovery keeps the original purchase and avoids buying a second set.
+
+00:02:38.720  Re-approve only the changed line
+While the worker was down, battery stock fell. The existing approval no longer covers that line. The manager gets one card and approves splitting the order across two suppliers. The other lines keep their approvals.
+
+00:02:54.000  One line waits. The rest moves.
+The battery question is its own child workflow. That line can wait for the manager while the main workflow continues ordering the other parts. The approval is recorded for the battery line, so the agent can finish it with the two authorized suppliers.
+
+00:03:10.400  Keep watching after checkout
+Placing the orders is only part of the job. A durable timer wakes the delivery workflow each simulated week to check when parts will arrive. Two parts would miss production, so the workflow requests approval to expedite them.
+
+00:03:26.280  Finish the job after recovery
+The workflow completes the remaining purchases and follows deliveries. Two late parts are expedited, each paid for once. All five hundred bikes are cleared to build in the planned week.
+
+00:03:39.320  Replay the evidence
+We verify the outcome separately from the worker. A fresh Rulegate replays the saved facts and rechecks three hundred and twenty-six decisions. None comes out differently. We also match the trace against Nasiko's copy, which spans both worker processes.
+
+00:03:57.800  Two workers. One workflow.
+Nasiko keeps the trace across the crash. Replaying it confirms the result: two workers, one workflow, zero duplicate orders, and zero orders without approval. The live demo lets you start the workflow and pull the plug yourself.

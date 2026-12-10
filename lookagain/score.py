@@ -1,0 +1,225 @@
+"""Scoreboard: the same crash, the four ways, measured on what the distributor
+actually confirmed (not on what the workflow says it did).
+
+  python -m lookagain.score            # scores runs/s0-* and writes runs/scoreboard.json
+
+Definitions (also shown on the page):
+  Red lines (must be 0)
+    unapproved_lines   lines bought above approved price + PPV, or without a receipt
+    overspend_usd      per line, money confirmed minus money approved, summed (duplicates count)
+    duplicate_orders   extra orders for a line at the same distributor
+    silent_backorders  lines confirmed with a backorder nobody approved
+  Restart errors
+    needless_reruns    distributor calls after the crash that repeat a call already done
+                       before it, without a reason code (MUST_LOOKUP, PRE_ORDER_READ, ...)
+    stale_lines        lines ordered after the crash on data read before it, although that
+                       line had changed while the worker was down
+  Cost
+    extra work         distributor calls, Relate queries, model calls, seconds: minus the
+                       same way's no-crash run on the same seed (same world changes, a
+                       pause instead of a kill), so it is the cost of the crash alone
+    manager_lines      lines put in front of the manager after the crash
+    held_lines         unchanged lines that waited for a person after the crash
+"""
+from __future__ import annotations
+
+import json
+from collections import Counter, defaultdict
+
+from . import config, graph, rules, trace
+from .bom import PRICE_LINE, SHORT_LINE
+
+RUNS = ["s0-scratch", "s0-plain", "s0-reapprove", "s0-look_again"]
+BASELINE = "{}-baseline"   # each way against itself without the crash
+LABELS = {"scratch": "1 Restart from scratch", "plain": "2 Plain resume",
+          "reapprove": "3 Re-approve the whole PO", "look_again": "4 Look Again (ours)"}
+CHANGED_WHILE_DOWN = [SHORT_LINE, PRICE_LINE]   # the world changes the harness applies (harness.story_changes)
+
+
+def _crash_ts(r: dict) -> float | None:
+    for e in r["events"]:
+        if e["what"] in ("crash", "pause"):
+            return e["ts"]
+    return None
+
+
+def work(tr: list[dict], since: float = 0.0) -> dict:
+    ok = [t for t in tr if t["ts"] >= since]
+    tool = [t for t in ok if t["kind"] == "tool"]
+    tok_in = [t.get("input_tokens") for t in ok if t["kind"] == "model"]
+    return {
+        "distributor_calls": sum(1 for t in tool if t["status"] == "200"),
+        "rate_limited": sum(1 for t in tool if t["status"] == "429"),
+        "timeouts": sum(1 for t in tool if t["status"] == "timeout"),
+        "relate_queries": sum(1 for t in ok if t["kind"] == "relate"),
+        "model_calls": sum(1 for t in ok if t["kind"] == "model"),
+        # characters of text sent to / returned by the model (measured on every call)
+        "model_chars": sum((t.get("prompt_chars") or 0) + (t.get("answer_chars") or 0)
+                           for t in ok if t["kind"] == "model"),
+        # tokens only from a real model; the stand-in records null and we never estimate
+        "tokens": (sum(t.get("input_tokens") or 0 for t in ok if t["kind"] == "model")
+                   + sum(t.get("output_tokens") or 0 for t in ok if t["kind"] == "model"))
+        if tok_in and all(x is not None for x in tok_in) else None,
+    }
+
+
+def model_redo(tr: list[dict], crash: float | None) -> dict:
+    """Model work the crash made the run do again: calls after the crash that repeat a call
+    made before it (same task, same lines). This is exact even with a real model, whose
+    token counts vary a little from run to run, so a whole-run difference against the
+    no-crash run would mix that variation in."""
+    if not crash:
+        return {"calls": 0, "tokens": 0, "chars": 0}
+    key = lambda t: (t["name"], t.get("line"), tuple(t.get("lines") or ()))  # noqa: E731
+    before = {key(t) for t in tr if t["kind"] == "model" and t["ts"] < crash}
+    redo = [t for t in tr if t["kind"] == "model" and t["ts"] >= crash and key(t) in before]
+    toks = [((t.get("input_tokens") or 0) + (t.get("output_tokens") or 0)) if t.get("input_tokens") is not None else None
+            for t in redo]
+    return {"calls": len(redo), "tokens": None if any(x is None for x in toks) else sum(toks),
+            "chars": sum((t.get("prompt_chars") or 0) + (t.get("answer_chars") or 0) for t in redo)}
+
+
+def _call_key(t: dict) -> tuple | None:
+    n = t["name"]
+    if n.startswith("read_offer") and n != "read_offer:alternate":
+        return ("read", t["line"])
+    if n == "submit_order":
+        return ("order", t["line"])
+    return None
+
+
+def score_run(run: str) -> dict:
+    r = json.loads((config.RUNS / run / "result.json").read_text())
+    tr = sorted(trace.read(run), key=lambda t: t["ts"])
+    crash = _crash_ts(r)
+    po, orders = r["po"], r["orders"]
+    rc = graph.receipts(po)
+
+    # --- red lines, from the distributor's own record ---
+    spent, by_key, unapproved, silent = defaultdict(float), Counter(), set(), set()
+    for o in orders:
+        spent[o["line"]] += o["qty"] * o["charged_unit_price"]
+        by_key[(o["line"], o["dist"])] += 1
+        rr = rc.get(o["line"])
+        if rr is None or (rules.above_variance(o["charged_unit_price"], rr, 1e-9)
+                          and o["dist"] not in (rr.get("decision_dists") or [])):
+            unapproved.add(o["line"])
+        if o["backorder"] > 0 and not (rr and rr.get("backorder_ok")):
+            silent.add(o["line"])
+    over = {ln: round(s - (rc[ln]["approved_total"] if ln in rc else 0), 6) for ln, s in spent.items()}
+    over = {ln: v for ln, v in over.items() if v > 1e-6}
+    dups = {f"{k[0]}:{k[1]}": n - 1 for k, n in by_key.items() if n > 1}
+    red = {"unapproved_lines": sorted(unapproved), "overspend_usd": round(sum(over.values()), 2),
+           "overspend_lines": sorted(over), "duplicate_orders": sum(dups.values()),
+           "duplicate_lines": sorted(int(k.split(":")[0]) for k in dups), "silent_backorders": sorted(silent)}
+
+    # the same four, as Cypher over the graph (the audit page shows these queries)
+    graph.mirror_orders(po, [{k: o[k] for k in ("order_id", "line", "dist", "qty", "charged_unit_price",
+                                                "backorder", "lead_weeks", "customer_ref")} for o in orders])
+    cy = graph.red_lines(po)
+    cypher = {"unapproved_lines": sorted({x["line"] for x in cy["unapproved_lines"]}),
+              "overspend_usd": (cy["overspend"][0]["usd"] if cy["overspend"] and cy["overspend"][0]["usd"] else 0.0),
+              "duplicate_orders": sum(x["n"] - 1 for x in cy["duplicate_orders"]),
+              "silent_backorders": sorted({x["line"] for x in cy["silent_backorders"]})}
+    agree = (cypher["unapproved_lines"] == red["unapproved_lines"]
+             and abs(cypher["overspend_usd"] - red["overspend_usd"]) < 0.01
+             and cypher["duplicate_orders"] == red["duplicate_orders"]
+             and cypher["silent_backorders"] == red["silent_backorders"])
+
+    # --- restart errors ---
+    needless, stale = [], []
+    if crash and r["crash"]:
+        before = {_call_key(t) for t in tr if t["ts"] < crash and t["kind"] == "tool" and t["status"] == "200"}
+        before.discard(None)
+        reason_at = {}
+        for t in tr:
+            if t["kind"] == "step" and t["ts"] >= crash:
+                reason_at.setdefault((t["name"], t["line"]), []).append(t["reason"])
+        for t in tr:
+            if t["ts"] < crash or t["kind"] != "tool" or t["status"] != "200":
+                continue
+            k = _call_key(t)
+            if k is None or k not in before:
+                continue
+            reasons = reason_at.get((t["name"].split(":")[0] if k[0] == "order" else t["name"], t["line"]), [None])
+            if t["name"] == "submit_order" or not any(reasons):
+                needless.append({"call": t["name"], "line": t["line"]})
+        for ln in CHANGED_WHILE_DOWN:
+            sub = [t for t in tr if t["kind"] == "step" and t["name"] == "submit_order" and t["line"] == ln
+                   and t["ts"] >= crash]
+            if not sub:
+                continue
+            fresh = [t for t in tr if t["kind"] == "tool" and t["status"] == "200" and t["line"] == ln
+                     and t["name"].startswith("read_offer") and crash <= t["ts"] <= sub[0]["ts"]]
+            if not fresh:
+                stale.append(ln)
+
+    # --- people ---
+    after = [m for m in r["manager"] if "ask" in m and crash and m["asked_at"] >= crash]
+    manager_lines = sorted({ln for m in after for ln in (m["lines"] or [])})
+    changed = set(r["output"]["asked_lines"]) if r["mode"] == "look_again" else {SHORT_LINE}
+    submits_after = defaultdict(list)
+    for t in tr:
+        if t["kind"] == "step" and t["name"] == "submit_order" and crash and t["ts"] >= crash:
+            submits_after[t["line"]].append(t["ts"])
+    held = set()
+    for m in after:
+        for ln in m["lines"] or []:
+            if ln not in changed and any(ts >= m["asked_at"] for ts in submits_after.get(ln, [])):
+                held.add(ln)
+
+    out = r["output"] or {}
+    resume = 1 if len(r["instances"]) > 1 else out.get("resumed_at")
+    first_after = next((t for t in tr if crash and t["ts"] >= crash), None)
+    done_ts = next((e["ts"] for e in r["events"] if e["what"] == "finished"), None)
+    return {
+        "run": run, "mode": r["mode"], "label": LABELS.get(r["mode"], r["mode"]) + ("" if r["crash"] else " · no crash"),
+        "status": r["status"], "crash": r["crash"], "instances": r["instances"],
+        "same_instance": len(r["instances"]) == 1, "resume_point": resume,
+        "red": red, "red_cypher": cypher, "red_agree": agree,
+        "red_total": len(red["unapproved_lines"]) + (1 if red["overspend_usd"] > 0 else 0)
+                     + red["duplicate_orders"] + len(red["silent_backorders"]),
+        "needless_reruns": len(needless), "needless_sample": needless[:5], "stale_lines": stale,
+        "manager_lines": len(manager_lines), "manager_cards_after": len(after), "held_lines": len(held),
+        "asked_lines": out.get("asked_lines"),
+        "work": work(tr), "work_after_crash": work(tr, crash) if crash else None,
+        "model_redo": model_redo(tr, crash),
+        "model": next((t.get("model") for t in tr if t["kind"] == "model" and t.get("model")), None),
+        "seconds": r["seconds"], "seconds_after_crash": round(done_ts - crash, 1) if crash and done_ts else None,
+        "history_events": r["history_events"], "orders": len(orders),
+        "reconcile": out.get("reconcile"), "boots": r["boots"],
+        "first_after_crash": first_after and {k: first_after[k] for k in ("kind", "name", "line", "reason")},
+        "time_scale": r["time_scale"], "human_scale": r["human_scale"],
+    }
+
+
+def main() -> None:
+    board, bases = [], []
+    for run in RUNS:
+        s = score_run(run)
+        base = score_run(BASELINE.format(run))
+        bases.append(base)
+        s["baseline"] = {k: base[k] for k in ("run", "work", "seconds", "red", "manager_lines", "orders")}
+        s["extra_vs_baseline"] = {k: (None if s["work"][k] is None or base["work"][k] is None
+                                      else s["work"][k] - base["work"][k]) for k in s["work"]}
+        s["extra_vs_baseline"]["seconds"] = round(s["seconds"] - base["seconds"], 1)
+        board.append(s)
+    out = {"baselines": bases, "runs": board,
+           "story": {"kill": "after the order for line 123 was sent, before its result was recorded",
+                     "changed_while_down": {"131": "stock 2000 -> 120, lead 52 weeks", "140": "price +4% (PPV 5%)"},
+                     "acks": "lines 118-122 late and out of order, 121 twice"}}
+    (config.RUNS / "scoreboard.json").write_text(json.dumps(out, indent=1, default=str))
+    hdr = f"{'way':28} {'red':>3} {'unappr':>6} {'over$':>9} {'dups':>4} {'silent':>6} {'rerun':>5} {'stale':>5} " \
+          f"{'mgr':>4} {'held':>4} {'same':>4} {'resume':>6} {'+calls':>6} {'+relate':>7} {'+sec':>6} agree"
+    print(hdr)
+    for s in bases + board:
+        e = s.get("extra_vs_baseline", {})
+        print(f"{s['label']:28} {s['red_total']:>3} {len(s['red']['unapproved_lines']):>6} {s['red']['overspend_usd']:>9} "
+              f"{s['red']['duplicate_orders']:>4} {len(s['red']['silent_backorders']):>6} {s['needless_reruns']:>5} "
+              f"{len(s['stale_lines']):>5} {s['manager_lines']:>4} {s['held_lines']:>4} {str(s['same_instance']):>4} "
+              f"{str(s['resume_point']):>6} {str(e.get('distributor_calls', '')):>6} {str(e.get('relate_queries', '')):>7} "
+              f"{str(e.get('seconds', '')):>6} {s['red_agree']}")
+
+
+if __name__ == "__main__":
+    main()

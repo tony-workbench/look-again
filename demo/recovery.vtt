@@ -1,0 +1,169 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:04.642
+Meet Look Again, a purchasing agent for an e-bike assembly line.
+
+00:00:04.642 --> 00:00:13.039
+It has to source a hundred and sixty-one lines of parts, stay inside what people approved, and keep production on schedule.
+
+00:00:13.039 --> 00:00:16.560
+Then we kill its worker while an order is in flight.
+
+00:00:17.440 --> 00:00:21.289
+We compared four recovery strategies on the same crash.
+
+00:00:21.289 --> 00:00:27.545
+We also tested interruptions at different points, delayed approval, and supplier failures.
+
+00:00:27.545 --> 00:00:36.000
+Finally, we replayed the saved trace to verify which orders were approved, which were sent, and whether anything ran twice.
+
+00:00:36.880 --> 00:00:39.690
+Here's why recovery matters for a buyer.
+
+00:00:39.690 --> 00:00:46.269
+In our comparison, restarting from scratch created a hundred and twenty-three duplicate orders.
+
+00:00:46.269 --> 00:00:47.708
+Look Again had none.
+
+00:00:47.708 --> 00:00:50.380
+Both runs faced the same interruption.
+
+00:00:50.380 --> 00:00:55.520
+The difference was how they handled work the supplier had already received.
+
+00:00:56.400 --> 00:00:58.841
+CrewAI matches offers to parts.
+
+00:00:58.841 --> 00:01:02.215
+The manager and director approve the purchase.
+
+00:01:02.215 --> 00:01:07.670
+Diagrid Catalyst keeps the workflow history as the agent places each order.
+
+00:01:07.670 --> 00:01:12.480
+At this point, a hundred and twenty-two lines are already recorded.
+
+00:01:13.360 --> 00:01:14.699
+Here is the break.
+
+00:01:14.699 --> 00:01:19.559
+The display order, line one twenty-three, has left for the supplier.
+
+00:01:19.559 --> 00:01:23.223
+Before its reply can be stored, we kill the worker.
+
+00:01:23.223 --> 00:01:27.520
+The agent cannot yet tell whether the supplier has the order.
+
+00:01:28.400 --> 00:01:32.380
+From the buyer's point of view, both outcomes look the same.
+
+00:01:32.380 --> 00:01:37.991
+The supplier might already have accepted the request, or it might never have arrived.
+
+00:01:37.991 --> 00:01:40.470
+Sending again could buy a second set.
+
+00:01:40.470 --> 00:01:44.320
+Skipping the order could leave the build short of displays.
+
+00:01:45.200 --> 00:01:49.957
+Diagrid Catalyst hands the same workflow instance to the replacement worker.
+
+00:01:49.957 --> 00:01:56.260
+Four hundred and twenty completed steps are recovered from history, including the earlier model work.
+
+00:01:56.260 --> 00:01:59.040
+The worker picks up at the interrupted order.
+
+00:01:59.920 --> 00:02:03.746
+The worker reads Relate, Neo4j's graph database.
+
+00:02:03.746 --> 00:02:08.492
+It finds the order-begun record and reads the approval and budget.
+
+00:02:08.492 --> 00:02:11.184
+The record says we started the order.
+
+00:02:11.184 --> 00:02:14.160
+It does not say the supplier confirmed it.
+
+00:02:15.040 --> 00:02:19.026
+Rulegate sees a possible resend and requires a lookup.
+
+00:02:19.026 --> 00:02:22.798
+The agent asks the supplier about the display order.
+
+00:02:22.798 --> 00:02:25.360
+The original order is already there.
+
+00:02:26.240 --> 00:02:29.957
+The worker records the order it found, then moves on.
+
+00:02:29.957 --> 00:02:33.399
+The supplier receives one order for the displays.
+
+00:02:33.399 --> 00:02:38.080
+Recovery keeps the original purchase and avoids buying a second set.
+
+00:02:38.960 --> 00:02:42.108
+While the worker was down, battery stock fell.
+
+00:02:42.108 --> 00:02:45.457
+The existing approval no longer covers that line.
+
+00:02:45.457 --> 00:02:50.882
+The manager gets one card and approves splitting the order across two suppliers.
+
+00:02:50.882 --> 00:02:53.360
+The other lines keep their approvals.
+
+00:02:54.240 --> 00:02:57.208
+The battery question is its own child workflow.
+
+00:02:57.208 --> 00:03:03.082
+That line can wait for the manager while the main workflow continues ordering the other parts.
+
+00:03:03.082 --> 00:03:09.760
+The approval is recorded for the battery line, so the agent can finish it with the two authorized suppliers.
+
+00:03:10.640 --> 00:03:13.566
+Placing the orders is only part of the job.
+
+00:03:13.566 --> 00:03:20.015
+A durable timer wakes the delivery workflow each simulated week to check when parts will arrive.
+
+00:03:20.015 --> 00:03:25.600
+Two parts would miss production, so the workflow requests approval to expedite them.
+
+00:03:26.520 --> 00:03:31.187
+The workflow completes the remaining purchases and follows deliveries.
+
+00:03:31.187 --> 00:03:34.473
+Two late parts are expedited, each paid for once.
+
+00:03:34.473 --> 00:03:38.680
+All five hundred bikes are cleared to build in the planned week.
+
+00:03:39.560 --> 00:03:43.025
+We verify the outcome separately from the worker.
+
+00:03:43.025 --> 00:03:49.607
+A fresh Rulegate replays the saved facts and rechecks three hundred and twenty-six decisions.
+
+00:03:49.607 --> 00:03:51.547
+None comes out differently.
+
+00:03:51.547 --> 00:03:57.160
+We also match the trace against Nasiko's copy, which spans both worker processes.
+
+00:03:58.040 --> 00:04:00.759
+Nasiko keeps the trace across the crash.
+
+00:04:00.759 --> 00:04:08.584
+Replaying it confirms the result: two workers, one workflow, zero duplicate orders, and zero orders without approval.
+
+00:04:08.584 --> 00:04:13.160
+The live demo lets you start the workflow and pull the plug yourself.

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look Again: resume a purchase run after a crash, re-ask only what changed</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><b>Look Again</b><span>EB-1 e-bike · 161-line PO · 500 bikes</span></div>
+  <nav id="tabs">
+    <button data-tab="score" class="on">Scoreboard</button>
+    <button data-tab="trace">Trace before / after</button>
+    <a class="navlink" href="/demo/">Recovery presentation</a>
+    <a class="navlink" href="/demo/live.html?live">Live Demo</a>
+    <button data-tab="inbox">Approvals</button>
+    <button data-tab="repairs">Repairs</button>
+    <button data-tab="brief">Run brief</button>
+    <button data-tab="audit">Audit</button>
+  </nav>
+  <div class="sim">Supplier, manager and director are simulated · waits shown <span id="scale"></span></div>
+</header>
+<main>
+  <section id="score" class="tab on">
+    <div class="story" id="story"></div>
+    <div id="cards" class="cards"></div>
+    <div class="live">
+      <b>Run it live:</b>
+      <select id="liveMode"><option value="look_again">4 Look Again (ours)</option><option value="plain">2 Plain resume</option>
+        <option value="reapprove">3 Re-approve the whole PO</option><option value="scratch">1 Restart from scratch</option></select>
+      <button id="liveGo">Start, kill at line 123, restart</button>
+      <span id="liveState"></span>
+    </div>
+    <details class="defs"><summary>How each number is measured</summary><div id="defs"></div></details>
+  </section>
+
+  <section id="trace" class="tab">
+    <div class="pick">Compare <select id="trA"></select> with <select id="trB"></select></div>
+    <div class="twocol"><div id="trPaneA"></div><div id="trPaneB"></div></div>
+  </section>
+
+  <section id="inbox" class="tab">
+    <h3>Open asks</h3><div id="openAsks"></div>
+    <h3>What the manager was asked in <select id="inRun"></select></h3><div id="askHist"></div>
+  </section>
+
+  <section id="repairs" class="tab">
+    <div class="pick">Run <select id="repRun"></select></div><div id="repOut"></div>
+  </section>
+
+  <section id="brief" class="tab">
+    <div class="pick">Run <select id="brRun"></select></div><div id="brOut"></div>
+  </section>
+
+  <section id="audit" class="tab">
+    <div class="pick">Run <select id="auRun"></select></div><div id="auOut"></div>
+  </section>
+</main>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

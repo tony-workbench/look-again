@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look Again — Live Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14s4-7 11-7 11 7 11 7-4 7-11 7S3 14 3 14z"/><circle cx="14" cy="14" r="3.5" fill="var(--sig)" stroke="none"/></svg><b>Look Again</b></a>
+  <nav class="views" aria-label="Screens"><a href="#story" data-view="story"><span class="the">The </span>run</a><a href="#workflow" data-view="workflow"><span class="the">The </span>workflow</a><a href="#approvals" data-view="approvals"><span class="the">The </span>approvals</a><a href="#apps" data-view="apps"><span class="the">The </span>apps</a></nav>
+  <span class="sim">Purchase order EB-1 · 500 e-bikes · a recorded run · supplier, manager, prices and stock are simulated</span>
+</header>
+<div class="shell">
+<main>
+  <aside class="live-entry" aria-label="Live Demo controls">
+    <strong>Live Demo</strong>
+    <a href="https://github.com/tony-workbench/look-again#run-it-live" id="live-entry">Run it locally</a>
+    <a href="https://tony-workbench.github.io/look-again/video/look-again-demo.mp4">Full walkthrough</a>
+  </aside>
+
+  <section id="story" data-view="story">
+    <div class="ops">
+      <div class="opsmain">
+        <div class="photo" id="rpPhoto"></div>
+      </div>
+      <aside class="opsside">
+        <span class="status" id="rpStatus"></span>
+        <h2 id="rpMsg"></h2>
+        <p class="rpbig" id="rpBig"></p>
+        <ol class="stepper" id="rpDots"></ol>
+        <div class="rpctl"><button id="rpBack" aria-label="Back">&larr;</button><button id="rpPlay" class="primary">Play</button><button id="rpNext" aria-label="Next">&rarr;</button></div>
+        <span class="rpno" id="rpNo" hidden></span>
+      </aside>
+    </div>
+    <div class="panelrow prog"><div class="clock" id="rpClock"></div><div class="pgs" id="rpFloor"></div></div>
+    <div id="rpWide"></div>
+  </section>
+
+  <section id="vWorkflow" data-view="workflow" hidden>
+    <h1 class="vhead">One durable workflow, checked again from its own trace</h1>
+    <div class="flow" id="rpFlow" aria-label="The workflow, step by step"></div>
+    <div class="proof" id="rpProof"></div>
+  </section>
+
+  <section id="vApprovals" data-view="approvals" hidden>
+    <h1 class="vhead">Who approved what, and what happens when nobody answers</h1>
+    <div id="apTimeline" class="ap-time"></div>
+    <div class="ap-row"><div id="apScope" class="ap-box"></div><div id="apNobody" class="ap-box"></div><div id="apUnknown" class="ap-box"></div></div>
+    <div class="ap-row two"><div id="apBrakes" class="ap-box"></div><div id="apPrice" class="ap-box"></div></div>
+  </section>
+
+  <section id="vApps" data-view="apps" hidden>
+    <h1 class="vhead">Five apps, and what each one holds for this run</h1>
+    <div class="apps" id="rpApps"></div>
+    <div class="watch" id="rpWatch"></div>
+  </section>
+
+</main>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

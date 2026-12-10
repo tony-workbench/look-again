@@ -1,0 +1,98 @@
+{
+ "about": "The demo video opens with the workflow. Each shot enlarges one panel from the demo page. scripts/voice.py reads each line into video/voice/ and scripts/make_video.js records the page with the narration.",
+ "scenes": [
+  {
+   "step": 0,
+   "focus": "#rpFlow",
+   "say": "This is one durable workflow on Diagrid Catalyst. Each box names the workflow piece it is. A person is a check sent to a person."
+  },
+  {
+   "step": 0,
+   "focus": "#rpFlow .lane:first-child",
+   "say": "It reads the offers, a CrewAI crew matches each line, and the manager approves on a package of compared offers. Rulegate checks every order first."
+  },
+  {
+   "step": 1,
+   "say": "Then the computer dies, right after the display order goes out."
+  },
+  {
+   "step": 2,
+   "say": "Catalyst brings the same run back from its history. Nothing that finished runs again."
+  },
+  {
+   "step": 3,
+   "say": "Rulegate says: look the displays up first. The order is there, so it is not sent twice."
+  },
+  {
+   "step": 4,
+   "say": "The batteries ran short meanwhile. Only that line goes back to the manager, as one card."
+  },
+  {
+   "step": 5,
+   "say": "The supplier confirms every line, and every part is ordered."
+  },
+  {
+   "step": 6,
+   "say": "Then it follows the deliveries, one durable timer a week. Two parts slip past the start. One card each: the manager pays to expedite, and each is paid once."
+  },
+  {
+   "step": 7,
+   "say": "Every piece is in. Five hundred bikes, clear to build, in the week planned."
+  },
+  {
+   "step": 7,
+   "focus": "#wPhone",
+   "say": "The manager answers on a phone: one card, only for what changed."
+  },
+  {
+   "step": 7,
+   "focus": "#wStop",
+   "say": "Anyone can press Stop, and every run waits until Resume."
+  },
+  {
+   "step": 7,
+   "focus": "#apNobody",
+   "say": "Every question goes to a person's phone. The director signs too above the limit. Nobody answers? A reminder, then the deputy."
+  },
+  {
+   "step": 7,
+   "focus": "#apBrakes",
+   "say": "Five brakes press Stop by themselves. When the supplier kept failing, everything waited until a person pressed Resume."
+  },
+  {
+   "step": 7,
+   "focus": "#apPrice",
+   "say": "The supplier confirmed a higher price. Nothing extra is paid on its own: the manager chose to bill the approved price."
+  },
+  {
+   "step": 7,
+   "focus": "#app-diagrid",
+   "say": "Diagrid Catalyst runs it as one durable workflow. Every activity, timer, answer and child workflow is in its history, so a new worker carries on."
+  },
+  {
+   "step": 7,
+   "focus": "#app-relate",
+   "say": "Relate is the run's memory: offers, approvals, orders, deliveries, and every Rulegate decision linked to its rule."
+  },
+  {
+   "step": 7,
+   "focus": "#app-rulegate",
+   "say": "Rulegate decides before every order, resend and expedite, and names the rule."
+  },
+  {
+   "step": 7,
+   "focus": "#app-crewai",
+   "say": "CrewAI runs the model jobs as agents: matching each line, and writing the manager's cards."
+  },
+  {
+   "step": 7,
+   "focus": "#app-nasiko",
+   "say": "Nasiko keeps one trace across the crash, routes every model call and prices it."
+  },
+  {
+   "step": 7,
+   "focus": "#rpProof",
+   "say": "And from the trace alone, every decision comes out the same. Nothing without approval. Nothing twice."
+  }
+ ]
+}

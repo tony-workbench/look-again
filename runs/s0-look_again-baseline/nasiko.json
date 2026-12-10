@@ -1,0 +1,185 @@
+{
+ "server": "self-hosted",
+ "agent": "look-again",
+ "runs": {
+  "s0-look_again-baseline-124240": {
+   "instance": "s0-look_again-baseline-124240",
+   "trace_id": "3a662a1c9752519eb0207cb98818c242",
+   "http_status": 200,
+   "spans": 3005,
+   "error_spans": 57,
+   "error_examples": [
+    {
+     "name": "retry read_offer:approval line 134",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 125",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 140",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 126",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 122",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 131",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 128",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 133",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 133",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 122",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 122",
+     "reason": "RATE_LIMIT"
+    },
+    {
+     "name": "retry read_offer:approval line 125",
+     "reason": "RATE_LIMIT"
+    }
+   ],
+   "boots": [
+    "worker boot 1 (28e75500)"
+   ],
+   "span_names": {
+    "relate save_offer": 335,
+    "rules check": 325,
+    "relate save_decision": 323,
+    "tool read_offer:approval": 218,
+    "rules note": 167,
+    "relate order_complete": 162,
+    "relate order_get": 162,
+    "step submit_order": 162,
+    "relate approval_and_budget": 162,
+    "relate order_begin": 162,
+    "tool submit_order": 162,
+    "tool read_offer:pre_order": 161,
+    "step read_offer:approval": 161,
+    "step read_offer:pre_order": 161,
+    "retry read_offer:approval": 57,
+    "request": 17,
+    "tool read_offer:compare": 12,
+    "gen_ai.chat": 12,
+    "step read_offer:compare": 12,
+    "agent Line matcher": 9,
+    "relate ask_create": 7,
+    "version retry-safe-reads": 5,
+    "version features": 5,
+    "step expedite": 4,
+    "tool expedite_lookup": 4
+   },
+   "tokens": {
+    "input": 16119,
+    "output": 17183
+   },
+   "models": [
+    "gemini-4-hydrogen"
+   ],
+   "latency_ms": 248923.0,
+   "session": "s0-look_again-baseline-124240",
+   "nasiko_recorded": {
+    "router": {
+     "all": {
+      "calls": 12,
+      "input_tokens": 16119,
+      "output_tokens": 17183,
+      "cost_usd": 0.153056,
+      "unpriced_calls": 0
+     },
+     "by_boot": {
+      "28e75500": {
+       "calls": 12,
+       "input_tokens": 16119,
+       "output_tokens": 17183,
+       "cost_usd": 0.153056,
+       "unpriced_calls": 0
+      }
+     },
+     "models": [
+      "look-again-fal-converter/gemini-4-hydrogen"
+     ],
+     "window": [
+      1796848973.42,
+      1796849168.361
+     ],
+     "by_agent": {
+      "Card writer": {
+       "all": {
+        "calls": 3,
+        "input_tokens": 3371,
+        "output_tokens": 3646,
+        "cost_usd": 0.032402,
+        "unpriced_calls": 0
+       },
+       "by_boot": {
+        "28e75500": {
+         "calls": 3,
+         "input_tokens": 3371,
+         "output_tokens": 3646,
+         "cost_usd": 0.032402,
+         "unpriced_calls": 0
+        }
+       }
+      },
+      "Line matcher": {
+       "all": {
+        "calls": 9,
+        "input_tokens": 12748,
+        "output_tokens": 13537,
+        "cost_usd": 0.120654,
+        "unpriced_calls": 0
+       },
+       "by_boot": {
+        "28e75500": {
+         "calls": 9,
+         "input_tokens": 12748,
+         "output_tokens": 13537,
+         "cost_usd": 0.120654,
+         "unpriced_calls": 0
+        }
+       }
+      }
+     }
+    },
+    "gateway_requests": {
+     "all": 5,
+     "by_boot": {
+      "28e75500": 5
+     }
+    },
+    "server_requests": {
+     "POST /v1/chat/completions": 12,
+     "POST /api/mcp": 5
+    }
+   }
+  }
+ },
+ "router_cost": {
+  "agent_cost_usd": 0.153056,
+  "estimated_usd": 0.153056,
+  "unpriced_calls": 0,
+  "operations": 12,
+  "cost_estimated": true
+ },
+ "kills": []
+}

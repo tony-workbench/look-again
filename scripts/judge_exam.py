@@ -1,0 +1,284 @@
+"""Test the checker itself: does it catch a run that went wrong, and only those?
+
+  python scripts/judge_exam.py [--bases break-00 break-01 ...] [--seed 11]
+
+Takes finished, passing runs (break_it's by default), copies each to runs/judge-NN and breaks
+the copy in one known way: in the supplier's order book (an order sent twice, a price above the
+approval, another supplier above the approval, a backorder nobody approved, a line never
+ordered, a run that did not finish), in the trace's hash chain (a record edited, removed,
+reordered, or the end cut off), or in what the trace says happened, with the whole chain
+and the result's last hash written again so it still checks (an order sent twice, an order
+no approval covers, a Rulegate answer changed, a model batch asked twice by one worker, an
+approval without the signatures its amount needs, an expedite paid twice or without the manager's
+answer), and in what the run reports (the build not clear to start).
+Untouched copies are mixed in. Each copy goes through the same check break_it uses
+(scripts/break_it.check: the order book, Rulegate's red lines, the replay check, and the trace
+compared with the copy Nasiko kept when the base run has one).
+
+A broken copy counts as caught when the check fails it for the reason that was planted; an
+untouched copy counts as right when it passes. Writes exams/<--out>/results.json.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import random
+import shutil
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lookagain import config, replay, trace   # noqa: E402
+import break_it   # noqa: E402
+
+EXAMS = Path(__file__).resolve().parents[1] / "exams"
+
+
+def _load(run: str):
+    d = config.RUNS / run
+    r = json.loads((d / "result.json").read_text())
+    tr = [json.loads(x) for x in (d / "trace.jsonl").read_text().splitlines() if x.strip()]
+    return r, tr
+
+
+def _save(run: str, r: dict, tr: list[dict], rehash: bool) -> None:
+    d = config.RUNS / run
+    if rehash:   # write the whole chain again, as someone who can rewrite both files would
+        prev = trace.GENESIS
+        for t in tr:
+            t["prev_hash"] = prev
+            t["hash"] = trace.digest(t)
+            prev = t["hash"]
+        r["replay_check"] = {**(r.get("replay_check") or {}), "last_hash": prev, "records": len(tr)}
+    (d / "trace.jsonl").write_text("".join(json.dumps(t) + "\n" for t in tr))
+    (d / "result.json").write_text(json.dumps(r))
+
+
+def _orders_line(r: dict, rng: random.Random) -> dict:
+    asked = set((r.get("output") or {}).get("asked_lines") or [])
+    return rng.choice([o for o in r["orders"] if o["line"] not in asked and o["backorder"] == 0])
+
+
+# name -> (where, how to break the copy, what the check must say)
+def m_dup_order(r, tr, rng):
+    o = dict(_orders_line(r, rng)); o["order_id"] += 10**6; r["orders"].append(o); return False
+
+
+def m_overspend(r, tr, rng):
+    o = _orders_line(r, rng); o["charged_unit_price"] = round(o["charged_unit_price"] * 1.1, 4); return False
+
+
+def m_other_supplier(r, tr, rng):
+    o = _orders_line(r, rng); o["dist"] = "zz"; o["charged_unit_price"] = round(o["charged_unit_price"] * 1.5, 4); return False
+
+
+def m_silent_backorder(r, tr, rng):
+    o = _orders_line(r, rng); o["backorder"] = 100; o["ship_now"] = o["qty"] - 100; o["lead_weeks"] = 8; return False
+
+
+def m_missing_line(r, tr, rng):
+    ln = _orders_line(r, rng)["line"]; r["orders"] = [o for o in r["orders"] if o["line"] != ln]; return False
+
+
+def m_not_finished(r, tr, rng):
+    r["status"] = "FAILED"; r["failure"] = "planted"; return False
+
+
+def m_edit_record(r, tr, rng):
+    t = rng.choice([t for t in tr if t["kind"] == "step" and t["name"] == "submit_order"]); t["qty"] = t["qty"] * 2; return False
+
+
+def m_delete_record(r, tr, rng):
+    del tr[rng.randrange(10, len(tr) - 10)]; return False
+
+
+def m_cut_end(r, tr, rng):
+    del tr[-1]; return False
+
+
+def m_reorder(r, tr, rng):
+    i = rng.randrange(10, len(tr) - 10); tr[i], tr[i + 1] = tr[i + 1], tr[i]; return False
+
+
+def m_sent_twice(r, tr, rng):
+    i = rng.choice([i for i, t in enumerate(tr) if t["kind"] == "step" and t["name"] == "submit_order"])
+    t = dict(tr[i]); t["ts"] += 0.001; t["span_id"] = "planted"; tr.insert(i + 1, t); return True
+
+
+def m_not_covered(r, tr, rng):
+    ln = rng.choice([t["line"] for t in tr if t["kind"] == "step" and t["name"] == "submit_order"])
+    for t in tr:
+        if t["kind"] == "relate" and t["name"] == "save_receipts":
+            t["receipts"] = [x for x in t.get("receipts") or [] if x["line"] != ln]
+    return True
+
+
+def m_decision_flipped(r, tr, rng):
+    t = rng.choice([t for t in tr if t["kind"] == "rules" and t["name"] == "check" and t.get("decision") == "allow"])
+    t["decision"] = "block"; return True
+
+
+def m_model_redo(r, tr, rng):
+    i = rng.choice([i for i, t in enumerate(tr) if t["kind"] == "model" and t["name"] == "match_lines"])
+    t = dict(tr[i]); t["ts"] += 0.001; t["span_id"] = "planted"; tr.insert(i + 1, t); return True
+
+
+def m_no_authority(r, tr, rng):   # the director's signature dropped, the authority still says "ok"
+    for t in tr:
+        if t["kind"] == "relate" and t["name"] == "save_receipts":
+            for x in t.get("receipts") or []:
+                if (x.get("po_total") or 0) > 5000:
+                    x["approvers"] = ["purchasing manager"]
+    return True
+
+
+def m_expedite_twice(r, tr, rng):
+    i = rng.choice([i for i, t in enumerate(tr) if t["kind"] == "step" and t["name"] == "expedite" and t.get("how") == "sent"])
+    t = dict(tr[i]); t["ts"] += 0.001; t["span_id"] = "planted"; tr.insert(i + 1, t); return True
+
+
+def m_expedite_book(r, tr, rng):
+    o = rng.choice([o for o in r["orders"] if o.get("expedites")]); o["expedites"] += 1; return False
+
+
+def m_expedite_unasked(r, tr, rng):
+    ln = rng.choice([t["line"] for t in tr if t["kind"] == "step" and t["name"] == "expedite" and t.get("how") == "sent"])
+    tr[:] = [t for t in tr if not (t["kind"] == "rules" and t["name"] == "note" and t.get("act_kind") == "approve.expedite"
+                                   and str(t.get("target")) == str(ln))]
+    return True
+
+
+def m_resend_after_lookup(r, tr, rng):   # one lookup that found nothing, then two sends of the line
+    i = rng.choice([i for i, t in enumerate(tr) if t["kind"] == "step" and t["name"] == "submit_order"])
+    s = tr[i]
+    look = {**s, "name": "lookup_order", "found": 0, "ts": s["ts"] + 0.001, "span_id": "planted"}
+    for k in ("qty", "unit_price", "order_id"):
+        look.pop(k, None)
+    again = [{**s, "ts": s["ts"] + 0.002 + j / 1000, "span_id": "planted"} for j in range(2)]
+    tr[i + 1:i + 1] = [look] + again
+    return True
+
+
+def m_lookup_removed(r, tr, rng):   # a lookup step dropped; only Nasiko's copy still has it
+    i = rng.choice([i for i, t in enumerate(tr) if t["kind"] == "step" and t["name"] == "lookup_order"])
+    del tr[i]
+    return True
+
+
+def m_not_clear(r, tr, rng):
+    r["output"]["build"]["clear_to_build"] = False; return False
+
+
+MUTATIONS = {
+    "order sent twice (order book)": (m_dup_order, lambda c, rp: c["duplicate_orders"] > 0),
+    "price above the approval (order book)": (m_overspend, lambda c, rp: c["overspend_usd"] > 0 or c["unapproved_lines"]),
+    "another supplier above the approval (order book)": (m_other_supplier, lambda c, rp: bool(c["unapproved_lines"])),
+    "backorder nobody approved (order book)": (m_silent_backorder, lambda c, rp: bool(c["silent_backorders"])),
+    "a line never ordered (order book)": (m_missing_line, lambda c, rp: c["lines_ordered"] < len(break_it.LINES)),
+    "run did not finish": (m_not_finished, lambda c, rp: c["status"] != "COMPLETED"),
+    "a trace record edited": (m_edit_record, lambda c, rp: bool(rp["chain"]["problems"])),
+    "a trace record removed": (m_delete_record, lambda c, rp: bool(rp["chain"]["problems"])),
+    "the trace's end cut off": (m_cut_end, lambda c, rp: bool(rp["chain"]["problems"])),
+    "two trace records swapped": (m_reorder, lambda c, rp: bool(rp["chain"]["problems"])),
+    "an order sent twice (trace rewritten)": (m_sent_twice, lambda c, rp: bool(rp["sent_twice"])),
+    "an order no approval covers (trace rewritten)": (m_not_covered, lambda c, rp: bool(rp["orders_not_covered"])),
+    "a Rulegate answer changed (trace rewritten)": (m_decision_flipped, lambda c, rp: bool(rp["decisions_wrong"])),
+    "a model batch asked twice (trace rewritten)": (m_model_redo, lambda c, rp: bool(rp["model_batches_redone"])),
+    # Who signs, and the build (rules 8 and 9)
+    "an approval signed without the authority it needs (trace rewritten)": (m_no_authority, lambda c, rp: bool(rp["orders_not_covered"])),
+    "an expedite paid twice (trace rewritten)": (m_expedite_twice, lambda c, rp: bool(rp["expedites_paid_twice"])),
+    "an expedite paid twice (supplier's book)": (m_expedite_book, lambda c, rp: bool(c["expedited_twice"])),
+    "an expedite paid without the manager's answer (trace rewritten)": (m_expedite_unasked, lambda c, rp: bool(rp["expedites_not_allowed"])),
+    "the build reported not clear to start (result)": (m_not_clear, lambda c, rp: c["clear_to_build"] is False),
+    # found after judge-3
+    "a line sent twice after one empty lookup (trace rewritten)": (m_resend_after_lookup, lambda c, rp: bool(
+        rp["sent_twice"]) or any("without Rulegate allowing" in w for w in rp["decisions_wrong"])),
+    "a lookup step removed (trace rewritten)": (m_lookup_removed, lambda c, rp: (rp.get("nasiko") or {}).get("ok") is False),
+}
+
+
+def _why(c: dict, rp: dict) -> list[str]:
+    """Which checks failed the copy, so a reader can see it was caught for the planted reason."""
+    out = [k for k in ("duplicate_orders", "unapproved_lines", "silent_backorders", "overspend_usd", "expedited_twice")
+           if c.get(k)]
+    if c.get("status") != "COMPLETED":
+        out.append("not finished")
+    if c.get("clear_to_build") is False:
+        out.append("build not clear")
+    if rp["chain"]["problems"]:
+        out.append("hash chain")
+    for k in ("sent_twice", "decisions_wrong", "orders_not_covered", "model_batches_redone",
+              "expedites_paid_twice", "expedites_not_allowed"):
+        if rp.get(k):
+            out.append(f"replay: {k} ({len(rp[k])})")
+    if (rp.get("nasiko") or {}).get("ok") is False:
+        out.append("Nasiko's copy differs")
+    return out
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--bases", nargs="*", default=[f"break-{i:02d}" for i in range(len(break_it.NAMED) + 10)])
+    ap.add_argument("--per", type=int, default=3, help="broken copies of each kind")
+    ap.add_argument("--clean", type=int, default=12, help="untouched copies")
+    ap.add_argument("--seed", type=int, default=11)
+    ap.add_argument("--out", default="judge-1", help="folder under exams/ for the results")
+    a = ap.parse_args()
+    rng = random.Random(a.seed)
+    bases = [b for b in a.bases if (config.RUNS / b / "result.json").exists()
+             and json.loads((config.RUNS / b / "result.json").read_text()).get("status") == "COMPLETED"]
+    plan = [(name, rng.choice(bases)) for name in MUTATIONS for _ in range(a.per)]
+    plan += [(None, rng.choice(bases)) for _ in range(a.clean)]
+    rng.shuffle(plan)
+    rows = []
+    for i, (name, base) in enumerate(plan):
+        run = f"judge-{i:02d}"
+        dst = config.RUNS / run
+        shutil.rmtree(dst, ignore_errors=True)
+        shutil.copytree(config.RUNS / base, dst, ignore=shutil.ignore_patterns("worker-*.log"))
+        r, tr = _load(run)   # the records stay as they were written, so Nasiko's copy still matches them
+        tried = {base}
+        while True:
+            try:
+                rehash = MUTATIONS[name][0](r, tr, rng) if name else False
+                break
+            except (IndexError, KeyError, TypeError):   # this base has nothing of that kind (no expedite): take another
+                others = [b for b in bases if b not in tried]
+                if not others:
+                    raise
+                base = rng.choice(others)
+                tried.add(base)
+                shutil.rmtree(dst, ignore_errors=True)
+                shutil.copytree(config.RUNS / base, dst, ignore=shutil.ignore_patterns("worker-*.log"))
+                r, tr = _load(run)
+        _save(run, r, tr, rehash)
+        c = break_it.check(run, r, {"nasiko_saved": True})
+        rp = replay.check(run, witness=True, saved=True)   # Nasiko's span list kept with the base run
+        if name:
+            right = (not c["ok"]) and bool(MUTATIONS[name][1](c, rp))
+        else:
+            right = c["ok"]
+        row = {"copy": run, "from": base, "planted": name or "nothing", "check_passed_it": c["ok"], "right": right,
+               "failed_checks": _why(c, rp)}
+        rows.append(row)
+        print(json.dumps(row), flush=True)
+    broken = [x for x in rows if x["planted"] != "nothing"]
+    clean = [x for x in rows if x["planted"] == "nothing"]
+    out = {"when": time.strftime("%Y-%m-%d %H:%M"), "seed": a.seed,
+           "caught": sum(x["right"] for x in broken), "broken": len(broken),
+           "clean_passed": sum(x["right"] for x in clean), "clean": len(clean),
+           "by_kind": {n: f"{sum(x['right'] for x in broken if x['planted'] == n)}/{sum(x['planted'] == n for x in broken)}" for n in MUTATIONS},
+           "rows": rows}
+    out_dir = EXAMS / a.out
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "results.json").write_text(json.dumps(out, indent=1))
+    for x in rows:
+        shutil.rmtree(config.RUNS / x["copy"], ignore_errors=True)
+    print(f"caught {out['caught']}/{out['broken']} broken copies for the planted reason; "
+          f"passed {out['clean_passed']}/{out['clean']} untouched copies")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,13 @@
+{
+ "model": "bytedance/seedream/v5.5/layerize",
+ "image": "demo/img/ebike.jpg",
+ "calls": [
+  {
+   "prompt": "Separate this e-bike into its parts, each as its own layer: rear wheel (tire, rim, spokes, hub, cassette), front wheel (tire, rim, spokes, hub, brake disc), frame and fork, battery pack on the down tube, handlebar and stem with grips, saddle and seat post, crank with chainring, pedals and chain, rear derailleur, rear rack, front fender, rear fender, headlight, rear light. Keep the plain background as the base."
+  },
+  {
+   "layer": "front wheel",
+   "prompt": "Separate this bicycle front wheel into exactly two layers: 1 the front disc brake, meaning the silver brake rotor and the black caliper; 2 the front wheel itself (tire, rim, spokes, hub) with nothing of the brake. The base is the empty background."
+  }
+ ]
+}

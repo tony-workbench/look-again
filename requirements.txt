@@ -1,0 +1,10 @@
+dapr==1.19.0
+fastapi==0.165.2
+uvicorn==0.54.0
+httpx==0.28.1   # crewai 1.15 needs ~=0.28.1
+neo4j==6.4.1
+pydantic==2.12.5   # the version crewai 1.15 and fastapi 0.165 agree on
+crewai==1.15.50   # the model work as a crew of three agents (lookagain/crew.py); Python 3.10-3.13
+rulegate @ git+https://github.com/tony-workbench/rulegate@e5340c348a7ab4858c998b7b9ca98e9c9130c3ef   # checks every order (brings relate-db)
+# anthropic   # only with a real model (ANTHROPIC_API_KEY + LA_MODEL)
+pytest

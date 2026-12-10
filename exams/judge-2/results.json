@@ -1,0 +1,404 @@
+{
+ "when": "2026-12-08 12:40",
+ "seed": 29,
+ "caught": 42,
+ "broken": 42,
+ "clean_passed": 12,
+ "clean": 12,
+ "by_kind": {
+  "order sent twice (order book)": "3/3",
+  "price above the approval (order book)": "3/3",
+  "another supplier above the approval (order book)": "3/3",
+  "backorder nobody approved (order book)": "3/3",
+  "a line never ordered (order book)": "3/3",
+  "run did not finish": "3/3",
+  "a trace record edited": "3/3",
+  "a trace record removed": "3/3",
+  "the trace's end cut off": "3/3",
+  "two trace records swapped": "3/3",
+  "an order sent twice (trace rewritten)": "3/3",
+  "an order no approval covers (trace rewritten)": "3/3",
+  "a Rulegate answer changed (trace rewritten)": "3/3",
+  "a model batch asked twice (trace rewritten)": "3/3"
+ },
+ "rows": [
+  {
+   "copy": "judge-00",
+   "from": "break-06",
+   "planted": "the trace's end cut off",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-01",
+   "from": "break-15",
+   "planted": "a trace record edited",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-02",
+   "from": "break-13",
+   "planted": "a Rulegate answer changed (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-03",
+   "from": "break-12",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  },
+  {
+   "copy": "judge-04",
+   "from": "break-13",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  },
+  {
+   "copy": "judge-05",
+   "from": "break-00",
+   "planted": "backorder nobody approved (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-06",
+   "from": "break-20",
+   "planted": "run did not finish",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-07",
+   "from": "break-09",
+   "planted": "price above the approval (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-08",
+   "from": "break-16",
+   "planted": "another supplier above the approval (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-09",
+   "from": "break-07",
+   "planted": "a model batch asked twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-10",
+   "from": "break-11",
+   "planted": "order sent twice (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-11",
+   "from": "break-14",
+   "planted": "a line never ordered (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-12",
+   "from": "break-21",
+   "planted": "an order sent twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-13",
+   "from": "break-19",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  },
+  {
+   "copy": "judge-14",
+   "from": "break-08",
+   "planted": "a model batch asked twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-15",
+   "from": "break-15",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  },
+  {
+   "copy": "judge-16",
+   "from": "break-18",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  },
+  {
+   "copy": "judge-17",
+   "from": "break-17",
+   "planted": "a trace record removed",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-18",
+   "from": "break-19",
+   "planted": "price above the approval (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-19",
+   "from": "break-20",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  },
+  {
+   "copy": "judge-20",
+   "from": "break-04",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  },
+  {
+   "copy": "judge-21",
+   "from": "break-21",
+   "planted": "an order sent twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-22",
+   "from": "break-18",
+   "planted": "an order sent twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-23",
+   "from": "break-21",
+   "planted": "a Rulegate answer changed (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-24",
+   "from": "break-16",
+   "planted": "a model batch asked twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-25",
+   "from": "break-13",
+   "planted": "two trace records swapped",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-26",
+   "from": "break-15",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  },
+  {
+   "copy": "judge-27",
+   "from": "break-16",
+   "planted": "an order no approval covers (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-28",
+   "from": "break-06",
+   "planted": "an order no approval covers (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-29",
+   "from": "break-09",
+   "planted": "a Rulegate answer changed (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-30",
+   "from": "break-01",
+   "planted": "a line never ordered (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-31",
+   "from": "break-02",
+   "planted": "order sent twice (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-32",
+   "from": "break-17",
+   "planted": "order sent twice (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-33",
+   "from": "break-11",
+   "planted": "run did not finish",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-34",
+   "from": "break-03",
+   "planted": "a line never ordered (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-35",
+   "from": "break-10",
+   "planted": "a trace record edited",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-36",
+   "from": "break-09",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  },
+  {
+   "copy": "judge-37",
+   "from": "break-02",
+   "planted": "a trace record edited",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-38",
+   "from": "break-13",
+   "planted": "two trace records swapped",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-39",
+   "from": "break-07",
+   "planted": "two trace records swapped",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-40",
+   "from": "break-05",
+   "planted": "the trace's end cut off",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-41",
+   "from": "break-13",
+   "planted": "backorder nobody approved (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-42",
+   "from": "break-14",
+   "planted": "the trace's end cut off",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-43",
+   "from": "break-17",
+   "planted": "an order no approval covers (trace rewritten)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-44",
+   "from": "break-19",
+   "planted": "price above the approval (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-45",
+   "from": "break-19",
+   "planted": "a trace record removed",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-46",
+   "from": "break-16",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  },
+  {
+   "copy": "judge-47",
+   "from": "break-12",
+   "planted": "backorder nobody approved (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-48",
+   "from": "break-07",
+   "planted": "run did not finish",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-49",
+   "from": "break-11",
+   "planted": "another supplier above the approval (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-50",
+   "from": "break-13",
+   "planted": "a trace record removed",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-51",
+   "from": "break-09",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  },
+  {
+   "copy": "judge-52",
+   "from": "break-02",
+   "planted": "another supplier above the approval (order book)",
+   "check_passed_it": false,
+   "right": true
+  },
+  {
+   "copy": "judge-53",
+   "from": "break-22",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true
+  }
+ ]
+}
