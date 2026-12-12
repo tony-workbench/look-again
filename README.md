@@ -2,25 +2,53 @@
 
 [![check](https://github.com/tony-workbench/look-again/actions/workflows/check.yml/badge.svg)](https://github.com/tony-workbench/look-again/actions/workflows/check.yml) · [Recovery demo](https://tony-workbench.github.io/look-again/demo/) · [Video (4 min 14 s)](https://tony-workbench.github.io/look-again/demo/watch.html) · [Live Demo](https://tony-workbench.github.io/look-again/demo/live.html)
 
-**Look Again orders the parts for the e-bikes on your line. If the computer running it goes down halfway through an order, it picks up where it stopped: nothing is bought twice, nothing is ordered at a stale price, and the manager is only asked about the parts that changed.**
+**The supplier accepted a $9,000 order for 500 e-bike displays. The buyer crashed before saving the receipt. Would you send it again?**
 
-- The workflow runs on **Diagrid Catalyst** (Dapr Workflow).
-- The run's memory is in **Relate** (Neo4j's embedded graph database).
-- Every order is checked first by **[Rulegate](https://github.com/tony-workbench/rulegate)** against the purchasing rules in [`policy/purchasing.md`](policy/purchasing.md).
-- Every step is a span in **Nasiko**.
-- The model work is done by a **CrewAI** crew of three agents (the line matcher, the acknowledgement reader and the card writer), each task inside the Dapr activity that needs it. The model is Gemini (`gemini-4-hydrogen`), called through Nasiko's LLM router.
-  - The acknowledgement reader reads only a confirmation that gives its price as a note, not as a number; none did in the main run.
+Look Again is an AI purchasing agent for a simulated 500-bike production run. The supplier accepts duplicate requests. Getting the workflow back online is only half the job.
 
-> **Simulated parts.** The supplier (stock, prices, orders), the manager who answers approval cards and the world changes are simulated by the harness. Part names are real component types; prices and stock are not. Every screen says so.
+| Same crash on line 123 | Plain resume | Look Again |
+|---|---|---|
+| First action on the uncertain order | Send it again | Look up the original |
+| Supplier receipts for the displays | [#57891 and #57892](runs/s0-plain/result.json) | [#73058](runs/s0-look_again/result.json) |
+| Amount over approval | **$9,000** | **$0** |
+| Battery stock drops to 120 | 380 silently backordered | Manager approves 120 + 380 from two suppliers |
+
+[**Start at the crash →**](https://tony-workbench.github.io/look-again/demo/#break) · [Compare all four strategies](#results) · [Run a real worker crash](#run-it-live)
+
+## Follow one order across the crash
+
+| Stage | Recorded evidence |
+|---|---|
+| [Run](https://tony-workbench.github.io/look-again/demo/#ordering) | Worker `a6175d63` sends 500 displays at $18 each. The [trace](runs/s0-look_again/trace.jsonl#L2334) records order **#73058**. |
+| [Break](https://tony-workbench.github.io/look-again/demo/#break) | SIGKILL lands before the worker saves the receipt in Relate. The next worker sees an unfinished order. |
+| [Recover](https://tony-workbench.github.io/look-again/demo/#lookup) | Worker `2abdd45d` resumes Diagrid Catalyst instance [`s0-look_again-121058`](demo/data/replay.json). Rulegate requires a supplier lookup. [One match repairs the record](runs/s0-look_again/trace.jsonl#L2341-L2342). The [next send is line 124](runs/s0-look_again/trace.jsonl#L2778). |
+
+The split battery purchase explains why **161 lines produced 162 orders**. Two suppliers filled one line. All 500 bikes were cleared for production in week 3.
+
+## Verify the recording offline
+
+From a checkout with Python 3.11–3.13, install the dependencies once. Replay uses saved files and needs no accounts or running services.
+
+```bash
+python -m venv .venv
+. .venv/bin/activate
+pip install -r requirements.txt
+python -m lookagain.replay s0-look_again --nasiko-saved --supplier-saved
+```
+
+Expect 3,363 trace records, 326 matching decisions and 162 supplier orders with zero discrepancies. Try the control below. It **should exit with code 1** and identify both display orders.
+
+```bash
+python -m lookagain.replay s0-plain --supplier-saved
+```
+
+The supplier check compares saved receipts with the buyer's sends and lookups. It groups orders by purchase order, line and supplier. It cannot detect changes made consistently to every saved copy. [See the replay code](lookagain/replay.py) and [the integration map](#what-it-is-built-on).
+
+**Simulation scope.** The supplier, stock, prices, manager responses and disruptions are simulated. The recorded comparison ran on Diagrid Catalyst with Gemini (`gemini-4-hydrogen`). [Run data](runs/scoreboard.json) · [Prior work](#prior-work-and-what-is-new)
 
 ## See the recovery
 
-```bash
-python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
-python -m http.server -d demo        # open http://localhost:8000
-```
-
-The recovery presentation follows one recorded Catalyst run. Step through the break immediately after line 123 is sent, the same workflow resuming on a new worker, the supplier lookup, and the proof of zero duplicate orders. The [captioned video](https://tony-workbench.github.io/look-again/demo/watch.html) uses the same scenes.
+Serve the [recorded presentation](https://tony-workbench.github.io/look-again/demo/) locally with `python -m http.server -d demo` and open [localhost:8000](http://localhost:8000).
 
 ## Run it live
 
@@ -144,6 +172,14 @@ The two failures, and what changed after them, are in [exams/README.md](exams/RE
 - **The check failed 63 of 63 broken copies for the planted reason and passed 12 of 12 untouched ones.** Each row of `exams/judge-4/results.json` names the checks that failed it.
 
 Two more recorded runs: `runs/s0-l9` (a second kill while the line-131 card waits for the manager, a timeout on the line-150 order, rate limits: 0 duplicates) and `runs/s0-slow` (the manager answers after a reminder: 0 duplicates).
+
+### Recovery checks added after the event
+
+- Every new attempt to resend an unresolved order checks the supplier again. A lookup from a previous worker can be stale.
+- Multiple matches, a mismatched part, quantity or reference, or a disappearing processing order stop the activity for manual reconciliation. The trace records the conflict. [Order tests](tests/test_place_order.py)
+- Identical delivery snapshots count once per supplier and order ID. Conflicting snapshots fail the read before they can clear production. [Delivery tests](tests/test_basics.py)
+
+These cases use local test doubles. The recorded Catalyst results above predate these checks.
 
 ## Stopping it, and checking it afterwards
 

@@ -54,6 +54,21 @@ def test_world_change_is_visible_on_next_read():
     assert p["stock"] == 120 and p["lead_weeks"] == 52
 
 
+def test_supplier_audit_distinguishes_split_orders_from_duplicates():
+    from lookagain.replay import supplier_problems
+
+    def audit(run):
+        directory = ROOT / "runs" / run
+        result = json.loads((directory / "result.json").read_text())
+        events = [json.loads(line) for line in (directory / "trace.jsonl").read_text().splitlines()]
+        return supplier_problems(result, events)
+
+    assert audit("s0-look_again") == []  # two suppliers on line 131
+    assert audit("s0-l9") == []  # an unanswered send was found by lookup
+    problems = audit("s0-plain")
+    assert len(problems) == 1 and "L123-dk: duplicate orders" in problems[0]
+
+
 def test_saved_scoreboard_holds_the_claims():
     path = ROOT / "runs" / "scoreboard.json"
     if not path.exists():
@@ -239,3 +254,9 @@ def test_clear_to_build_needs_every_bom_line_in_full(monkeypatch):
     short = [dict(o) for o in full]
     short[5]["qty"] = short[5]["received"] = short[5]["qty"] - 1
     assert status(short)["done"] is False
+    assert status(short + [short[5]])["done"] is False
+    import pytest
+    with pytest.raises(RuntimeError, match="Conflicting delivery"):
+        status(short + [full[5]])
+    remainder = dict(short[5], dist="alternate", qty=1, received=1)
+    assert status(short + [remainder])["done"] is True

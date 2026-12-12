@@ -411,7 +411,11 @@ def _ask_rules(inp: dict, po: str, line: int, dist: str, ref: str, rec: dict | N
     v = rules.check(db, kind, where, why, run_id, inst, line)
     _decided(run_id, inst, po, line, dist, v)
     sent_how = "sent"
-    if v["decision"] == "do_first" and "order.lookup" in v["first"]:   # look it up first, even if the approval is stale too
+    # A prior lookup can satisfy Rulegate even when a worker died before sending.
+    # An old miss is never evidence that the supplier still has no order.
+    needs_lookup = v["decision"] == "do_first" and "order.lookup" in v["first"]
+    stale_lookup = kind == "order.resend" and v["decision"] == "allow" and inp.get("after_check") != "resend"
+    if needs_lookup or stale_lookup:
         done = _settle_unknown(inp, po, line, dist, ref, "MUST_LOOKUP")
         rules.note(db, "order.lookup", where, "looked up: " + (done or {}).get("how", "not found"), run_id, inst, line)
         if done:
@@ -447,6 +451,24 @@ def _decided(run_id: str, inst: str, po: str, line: int, dist: str, v: dict) -> 
         graph.save_decision(po, line, dist, v)
 
 
+def _receipt_conflict(rows: list[dict], expected: dict) -> str | None:
+    """A processing row only carries its line and supplier. A final receipt must match in full."""
+    if len(rows) > 1:
+        return "multiple supplier orders"
+    if not rows:
+        return None
+    row = rows[0]
+    if row.get("status") == "processing":
+        if row.get("line") != expected["line"] or row.get("dist") != expected["dist"]:
+            return "processing order does not match the requested order"
+        return None
+    if row.get("status") not in ("open", "accepted") or type(row.get("order_id")) is not int or row["order_id"] <= 0:
+        return "invalid supplier receipt"
+    if any(row.get(k) != value for k, value in expected.items()):
+        return "supplier receipt does not match the requested order"
+    return None
+
+
 def _settle_unknown(inp: dict, po: str, line: int, dist: str, ref: str, reason: str) -> dict | None:
     """An order whose result we never saw: look it up by PO + line at the distributor.
     Found -> complete the record and send nothing. Still processing -> record as pending,
@@ -454,6 +476,8 @@ def _settle_unknown(inp: dict, po: str, line: int, dist: str, ref: str, reason: 
     and only then return None so the caller sends it."""
     run_id, inst = _ctxinfo(inp)
     found, attempt = [], 0
+    expected = {"customer_ref": ref, "line": line, "dist": dist, "mpn": BY_LINE[line].mpn, "qty": inp["qty"]}
+    processing_seen = False
     waits = [0.0] + [config.scaled(config.CLIENT_TIMEOUT_S) * 2 ** k for k in range(config.LATE_LANDING_RECHECKS)]
     for wait in waits:
         time.sleep(wait)
@@ -461,15 +485,30 @@ def _settle_unknown(inp: dict, po: str, line: int, dist: str, ref: str, reason: 
             r = _call(inp, "GET", "/orders", params={"po": po, "line": line, "dist": dist},
                       line=line, name="lookup_order")
             found = r.json()["orders"]
+            conflict = _receipt_conflict(found, expected)
+            if not found and processing_seen:
+                conflict = "processing order disappeared"
+            if conflict:
+                trace.emit(run_id, inst, "step", "lookup_order", line=line, reason=reason, dist=dist,
+                           status="conflict", detail=conflict, found=len(found), order_ids=[o.get("order_id") for o in found])
+                raise RuntimeError(f"{ref}: {conflict}, manual reconciliation required")
             trace.emit(run_id, inst, "step", "lookup_order", line=line, reason=reason, attempt=attempt, dist=dist,
-                       found=len(found), found_status=[o["status"] for o in found])
+                       found=len(found), found_status=[o["status"] for o in found],
+                       order_ids=[o["order_id"] for o in found])
             attempt += 1
-            if found and all(o["status"] == "processing" for o in found):
+            if found and found[0]["status"] == "processing":
+                processing_seen = True
                 time.sleep(config.scaled(config.PROCESSING_WAIT_S))
                 continue
             break
         if found:
             break
+    if not found and inp.get("check"):
+        existing = graph.order_get(po, line, dist)
+        if existing and existing["status"] != "sent":
+            trace.emit(run_id, inst, "step", "lookup_order", line=line, reason=reason, dist=dist,
+                       status="conflict", detail="previously recorded order disappeared", found=0)
+            raise RuntimeError(f"{ref}: {existing['status']} order disappeared, manual reconciliation required")
     if found and found[0]["status"] != "processing":
         o = found[0]
         with trace.span(run_id, inst, "repair", "merge_half_record", line=line, reason="REPAIR", tool_calls=0):
@@ -834,7 +873,14 @@ def delivery_status(ctx, inp: dict) -> dict:
     run_id, inst = _ctxinfo(inp)
     _kill_point(inp, f"ctb:{inp['week']}")
     r = _call(inp, "GET", "/deliveries", params={"po": inp["po"]}, line=None, name="delivery_status")
-    orders = r.json()["orders"]
+    # Each delivery row is a cumulative snapshot, not a shipment delta.
+    unique = {}
+    for row in r.json()["orders"]:
+        key = (row["dist"], row["order_id"])
+        if key in unique and unique[key] != row:
+            raise RuntimeError(f"Conflicting delivery snapshots for {key}")
+        unique[key] = row
+    orders = list(unique.values())
     start = rules.RULESET["limits"]["build"]["start_week"]
     by: dict[int, dict] = {}
     for o in orders:

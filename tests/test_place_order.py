@@ -67,16 +67,71 @@ def test_the_order_is_recorded_in_rulegate_before_it_goes_out(world):
     assert steps == [("decision", "allow"), ("note", "order.place"), ("POST", "submit_order"), ("linked",)]
 
 
+def supplier_order(**changes):
+    return {"status": "accepted", "order_id": 5, "qty": 500, "unit_price": 10.0, "backorder": 0,
+            "charged_unit_price": 10.0, "line": 7, "mpn": A.BY_LINE[7].mpn, "dist": "dk",
+            "customer_ref": "PO-L007-dk", **changes}
+
+
+@pytest.mark.parametrize("change", [{"qty": 499}, {"customer_ref": "foreign"}, {"mpn": "wrong"},
+                                   {"dist": "other"}, {"line": 8}, {"status": "cancelled"}, {"order_id": -1}])
+def test_conflicting_receipt_cannot_complete_or_resend(world, change):
+    world.record = {"status": "sent", "order_id": None, "qty": 500}
+    world.found = [supplier_order(**change)]
+    with pytest.raises(RuntimeError, match="manual reconciliation"):
+        order(world)
+    assert not any(step[0] in ("POST", "complete") for step in world.log)
+
+
+def test_two_supplier_orders_stop_even_a_manager_resend(world):
+    world.found = [supplier_order(), supplier_order(order_id=6)]
+    with pytest.raises(RuntimeError, match="multiple supplier orders"):
+        answered(world, "resend")
+    assert world.log == [("GET", "lookup_order")]
+
+
+def test_previous_lookup_cannot_authorize_a_blind_resend(world):
+    world.record = {"status": "sent", "qty": 500}
+    rules.note(world.db, "order.lookup", rules.target(7, "dk"), "not found before crash")
+    world.found = [supplier_order()]
+    assert order(world)["how"] == "found_by_lookup"
+    assert ("POST", "submit_order") not in world.log
+
+
+def test_processing_then_empty_is_not_a_safe_miss(world, monkeypatch):
+    world.record = {"status": "sent", "qty": 500}
+    replies = iter([[{"line": 7, "dist": "dk", "status": "processing", "order_id": -1}], []])
+
+    def lookup(inp, method, url, **kwargs):
+        assert method == "GET"
+        return SimpleNamespace(json=lambda: {"orders": next(replies)})
+
+    monkeypatch.setattr(A, "_call", lookup)
+    monkeypatch.setattr(config, "PROCESSING_WAIT_S", 0)
+    with pytest.raises(RuntimeError, match="processing order disappeared"):
+        order(world)
+    from lookagain import replay
+    report = replay.check(world.run)
+    assert not report["ok"] and report["lookup_conflicts"] == ["line 7: processing order disappeared"]
+
+
+def test_processing_order_disappears_after_restart(world):
+    world.record = {"status": "processing", "qty": 500}
+    with pytest.raises(RuntimeError, match="processing order disappeared"):
+        order(world)
+    assert ("POST", "submit_order") not in world.log
+
+
 def test_a_half_written_order_is_looked_up_before_anything_else(world):
     world.record = {"status": "sent", "order_id": None, "qty": 500}
-    world.found = [{"status": "accepted", "order_id": 5, "qty": 500, "unit_price": 10.0, "backorder": 0, "charged_unit_price": 10.0}]
+    world.found = [supplier_order()]
     assert order(world)["how"] == "found_by_lookup"
     assert ("POST", "submit_order") not in world.log
 
 
 def test_an_expired_approval_does_not_skip_the_lookup_of_a_half_written_order(world):
     world.record, world.expires = {"status": "sent", "order_id": None, "qty": 500}, time.time() - 1
-    world.found = [{"status": "accepted", "order_id": 5, "qty": 500, "unit_price": 10.0, "backorder": 0, "charged_unit_price": 10.0}]
+    world.found = [supplier_order()]
     assert order(world)["how"] == "found_by_lookup"   # found, so nothing goes back to the manager
     assert ("GET", "lookup_order") in world.log and ("POST", "submit_order") not in world.log
 
@@ -131,7 +186,7 @@ def test_an_order_that_lands_while_the_manager_checks_is_found_and_not_sent_twic
     _no_answer_first(world, monkeypatch)
     order(world)
     world.record = {"status": "sent", "order_id": None, "qty": 500}
-    world.found = [{"status": "accepted", "order_id": 5, "qty": 500, "unit_price": 10.0, "backorder": 0, "charged_unit_price": 10.0}]
+    world.found = [supplier_order()]
     assert answered(world, "resend")["how"] == "found_by_lookup"
     assert world.log.count(("POST", "submit_order")) == 0
 

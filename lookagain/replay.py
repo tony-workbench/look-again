@@ -195,6 +195,8 @@ def _with_rulegate(out: dict, tr: list[dict], receipts, approval, sends) -> dict
 
 def _finish(out: dict, tr: list[dict]) -> dict:
 
+    out["lookup_conflicts"] = [f"line {t['line']}: {t['detail']}" for t in tr
+                               if t["name"] == "lookup_order" and t.get("status") == "conflict"]
     twice, last_lookup = [], {}
     seen = defaultdict(int)
     for t in tr:
@@ -244,7 +246,7 @@ def _finish(out: dict, tr: list[dict]) -> dict:
     c = out["chain"]
     out["ok"] = not (c["problems"] or out["decisions_wrong"] or out["orders_not_covered"] or twice
                      or out["model_batches_redone"] or out["expedites_paid_twice"] or out["expedites_not_allowed"]
-                     or out["expedites_for_nothing"])
+                     or out["expedites_for_nothing"] or out["lookup_conflicts"])
     return out
 
 
@@ -263,16 +265,65 @@ def check(run: str, witness: bool = False, saved: bool = False) -> dict:
     return out
 
 
+def supplier_problems(result: dict, events: list[dict]) -> list[str]:
+    """Cross-check the supplier snapshot against successful sends and recovered orders."""
+    problems = []
+    receipts = defaultdict(list)
+    for row in result["orders"]:
+        key = (row["line"], row["dist"])
+        ref = f"{result['po']}-L{row['line']:03d}-{row['dist']}"
+        if row["po"] != result["po"] or row["customer_ref"] != ref:
+            problems.append(f"{ref}: wrong purchase reference")
+        if key in receipts:
+            problems.append(f"{ref}: duplicate orders {receipts[key][0]} and {row['order_id']}")
+        receipts[key].append(row["order_id"])
+
+    observed = set()
+    for event in events:
+        if event["kind"] != "step":
+            continue
+        key = (event.get("line"), event.get("dist", "dk"))
+        if event["name"] == "submit_order" and event.get("order_id") is not None:
+            observed.add(key)
+            if key in receipts and event["order_id"] != -1 and event["order_id"] not in receipts[key]:
+                problems.append(f"{key}: supplier did not confirm order {event['order_id']}")
+        elif event["name"] == "lookup_order" and event.get("found"):
+            observed.add(key)
+            for order_id in event.get("order_ids", []):  # Older traces only recorded the count.
+                if order_id != -1 and order_id not in receipts.get(key, ()):
+                    problems.append(f"{key}: lookup returned unconfirmed order {order_id}")
+    for key in sorted(observed - receipts.keys()):
+        problems.append(f"{key}: missing from supplier snapshot")
+    for key in sorted(receipts.keys() - observed):
+        problems.append(f"{key}: supplier order without a send or lookup in the trace")
+    return problems
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("run")
     ap.add_argument("--nasiko", action="store_true", help="also compare the trace file with the copy Nasiko kept")
     ap.add_argument("--nasiko-saved", action="store_true",
                     help="the same comparison against the span list kept with the run (nasiko-spans.json), without Nasiko")
+    ap.add_argument("--supplier-saved", action="store_true",
+                    help="compare the trace with the supplier orders saved in result.json")
     a = ap.parse_args()
     if not trace.path(a.run).exists():
         sys.exit(f"no trace for {a.run} in {config.RUNS}")
     r = check(a.run, witness=a.nasiko or a.nasiko_saved, saved=a.nasiko_saved)
+    if a.supplier_saved:
+        snapshot = config.RUNS / a.run / "result.json"
+        if not snapshot.exists():
+            sys.exit(f"no supplier snapshot for {a.run}")
+        result = json.loads(snapshot.read_text())
+        if result.get("run") != a.run or not isinstance(result.get("orders"), list):
+            sys.exit(f"invalid supplier snapshot for {a.run}")
+        problems = supplier_problems(result, trace.read(a.run))
+        print(f"Supplier snapshot: {len(result['orders'])} orders, discrepancies: {len(problems)}")
+        for problem in problems[:20]:
+            print("  ", problem)
+        if problems:
+            r["ok"] = False
     c = r["chain"]
     print(f"hash chain: {c['records']} records, {len(c['problems'])} problems"
           + (f", {len(c['cut_by_kill'])} cut short by a kill" if c["cut_by_kill"] else "")
@@ -286,6 +337,8 @@ def main() -> None:
     print(f"orders sent: {r['orders_sent']}, not covered by an approval: {len(r['orders_not_covered'])}")
     for w in r["orders_not_covered"][:20]:
         print("  ", w)
+    for conflict in r["lookup_conflicts"]:
+        print("Supplier conflict:", conflict)
     print(f"sent twice: {len(r['sent_twice'])}, model batches redone: {len(r['model_batches_redone'])}")
     if "nasiko" in r:
         w = r["nasiko"]

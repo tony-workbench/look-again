@@ -30,8 +30,8 @@ jobs:
         run: pip install -r requirements.txt
       - name: Tests
         run: python -m pytest -q tests
-      - name: The committed runs check out from their traces alone
-        run: for r in runs/s0-look_again runs/s0-l9; do python -m lookagain.replay "$(basename "$r")" --nasiko-saved; done
+      - name: Verify saved traces against Nasiko and supplier orders
+        run: for r in runs/s0-look_again runs/s0-l9; do python -m lookagain.replay "$(basename "$r")" --nasiko-saved --supplier-saved; done
       - name: Every packed break_it and recovery-1 run checks out from its records alone
         run: |
           t=$(mktemp -d); for f in records/*.tar.gz; do tar xzf "$f" -C "$t"; done

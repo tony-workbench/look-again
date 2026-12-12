@@ -125,7 +125,7 @@ function visuals(story, flow, score, why) {
       ${node(proof.instance === story.instance ? '1' : '—', 'workflow')}
       ${node(number(proof.sent_twice), 'duplicate orders', '', 'active')}
       ${node(number(proof.not_covered), 'unapproved orders', '', 'active')}
-    </div><p class="route"><b>Nasiko trace</b> · ${number(proof.records)} records across the crash</p>`,
+    </div><p class="route"><b>${story.instance}</b> · ${number(proof.records)} Nasiko records</p>`,
   };
 }
 
