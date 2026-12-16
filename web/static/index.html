@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look Again: resume a purchase run after a crash, re-ask only what changed</title>
+<meta name="description" content="The operator console: the scoreboard, the traces, open approvals and a live run.">
+<meta name="theme-color" content="#0f1115">
+<link rel="icon" href="/demo/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header>
+  <div class="brand"><h1>Look Again</h1><span>EB-1 e-bike · 161-line PO · 500 bikes</span></div>
+  <nav id="tabs" aria-label="Console">
+    <button data-tab="score" class="on">Scoreboard</button>
+    <button data-tab="trace">Trace before / after</button>
+    <a class="navlink" href="/demo/walkthrough.html">Recorded run</a>
+    <a class="navlink" href="/demo/live.html?live">Live run</a>
+    <button data-tab="inbox">Approvals</button>
+    <button data-tab="repairs">Repairs</button>
+    <button data-tab="brief">Run brief</button>
+    <button data-tab="audit">Audit</button>
+  </nav>
+  <div class="sim">Supplier, manager and director are simulated · waits shown <span id="scale"></span></div>
+</header>
+<main id="main" tabindex="-1">
+  <p id="notice" class="bad" role="alert"></p>
+  <section id="score" class="tab on">
+    <div class="story" id="story"></div>
+    <div id="cards" class="cards"></div>
+    <div class="live">
+      <b>Run it live:</b>
+      <select id="liveMode" aria-label="Way to recover"><option value="look_again">4 Look Again (ours)</option><option value="plain">2 Plain resume</option>
+        <option value="reapprove">3 Re-approve the whole PO</option><option value="scratch">1 Restart from scratch</option></select>
+      <button id="liveGo">Start, kill at line 123, restart</button>
+      <span id="liveState" aria-live="polite"></span>
+    </div>
+    <details class="defs"><summary>How each number is measured</summary><div id="defs"></div></details>
+  </section>
+
+  <section id="trace" class="tab">
+    <div class="pick"><label>Compare <select id="trA"></select></label> <label>with <select id="trB"></select></label></div>
+    <div class="twocol"><div id="trPaneA"></div><div id="trPaneB"></div></div>
+  </section>
+
+  <section id="inbox" class="tab">
+    <h2>Open asks</h2><div id="openAsks"></div>
+    <h2>What the manager was asked in <select id="inRun" aria-label="Run"></select></h2><div id="askHist"></div>
+  </section>
+
+  <section id="repairs" class="tab">
+    <div class="pick"><label>Run <select id="repRun"></select></label></div><div id="repOut"></div>
+  </section>
+
+  <section id="brief" class="tab">
+    <div class="pick"><label>Run <select id="brRun"></select></label></div><div id="brOut"></div>
+  </section>
+
+  <section id="audit" class="tab">
+    <div class="pick"><label>Run <select id="auRun"></select></label></div><div id="auOut"></div>
+  </section>
+</main>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

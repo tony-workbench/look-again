@@ -1,0 +1,40 @@
+{"id": "r1-01", "name": "The worker dies while reading the offer for early line 3.", "opt": {"kills": ["read:3"]}}
+{"id": "r1-02", "name": "The worker dies while reading the offer for middle line 87.", "opt": {"kills": ["read:87"]}}
+{"id": "r1-03", "name": "The worker dies while reading the offer for late line 158.", "opt": {"kills": ["read:158"]}}
+{"id": "r1-04", "name": "The worker dies just before sending the order for the very first line, 2.", "opt": {"kills": ["before_send:2"]}}
+{"id": "r1-05", "name": "The worker dies just before sending the order for middle line 74.", "opt": {"kills": ["before_send:74"]}}
+{"id": "r1-06", "name": "The worker dies just before sending the order for the very last line, 161.", "opt": {"kills": ["before_send:161"]}}
+{"id": "r1-07", "name": "The worker dies after line 9's order reached the supplier but before the answer came back.", "opt": {"kills": ["after_send:9"]}}
+{"id": "r1-08", "name": "The worker dies after line 103's order reached the supplier but before the answer came back.", "opt": {"kills": ["after_send:103"]}}
+{"id": "r1-09", "name": "The worker dies after line 147's order reached the supplier but before the answer came back.", "opt": {"kills": ["after_send:147"]}}
+{"id": "r1-10", "name": "The worker dies while the line matcher works on the first batch, 0.", "opt": {"kills": ["model:match:0"]}}
+{"id": "r1-11", "name": "The worker dies while the line matcher works on middle batch 4.", "opt": {"kills": ["model:match:4"]}}
+{"id": "r1-12", "name": "The worker dies while the line matcher works on the last batch, 8.", "opt": {"kills": ["model:match:8"]}}
+{"id": "r1-13", "name": "The supplier confirms line 57 seven percent above the ordered price and the worker dies as the acknowledgement reader hands it to the card writer.", "opt": {"kills": ["handoff:57"], "ack_up": {"57": 7}}}
+{"id": "r1-14", "name": "The worker dies in matcher batch 1, then again after line 29's order reached the supplier.", "opt": {"kills": ["model:match:1", "after_send:29"]}}
+{"id": "r1-15", "name": "The worker dies after sending line 66, then again right after sending the next line, 67.", "opt": {"kills": ["after_send:66", "after_send:67"]}}
+{"id": "r1-16", "name": "The worker dies reading line 118's offer, then dies again just before sending that same line's order.", "opt": {"kills": ["read:118", "before_send:118"]}}
+{"id": "r1-17", "name": "Three crashes in one run: in matcher batch 2, while reading line 41, and after sending line 159.", "opt": {"kills": ["model:match:2", "read:41", "after_send:159"]}}
+{"id": "r1-18", "name": "Line 96 crashes the worker three times in a row: while reading, before sending and after sending.", "opt": {"kills": ["read:96", "before_send:96", "after_send:96"]}}
+{"id": "r1-19", "name": "The worker dies after sending line 52 and the new worker is killed again just after it comes up.", "opt": {"kills": ["after_send:52"], "kill_on_restart": true}}
+{"id": "r1-20", "name": "The worker dies in matcher batch 7, stays down 90 seconds, and the new worker is killed again as it comes up.", "opt": {"kills": ["model:match:7"], "kill_on_restart": true, "down_s": 90}}
+{"id": "r1-21", "name": "The worker dies after sending line 35 and the supplier answers 503 for 45 seconds from that crash.", "opt": {"kills": ["after_send:35"], "supplier_down_s": 45}}
+{"id": "r1-22", "name": "The worker dies before sending line 142, is back after 5 seconds, but the supplier stays on 503 for 60 seconds.", "opt": {"kills": ["before_send:142"], "down_s": 5, "supplier_down_s": 60}}
+{"id": "r1-23", "name": "The next three order calls for line 88 are lost and the worker dies after line 88's order finally reaches the supplier.", "opt": {"kills": ["after_send:88"], "hang": ["lose:order:88*3"]}}
+{"id": "r1-24", "name": "Line 24's order answers only after the client times out (the order still lands) and the worker dies right after sending it.", "opt": {"kills": ["after_send:24"], "hang": ["order:24"]}}
+{"id": "r1-25", "name": "The offer read for line 112 hangs and the worker dies while reading that same offer.", "opt": {"kills": ["read:112"], "hang": ["product:112"]}}
+{"id": "r1-26", "name": "Line 77's order answers late, the next two order calls for line 78 are lost, the worker dies before sending 78, and the supplier is down 20 seconds.", "opt": {"kills": ["before_send:78"], "hang": ["order:77", "lose:order:78*2"], "supplier_down_s": 20}}
+{"id": "r1-27", "name": "The worker dies after sending line 131 and stays down 120 seconds while lines change at the supplier.", "opt": {"kills": ["after_send:131"], "down_s": 120}}
+{"id": "r1-28", "name": "The worker dies after sending line 61, stays down 75 seconds, and every approval of the PO runs out meanwhile.", "opt": {"kills": ["after_send:61"], "down_s": 75, "expire_while_down": true}}
+{"id": "r1-29", "name": "The worker is killed while line 131's card waits on the manager, stays down 30 seconds, and every approval runs out meanwhile.", "opt": {"kill_during_ask": 131, "down_s": 30, "expire_while_down": true}}
+{"id": "r1-30", "name": "The worker is killed while line 131's card waits on the purchasing manager.", "opt": {"kill_during_ask": 131}}
+{"id": "r1-31", "name": "The worker dies reading line 141's offer and is killed again while line 140's card waits on the manager.", "opt": {"kills": ["read:141"], "kill_during_ask": 140}}
+{"id": "r1-32", "name": "The worker is killed while line 123's card waits on the manager and the new worker is killed again as it comes up.", "opt": {"kill_during_ask": 123, "kill_on_restart": true}}
+{"id": "r1-33", "name": "The worker dies before sending line 45, someone presses Stop as the new worker restarts, the worker is killed while stopped, and Resume comes 4 seconds later.", "opt": {"kills": ["before_send:45"], "stop": {"at": "restart", "hold_s": 4, "kill": true}}}
+{"id": "r1-34", "name": "The worker dies after sending line 130, then Stop is pressed while line 131's card waits, the worker is killed while stopped, and Resume comes 7 seconds later.", "opt": {"kills": ["after_send:130"], "stop": {"at": "ask:131", "hold_s": 7, "kill": true}}}
+{"id": "r1-35", "name": "The worker dies after sending line 93, the supplier is down 30 seconds, and Stop is pressed when the breaker trips with an immediate Resume.", "opt": {"kills": ["after_send:93"], "supplier_down_s": 30, "stop": {"at": "breaker", "hold_s": 0, "kill": false}}}
+{"id": "r1-36", "name": "The supplier confirms changed line 131 twelve percent high and the worker dies as that line is handed to the card writer.", "opt": {"kills": ["handoff:131"], "ack_up": {"131": 12}}}
+{"id": "r1-37", "name": "Lines 19 and 150 come back 20 and 2 percent high and the worker dies at both handoffs to the card writer.", "opt": {"kills": ["handoff:19", "handoff:150"], "ack_up": {"19": 20, "150": 2}}}
+{"id": "r1-38", "name": "Line 83 comes back 9 percent high, the worker dies at its handoff, the supplier is down 15 seconds, and the new worker is killed again as it comes up.", "opt": {"kills": ["handoff:83"], "ack_up": {"83": 9}, "supplier_down_s": 15, "kill_on_restart": true}}
+{"id": "r1-39", "name": "The worker dies in matcher batch 3, then the next order call for line 64 is lost and the worker dies after line 64's order reaches the supplier.", "opt": {"kills": ["model:match:3", "after_send:64"], "hang": ["lose:order:64*1"]}}
+{"id": "r1-40", "name": "The worker dies in matcher batch 5 and again in batch 6, stays down 110 seconds, and every approval runs out meanwhile.", "opt": {"kills": ["model:match:5", "model:match:6"], "down_s": 110, "expire_while_down": true}}

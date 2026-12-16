@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; media-src 'self' https://tony-workbench.github.io; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="description" content="The recorded purchase of 161 e-bike parts, step by step: offers, signatures, orders, the crash, the lookup and the deliveries.">
+<meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15161A" media="(prefers-color-scheme: dark)">
+<title>Look Again: The recorded run, step by step</title>
+<link rel="canonical" href="https://tony-workbench.github.io/look-again/demo/live.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Look Again: The recorded run, step by step">
+<meta property="og:description" content="The recorded purchase of 161 e-bike parts, step by step: offers, signatures, orders, the crash, the lookup and the deliveries.">
+<meta property="og:url" content="https://tony-workbench.github.io/look-again/demo/live.html">
+<meta property="og:image" content="https://tony-workbench.github.io/look-again/docs/img/look-again.png">
+<meta property="og:image:alt" content="The run is back after a pulled plug: a plain restart would pay twice, Look Again asked the supplier first.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="img/parts/bike.webp" fetchpriority="high">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header>
+  <a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14s4-7 11-7 11 7 11 7-4 7-11 7S3 14 3 14z"/><circle cx="14" cy="14" r="3.5" fill="var(--sig)" stroke="none"/></svg><b>Look Again</b></a>
+  <nav class="views" aria-label="Screens"><a href="#story" data-view="story"><span class="the">The </span>run</a><a href="#workflow" data-view="workflow"><span class="the">The </span>workflow</a></nav>
+  <span class="sim">Purchase order EB-1 · 500 e-bikes · a recorded run · supplier, manager, prices and stock are simulated</span>
+</header>
+<div class="shell">
+<main id="main" tabindex="-1">
+  <nav class="live-entry" aria-label="More">
+    <a href="./">Try it yourself</a>
+    <a href="https://github.com/tony-workbench/look-again/blob/main/docs/run-it.md#run-it-live" id="live-entry">Run it locally</a>
+    <a href="watch.html">Video</a>
+  </nav>
+
+  <section id="story" data-view="story">
+    <div class="ops">
+      <div class="opsmain">
+        <div class="photo" id="rpPhoto"></div>
+      </div>
+      <aside class="opsside">
+        <span class="status" id="rpStatus"></span>
+        <h1 id="rpMsg" aria-live="polite"></h1>
+        <p class="rpbig" id="rpBig"></p>
+        <p class="uses" id="rpUse" aria-label="Apps used in this step"></p>
+        <ol class="stepper" id="rpDots"></ol>
+        <div class="rpctl"><button id="rpBack" aria-label="Back">&larr;</button><button id="rpPlay" class="primary">Play</button><button id="rpNext" aria-label="Next">&rarr;</button></div>
+        <span class="rpno" id="rpNo" hidden></span>
+      </aside>
+    </div>
+    <div class="panelrow prog"><div class="clock" id="rpClock"></div><div class="pgs" id="rpFloor"></div></div>
+    <div id="rpWide"></div>
+    <div id="apStore" hidden>
+      <div id="apTimeline" class="ap-time"></div>
+      <div id="apScope" class="ap-box"></div><div id="apNobody" class="ap-box"></div><div id="apUnknown" class="ap-box"></div>
+      <div id="apBrakes" class="ap-box"></div><div id="apPrice" class="ap-box"></div>
+    </div>
+  </section>
+
+  <section id="vWorkflow" data-view="workflow" hidden>
+    <h1 class="vhead">One durable workflow, checked again from its own trace</h1>
+    <div class="flow" id="rpFlow" aria-label="The workflow, step by step"></div>
+    <div class="proof" id="rpProof"></div>
+  </section>
+
+
+</main>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

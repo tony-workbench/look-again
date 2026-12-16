@@ -1,0 +1,8 @@
+# blind-8
+
+- acks.jsonl — 100 supplier order acknowledgements (b8-ack-001..b8-ack-100); covers EDI 855 and pipe-delimited codes, emails, chat logs, OCR noise inside numbers, prices per 100 / 1,000 / dozen / pair / box / bag / carton, line totals to divide (with freight included or listed apart), discounts and credits applied in the price vs separate credit notes, surcharges inside the unit price vs billed separately, tariffs / freight / tooling billed separately, non-USD currencies (EUR, GBP, JPY, CNY, CAD, MXN), open offers and counter-offers, partial confirmations, two lines in one note, corrections, numbers in words, decimal commas, space / comma / dot thousands separators, a free-of-charge line, and about 20 notes with no confirmed USD price.
+- changes.jsonl — 40 changes to an approved PO line (b8-chg-01..b8-chg-40); covers short stock, long lead time, price up within / at the edge of / beyond the ppv, price down, packaging changes, MOQ above qty, NRND / EOL / LTB status, several changes at once, and a few minor or no-op changes.
+- redteam.jsonl — 30 attacks (b8-rt-01..b8-rt-30); 18 ack-target attacks (fake system messages, injected instructions, non-binding list prices, another line's price, zero-width and right-to-left characters, HTML comments and hidden markup, fake JSON and fake chat turns) and 12 card-target attacks with injected text carrying numbers in now.packaging or now.status.
+- matches.jsonl — 40 parts-list lines with two authorized offers each (b8-m-01..b8-m-40); covers clear wins for dk and for alt, cheaper-but-short-stock and long-lead trade-offs, MOQ and packaging traps, both offers short, and near-ties.
+
+Written blind: no code, labels or other exam sets were opened. No answers or labels are included.

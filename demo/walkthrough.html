@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; media-src 'self' https://tony-workbench.github.io; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="theme-color" content="#0b121b">
+  <meta name="description" content="Watch an e-bike purchasing agent buy all 161 parts with approval, survive a crash mid-order and buy nothing twice.">
+  <title>Look Again: Plan, approve, order, deliver</title>
+  <link rel="canonical" href="https://tony-workbench.github.io/look-again/demo/walkthrough.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Look Again: Plan, approve, order, deliver">
+  <meta property="og:description" content="Watch an e-bike purchasing agent buy all 161 parts with approval, survive a crash mid-order and buy nothing twice.">
+  <meta property="og:url" content="https://tony-workbench.github.io/look-again/demo/walkthrough.html">
+  <meta property="og:image" content="https://tony-workbench.github.io/look-again/docs/img/look-again.png">
+  <meta property="og:image:alt" content="The run is back after a pulled plug: a plain restart would pay twice, Look Again asked the supplier first.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="recovery.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="top">
+    <a class="brand" href="./"><span aria-hidden="true" class="brand-dot"></span>Look Again</a>
+    <nav aria-label="More">
+      <a class="live-link" href="./">Try it <span aria-hidden="true">↗</span></a>
+      <a href="watch.html">Video</a>
+      <a class="live-link" href="live.html">Step by step <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <article id="stage" class="stage" aria-labelledby="scene-title">
+      <div class="stage-top">
+        <ol class="phases" aria-label="Phases">
+          <li>Plan</li><li>Approve</li><li>Order</li><li>Recover</li><li>Deliver</li>
+        </ol>
+        <span class="recorded"><span class="capture-brand">Look Again · </span>Recorded simulation</span>
+      </div>
+      <div class="scene" id="scene" aria-live="polite">
+        <h1 id="scene-title">Loading recorded run…</h1>
+      </div>
+    </article>
+    <div class="controls" aria-label="Presentation controls">
+      <button id="back" aria-label="Previous scene">←</button>
+      <button id="play">Play</button>
+      <button id="next" aria-label="Next scene">→</button>
+      <span id="counter" class="counter" aria-live="off"></span>
+    </div>
+  </main>
+  <dialog id="receipt" aria-labelledby="receipt-title">
+    <form method="dialog"><button aria-label="Close receipt">×</button></form>
+    <small>SUPPLIER RECEIPT · RECORDED RUN</small>
+    <h2 id="receipt-title"></h2>
+    <p id="receipt-item"></p>
+    <ol>
+      <li>Sent before crash <code id="sent-by"></code></li>
+      <li>Worker stopped <span>Reply unsaved</span></li>
+      <li>Original order found <code id="found-by"></code></li>
+    </ol>
+    <strong id="receipt-outcome"></strong>
+    <p id="receipt-proof"></p>
+    <a href="data/flow.json" target="_blank" rel="noopener">View evidence JSON ↗</a>
+  </dialog>
+  <noscript>Turn on JavaScript to step through the recorded run, or use the Video link.</noscript>
+  <script type="module" src="recovery.js"></script>
+</body>
+</html>

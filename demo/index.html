@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; media-src 'self' https://tony-workbench.github.io; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="description" content="Order a parts list from simulated suppliers in your browser, pull the plug halfway, and see it pick up without ordering anything twice.">
+<meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15161A" media="(prefers-color-scheme: dark)">
+<title>Look Again: order a parts list</title>
+<link rel="canonical" href="https://tony-workbench.github.io/look-again/demo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Look Again: order a parts list">
+<meta property="og:description" content="Order a parts list from simulated suppliers in your browser, pull the plug halfway, and see it pick up without ordering anything twice.">
+<meta property="og:url" content="https://tony-workbench.github.io/look-again/demo/">
+<meta property="og:image" content="https://tony-workbench.github.io/look-again/docs/img/look-again.png">
+<meta property="og:image:alt" content="The run is back after a pulled plug: a plain restart would pay twice, Look Again asked the supplier first.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="try.css">
+</head>
+<body class="try">
+<a class="skip" href="#main">Skip to the content</a>
+<header>
+  <a class="brand" href="index.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><b>Look Again</b></a>
+  <ol class="stages" id="stages" aria-label="Steps"></ol>
+  <button id="restart" class="quiet">Start over</button>
+</header>
+<main id="main" tabindex="-1" class="trymain">
+  <section class="stage" aria-live="polite">
+    <div id="stageBody"></div>
+    <div class="grid" id="grid" aria-label="Parts lines"></div>
+    <p class="legend" id="legend"></p>
+    <div id="detailBelow"></div>
+  </section>
+  <aside class="side">
+    <span class="status" id="status"></span>
+    <h1 id="title"></h1>
+    <p class="big" id="big"></p>
+    <div id="card"></div>
+    <div class="act" id="act"></div>
+    <div id="detail"></div>
+    <details class="log"><summary>What it remembers</summary><ol id="log"></ol></details>
+  </aside>
+</main>
+<div class="off" id="off" hidden><span>Power off</span></div>
+<footer class="simnote"><span>Simulated suppliers, prices and stock · saved on this device</span><nav aria-label="More"><a href="walkthrough.html">Recorded run</a><a href="live.html">Step by step</a><a href="watch.html">Video</a></nav></footer>
+<script type="module" src="try.js"></script>
+</body>
+</html>

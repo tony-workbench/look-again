@@ -1,0 +1,317 @@
+{
+ "s0-look_again-baseline-124240-L131": {
+  "execution": {
+   "workflowId": "s0-look_again-baseline-124240-L131",
+   "appId": "look-again",
+   "name": "ask_line",
+   "status": "completed",
+   "createdAt": "2026-12-09T20:45:03.896788275Z",
+   "startAt": "2026-12-09T20:45:03.903058359Z",
+   "endAt": "2026-12-09T20:45:15.030802854Z",
+   "executionTimeMs": 11128
+  },
+  "event_count": 29,
+  "history": [
+   {
+    "date": "2026-12-09T20:45:15.030802854Z",
+    "type": "ExecutionCompleted",
+    "name": "ask_line"
+   },
+   {
+    "date": "2026-12-09T20:45:14.858105734Z",
+    "type": "TaskCompleted",
+    "name": "place_order"
+   },
+   {
+    "date": "2026-12-09T20:45:14.642980152Z",
+    "type": "TaskScheduled",
+    "name": "place_order"
+   },
+   {
+    "date": "2026-12-09T20:45:14.4631818Z",
+    "type": "TaskCompleted",
+    "name": "place_order"
+   },
+   {
+    "date": "2026-12-09T20:45:14.202695135Z",
+    "type": "TaskScheduled",
+    "name": "place_order"
+   },
+   {
+    "date": "2026-12-09T20:45:14.027082025Z",
+    "type": "TaskCompleted",
+    "name": "record_receipts"
+   },
+   {
+    "date": "2026-12-09T20:45:13.847452785Z",
+    "type": "TaskScheduled",
+    "name": "record_receipts"
+   },
+   {
+    "date": "2026-12-09T20:45:13.658181046Z",
+    "type": "TaskCompleted",
+    "name": "read_offer"
+   },
+   {
+    "date": "2026-12-09T20:45:13.455874224Z",
+    "type": "TaskScheduled",
+    "name": "read_offer"
+   },
+   {
+    "date": "2026-12-09T20:45:13.276230754Z",
+    "type": "EventRaised",
+    "name": "director_line"
+   },
+   {
+    "date": "2026-12-09T20:45:12.408751745Z",
+    "type": "TimerCreated",
+    "name": null
+   },
+   {
+    "date": "2026-12-09T20:45:12.408749795Z",
+    "type": "TimerCreated",
+    "name": null
+   },
+   {
+    "date": "2026-12-09T20:45:12.220378695Z",
+    "type": "TaskCompleted",
+    "name": "request_approval"
+   },
+   {
+    "date": "2026-12-09T20:45:12.029531139Z",
+    "type": "TaskScheduled",
+    "name": "request_approval"
+   },
+   {
+    "date": "2026-12-09T20:45:11.849517686Z",
+    "type": "EventRaised",
+    "name": "decision"
+   },
+   {
+    "date": "2026-12-09T20:45:10.88335528Z",
+    "type": "TimerCreated",
+    "name": null
+   },
+   {
+    "date": "2026-12-09T20:45:10.88335373Z",
+    "type": "TimerCreated",
+    "name": null
+   },
+   {
+    "date": "2026-12-09T20:45:10.699333886Z",
+    "type": "TaskCompleted",
+    "name": "write_card"
+   },
+   {
+    "date": "2026-12-09T20:45:04.090582859Z",
+    "type": "TaskScheduled",
+    "name": "write_card"
+   },
+   {
+    "date": "2026-12-09T20:45:03.896788275Z",
+    "type": "ExecutionStarted",
+    "name": "ask_line"
+   }
+  ]
+ },
+ "s0-look_again-baseline-124240-ctb": {
+  "execution": {
+   "workflowId": "s0-look_again-baseline-124240-ctb",
+   "appId": "look-again",
+   "name": "clear_to_build",
+   "status": "completed",
+   "createdAt": "2026-12-09T20:46:50.466946579Z",
+   "startAt": "2026-12-09T20:46:50.466945059Z",
+   "endAt": "2026-12-09T20:46:51.406761108Z",
+   "executionTimeMs": 940
+  },
+  "event_count": 6,
+  "history": [
+   {
+    "date": "2026-12-09T20:46:51.406761108Z",
+    "type": "ExecutionCompleted",
+    "name": "clear_to_build"
+   },
+   {
+    "date": "2026-12-09T20:46:50.88103422Z",
+    "type": "TaskCompleted",
+    "name": "delivery_status"
+   },
+   {
+    "date": "2026-12-09T20:46:50.656118201Z",
+    "type": "TaskScheduled",
+    "name": "delivery_status"
+   },
+   {
+    "date": "2026-12-09T20:46:50.466946579Z",
+    "type": "ExecutionStarted",
+    "name": "clear_to_build"
+   }
+  ]
+ },
+ "s0-look_again-baseline-124240-ctb-R002": {
+  "execution": {
+   "workflowId": "s0-look_again-baseline-124240-ctb-R002",
+   "appId": "look-again",
+   "name": "replan_line",
+   "status": "completed",
+   "createdAt": "2026-12-09T20:46:07.764109334Z",
+   "startAt": "2026-12-09T20:46:07.770261536Z",
+   "endAt": "2026-12-09T20:46:20.279430658Z",
+   "executionTimeMs": 12510
+  },
+  "event_count": 23,
+  "history": [
+   {
+    "date": "2026-12-09T20:46:20.279430658Z",
+    "type": "ExecutionCompleted",
+    "name": "replan_line"
+   },
+   {
+    "date": "2026-12-09T20:46:20.094662756Z",
+    "type": "TaskCompleted",
+    "name": "expedite_order"
+   },
+   {
+    "date": "2026-12-09T20:46:19.852323355Z",
+    "type": "TaskScheduled",
+    "name": "expedite_order"
+   },
+   {
+    "date": "2026-12-09T20:46:19.649578321Z",
+    "type": "TaskCompleted",
+    "name": "record_replan"
+   },
+   {
+    "date": "2026-12-09T20:46:19.411603888Z",
+    "type": "TaskScheduled",
+    "name": "record_replan"
+   },
+   {
+    "date": "2026-12-09T20:46:19.168231387Z",
+    "type": "EventRaised",
+    "name": "director_line"
+   },
+   {
+    "date": "2026-12-09T20:46:18.288043171Z",
+    "type": "TimerCreated",
+    "name": null
+   },
+   {
+    "date": "2026-12-09T20:46:18.288041031Z",
+    "type": "TimerCreated",
+    "name": null
+   },
+   {
+    "date": "2026-12-09T20:46:18.108321121Z",
+    "type": "TaskCompleted",
+    "name": "request_approval"
+   },
+   {
+    "date": "2026-12-09T20:46:17.923330676Z",
+    "type": "TaskScheduled",
+    "name": "request_approval"
+   },
+   {
+    "date": "2026-12-09T20:46:17.738977239Z",
+    "type": "EventRaised",
+    "name": "replan"
+   },
+   {
+    "date": "2026-12-09T20:46:16.864046535Z",
+    "type": "TimerCreated",
+    "name": null
+   },
+   {
+    "date": "2026-12-09T20:46:16.864044325Z",
+    "type": "TimerCreated",
+    "name": null
+   },
+   {
+    "date": "2026-12-09T20:46:16.678757156Z",
+    "type": "TaskCompleted",
+    "name": "replan_card"
+   },
+   {
+    "date": "2026-12-09T20:46:07.950393662Z",
+    "type": "TaskScheduled",
+    "name": "replan_card"
+   },
+   {
+    "date": "2026-12-09T20:46:07.764109334Z",
+    "type": "ExecutionStarted",
+    "name": "replan_line"
+   }
+  ]
+ },
+ "s0-look_again-baseline-124240-ctb-R044": {
+  "execution": {
+   "workflowId": "s0-look_again-baseline-124240-ctb-R044",
+   "appId": "look-again",
+   "name": "replan_line",
+   "status": "completed",
+   "createdAt": "2026-12-09T20:46:07.764115534Z",
+   "startAt": "2026-12-09T20:46:07.776564821Z",
+   "endAt": "2026-12-09T20:46:14.697075102Z",
+   "executionTimeMs": 6921
+  },
+  "event_count": 16,
+  "history": [
+   {
+    "date": "2026-12-09T20:46:14.697075102Z",
+    "type": "ExecutionCompleted",
+    "name": "replan_line"
+   },
+   {
+    "date": "2026-12-09T20:46:14.508417737Z",
+    "type": "TaskCompleted",
+    "name": "expedite_order"
+   },
+   {
+    "date": "2026-12-09T20:46:14.287991323Z",
+    "type": "TaskScheduled",
+    "name": "expedite_order"
+   },
+   {
+    "date": "2026-12-09T20:46:14.108285582Z",
+    "type": "TaskCompleted",
+    "name": "record_replan"
+   },
+   {
+    "date": "2026-12-09T20:46:13.906133283Z",
+    "type": "TaskScheduled",
+    "name": "record_replan"
+   },
+   {
+    "date": "2026-12-09T20:46:13.718646304Z",
+    "type": "EventRaised",
+    "name": "replan"
+   },
+   {
+    "date": "2026-12-09T20:46:12.798154105Z",
+    "type": "TimerCreated",
+    "name": null
+   },
+   {
+    "date": "2026-12-09T20:46:12.798152075Z",
+    "type": "TimerCreated",
+    "name": null
+   },
+   {
+    "date": "2026-12-09T20:46:12.618120402Z",
+    "type": "TaskCompleted",
+    "name": "replan_card"
+   },
+   {
+    "date": "2026-12-09T20:46:07.958980221Z",
+    "type": "TaskScheduled",
+    "name": "replan_card"
+   },
+   {
+    "date": "2026-12-09T20:46:07.764115534Z",
+    "type": "ExecutionStarted",
+    "name": "replan_line"
+   }
+  ]
+ }
+}

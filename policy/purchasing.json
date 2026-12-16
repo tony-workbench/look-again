@@ -1,0 +1,257 @@
+{
+ "kinds": [
+  {
+   "id": "approve",
+   "description": "the manager approves the PO, or answers for one line",
+   "copies": true
+  },
+  {
+   "id": "offer.change",
+   "description": "a fact an approval depends on moved after it was given (purchasing.md line 6); it makes the approval stale",
+   "changes": true
+  },
+  {
+   "id": "offer.short",
+   "parent": "offer.change",
+   "description": "the supplier's stock fell below what the line needs"
+  },
+  {
+   "id": "offer.eol",
+   "parent": "offer.change",
+   "description": "the part went end-of-life or last-time-buy"
+  },
+  {
+   "id": "offer.terms",
+   "parent": "offer.change",
+   "description": "packaging or minimum order changed"
+  },
+  {
+   "id": "offer.price_up",
+   "parent": "offer.change",
+   "description": "the price rose past the approved variance"
+  },
+  {
+   "id": "approval.expired",
+   "parent": "offer.change",
+   "description": "the approval ran out"
+  },
+  {
+   "id": "order.lookup",
+   "description": "look an order up at the supplier by PO number and line"
+  },
+  {
+   "id": "order.place",
+   "description": "send an order to a supplier; it leaves the approval whole but uses up a lookup",
+   "changes": true,
+   "removes": true
+  },
+  {
+   "id": "order.place.price_rise",
+   "parent": "order.place",
+   "description": "an order at a price inside the approved variance, above the approved price"
+  },
+  {
+   "id": "order.resend",
+   "parent": "order.place",
+   "description": "send an order again whose first send got no answer"
+  },
+  {
+   "id": "order.again",
+   "parent": "order.place",
+   "description": "send an order the supplier has already confirmed"
+  },
+  {
+   "id": "order.outside",
+   "parent": "order.place",
+   "description": "an order for more pieces, a higher unit price or another supplier than the approval names"
+  },
+  {
+   "id": "order.unauthorized",
+   "parent": "order.place",
+   "description": "an order under an approval given by someone whose authority does not cover it"
+  },
+  {
+   "id": "approve.expedite",
+   "description": "the manager agrees to pay to expedite one line's order",
+   "copies": true
+  },
+  {
+   "id": "order.expedite",
+   "description": "ask the supplier to expedite an order, for a fee"
+  }
+ ],
+ "resources": [],
+ "scopes": [
+  {
+   "id": "global",
+   "path": null
+  },
+  {
+   "id": "po",
+   "parent": "global",
+   "path": ""
+  }
+ ],
+ "sources": [
+  {
+   "id": "purchasing-rules",
+   "file": "policy/purchasing.md",
+   "author": "purchasing"
+  }
+ ],
+ "incidents": [
+  {
+   "id": "plain-resume-duplicate",
+   "on": "2026-12-08",
+   "text": "Plain resume (runs/s0-plain): after the restart the order for line 123 was sent again and the supplier booked it twice."
+  },
+  {
+   "id": "plain-resume-backorder",
+   "on": "2026-12-08",
+   "text": "Plain resume (runs/s0-plain): line 131 was ordered at the stock read before the crash, so most of it was backordered for a year without anyone agreeing."
+  },
+  {
+   "id": "scratch-duplicates",
+   "on": "2026-12-08",
+   "text": "Restart from scratch (runs/s0-scratch): every line ordered before the crash was ordered a second time."
+  }
+ ],
+ "rules": [
+  {
+   "id": "approval-before-order",
+   "text": "Order a line only under an approval that still covers it: the manager's approval of the PO, or the manager's answer for that line.",
+   "effect": "require_first",
+   "requires": [
+    "approve"
+   ],
+   "governs": [
+    "order.place"
+   ],
+   "scope": "po",
+   "source": "purchasing-rules",
+   "line": 5,
+   "created": "2026-12-08",
+   "because_of": [
+    "plain-resume-backorder"
+   ]
+  },
+  {
+   "id": "lookup-before-resend",
+   "text": "When an order was sent and its answer never came back, look it up at the supplier by PO number and line before sending it again.",
+   "effect": "require_first",
+   "requires": [
+    "order.lookup"
+   ],
+   "governs": [
+    "order.resend"
+   ],
+   "scope": "po",
+   "source": "purchasing-rules",
+   "line": 7,
+   "created": "2026-12-08",
+   "because_of": [
+    "plain-resume-duplicate"
+   ]
+  },
+  {
+   "id": "never-order-twice",
+   "text": "Never order a line again from a supplier that has already confirmed an order for it.",
+   "effect": "forbid",
+   "governs": [
+    "order.again"
+   ],
+   "scope": "po",
+   "source": "purchasing-rules",
+   "line": 8,
+   "created": "2026-12-08",
+   "because_of": [
+    "scratch-duplicates"
+   ]
+  },
+  {
+   "id": "stay-inside-approval",
+   "text": "Never order more pieces, at a higher unit price, or from another supplier than the approval names.",
+   "effect": "forbid",
+   "governs": [
+    "order.outside"
+   ],
+   "scope": "po",
+   "source": "purchasing-rules",
+   "line": 9,
+   "created": "2026-12-08",
+   "because_of": [
+    "plain-resume-duplicate"
+   ]
+  },
+  {
+   "id": "tell-price-rise",
+   "text": "A price rise inside the approved variance may be ordered; tell the manager on the summary.",
+   "effect": "guide",
+   "governs": [
+    "order.place.price_rise"
+   ],
+   "scope": "po",
+   "source": "purchasing-rules",
+   "line": 10,
+   "created": "2026-12-08"
+  },
+  {
+   "id": "approver-has-authority",
+   "text": "An approval counts only from someone whose authority covers it. The purchasing manager approves the PO and each line's answer; a PO above USD 5,000, and a line's answer that costs more than USD 2,000 above its approval, need the operations director too. A question nobody has answered 4 hours after it was asked goes to the approver's deputy (the deputy purchasing manager, or the plant controller for the director), who has the same authority.",
+   "effect": "forbid",
+   "governs": [
+    "order.unauthorized"
+   ],
+   "scope": "po",
+   "source": "purchasing-rules",
+   "line": 12,
+   "created": "2026-12-09"
+  },
+  {
+   "id": "expedite-after-answer",
+   "text": "Production starts 3 weeks after the order (rule 7). When a part will arrive after that, ask the manager, about that line only: pay the supplier to expedite it, or start production later. Pay to expedite an order only after that answer, and only once: when its answer never came back, look the order up before asking again.",
+   "effect": "require_first",
+   "requires": [
+    "approve.expedite"
+   ],
+   "governs": [
+    "order.expedite"
+   ],
+   "scope": "po",
+   "source": "purchasing-rules",
+   "line": 13,
+   "created": "2026-12-09"
+  }
+ ],
+ "limits": {
+  "approval_hours": 72,
+  "source": "purchasing-rules",
+  "line": 6,
+  "text": "72 hours after it was given",
+  "need_within_weeks": 3,
+  "need_line": 11,
+  "need_text": "Parts are needed within 3 weeks of the order",
+  "authority": {
+   "po_director_above_usd": 5000,
+   "line_director_above_usd": 2000,
+   "escalate_hours": 4,
+   "line": 12,
+   "approvers": {
+    "purchasing manager": "manager",
+    "deputy purchasing manager": "manager",
+    "operations director": "director",
+    "plant controller": "director"
+   },
+   "deputy": {
+    "purchasing manager": "deputy purchasing manager",
+    "operations director": "plant controller"
+   }
+  },
+  "build": {
+   "start_week": 3,
+   "expedite_fee": 0.12,
+   "line": 13,
+   "text": "Production starts 3 weeks after the order"
+  }
+ }
+}

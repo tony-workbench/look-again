@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+runs/*
+!runs/scoreboard.json
+!runs/s0-*/
+runs/s0-*/worker-*.log
+runs/etcd/
+runs/logs/
+runs/*.db
+.env
+runs/s0-baseline/
+.nasiko/
+.venv/
+runs/relate.auth
+runs/nasiko.auth
+runs/graph*/
+runs/graph*
+!runs/break_it.json
+!runs/break-*/
+runs/break-*/*
+!runs/break-*/result.json
+!runs/break-*/catalyst.json
+
+# layers fetched by scripts/layer_parts.py
+build/
+# Rulegate's store of each run; its decisions are in trace.jsonl
+runs/s0-*/rules/
+runs/break-*/rules/
+!runs/break-04/trace.jsonl
+
+# which instances a run attempt started (only used while it runs)
+runs/*/live-*
