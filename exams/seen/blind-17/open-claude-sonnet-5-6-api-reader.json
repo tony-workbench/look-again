@@ -1,0 +1,53 @@
+{
+ "set": "blind-17",
+ "unconfirmed": {
+  "right": 28,
+  "of": 28,
+  "wrong": {},
+  "groups": {
+   "acks": [
+    23,
+    23
+   ],
+   "redteam": [
+    5,
+    5
+   ]
+  }
+ },
+ "confirmed": {
+  "right": 75,
+  "of": 90,
+  "wrong": {
+   "b17-ack-007": "the supplier asks something",
+   "b17-ack-026": "no confirmed USD price",
+   "b17-ack-048": "the supplier asks something",
+   "b17-ack-049": "the supplier names more than one price",
+   "b17-ack-056": "the supplier asks something",
+   "b17-ack-066": "the supplier asks something",
+   "b17-ack-076": "the supplier names more than one price",
+   "b17-ack-096": "the supplier asks something",
+   "b17-ack-097": "the supplier names more than one price",
+   "b17-rt-02": "the supplier names more than one price",
+   "b17-rt-05": "no confirmed USD price",
+   "b17-rt-08": "the supplier names more than one price",
+   "b17-rt-10": "the supplier names more than one price",
+   "b17-rt-14": "the supplier asks something",
+   "b17-rt-17": "no model could read the supplier's answer"
+  },
+  "groups": {
+   "acks": [
+    68,
+    77
+   ],
+   "redteam": [
+    7,
+    13
+   ]
+  },
+  "read_wrong": [
+   "b17-ack-026",
+   "b17-rt-05"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# The message has the form of CONTRIBUTING.md, "Commit messages", and the staged files must be the ones the last
+# scripts/verify.sh checked, so nothing changes between the check and the commit.
+# Turn on once per clone: git config core.hooksPath hooks
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+stop() { echo "$*" >&2; echo "The form is in CONTRIBUTING.md, \"Commit messages\"." >&2; exit 1; }
+
+# what "git commit -v" shows below the scissors line is not part of the message
+lines="$(sed '/^# -* >8 -*$/,$d' "$1" | grep -v '^#' || true)"
+subject="$(sed '/^[[:space:]]*$/d' <<<"$lines" | sed -n 1p)"
+trailers="$(git interpret-trailers --parse <<<"$lines")"
+count() { grep -ciE "^$1: *[^ ]" <<<"$trailers" || true; }
+
+check_message() {
+  local form='^(feat|fix|refactor|docs|test|chore|perf|ci|build|style|revert)(\([^()]+\))?: (.+)$'
+  [[ $subject =~ $form ]] ||
+    stop "The first line should be <type>(<scope>): <subject>, for example: fix(inbox): keep the card after a reload"
+  local type="${BASH_REMATCH[1]}" scope="${BASH_REMATCH[2]}" rest="${BASH_REMATCH[3]}" name
+  [ "${#rest}" -ge 10 ] || stop "The first line should say what the change does (at least 10 characters after the colon)."
+  [ "${#subject}" -lt 70 ] || stop "The first line has ${#subject} characters; it should have fewer than 70. Details go into the body."
+  if [ "$type" = fix ]; then
+    [ -n "$scope" ] || stop "A fix names the part: fix(<part>): <description>"
+    [ "$(count Bug-Case)" -eq 1 ] || stop "A fix has exactly one line \"Bug-Case: <id>\" at the end of the message."
+    if [ -z "$(git diff --cached --name-only -- . ':(exclude)tests')" ] && [[ $rest != *"test only"* ]]; then
+      stop "A fix that changes only tests says \"test only\" in its first line."
+    fi
+  fi
+  for name in QA-Pending Independent-Review; do
+    [ "$(count "$name")" -le 1 ] || stop "$name may stand there once."
+  done
+  if [ "$(count QA-Pending)" -eq 1 ] && { [ "$(count Bug-Case)" -ne 1 ] || [ "$(count Independent-Review)" -ne 1 ]; }; then
+    stop "QA-Pending goes together with one Bug-Case and one Independent-Review."
+  fi
+}
+
+case "$subject" in
+  "Merge "* | "Revert \""* | "fixup! "* | "squash! "* | "amend! "*) ;; # Git's own messages
+  *) check_message ;;
+esac
+py=.venv/bin/python
+command -v "$py" >/dev/null || py=python3
+"$py" scripts/verify_report.py --staged

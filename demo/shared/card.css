@@ -1,0 +1,128 @@
+/* One question to a person, as a card with one button per answer: the phone inbox, the console's
+   Approvals tab and the public page draw it with card.js and this file. */
+.qcard {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--panel);
+  color: var(--txt);
+  overflow-wrap: anywhere;
+}
+.qcard p {
+  margin: 0;
+}
+.qhead {
+  display: grid;
+  gap: 2px;
+  color: var(--mut);
+  font-size: 14px;
+}
+.qby {
+  color: var(--warntxt);
+  font-weight: 600;
+}
+.qtitle {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+.qfacts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+  gap: 8px;
+}
+.qfacts span {
+  padding: 8px 10px;
+  border-radius: var(--r-control);
+  background: var(--bg);
+  color: var(--mut);
+  font-size: 13px;
+}
+.qfacts b {
+  display: block;
+  color: var(--txt);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.qrule {
+  color: var(--mut);
+  font-size: 13px;
+  line-height: 1.4;
+}
+.qfor {
+  padding: 6px 10px;
+  border-radius: var(--r-small);
+  background: var(--bg);
+  color: var(--txt);
+  font-size: 13px;
+  font-weight: 600;
+}
+.qacts {
+  display: grid;
+  gap: 8px;
+}
+.qbtn {
+  min-height: var(--tap);
+  padding: 14px;
+  border: 1px solid var(--acc);
+  border-radius: var(--r-control);
+  background: var(--acc);
+  color: var(--onacc);
+  font: 600 15px/1.35 var(--font);
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    filter var(--t-hover),
+    border-color var(--t-hover),
+    color var(--t-hover);
+}
+.qbtn small {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.qbtn.quiet {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--txt);
+}
+.qbtn:hover {
+  filter: brightness(1.08);
+}
+.qbtn.quiet:hover {
+  border-color: var(--txt);
+  color: var(--txt);
+  filter: none;
+}
+.qbtn:active {
+  filter: brightness(0.94);
+}
+.qbtn:disabled {
+  opacity: 0.5;
+  cursor: default;
+  filter: none;
+}
+/* sending, sent: the pressed button stays readable while the others fade */
+[data-state='sending']:disabled,
+[data-state='sent']:disabled {
+  opacity: 1;
+}
+[data-state='sending'] {
+  cursor: progress;
+}
+[data-state='sent']:not(#stop) {
+  border-color: var(--ok);
+  background: var(--ok);
+  color: var(--on);
+}
+@media (prefers-reduced-motion: reduce) {
+  .qbtn {
+    transition: none;
+  }
+}

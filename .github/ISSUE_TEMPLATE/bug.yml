@@ -1,0 +1,83 @@
+name: Something is wrong
+description: A run, a page, a check or a document does not do what it says.
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Please write in text what you saw. A picture helps, but it cannot be searched or copied. Remove keys and private data from logs.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options:
+        - A run (ordering, approvals, crash and recovery)
+        - The gate and its rules
+        - The console or the phone inbox
+        - The public demo pages
+        - Replay, exams or another check
+        - Set-up and scripts
+        - Documentation
+    validations: { required: true }
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How bad
+      description: |
+        Blocker: an order is sent twice, or without a valid approval, or while Stop is on; or a secret is exposed.
+        High: a run cannot finish, or a check passes that should fail.
+        Medium: something is wrong but there is a way around it.
+        Low: wording, layout, a rare nuisance.
+      options: [Blocker, High, Medium, Low]
+    validations: { required: true }
+  - type: dropdown
+    id: size
+    attributes:
+      label: How big the fix looks
+      options:
+        - Not known
+        - "Small: one place, no change in behaviour elsewhere"
+        - "Large: several parts, stored data, or a rule"
+    validations: { required: true }
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: How you know
+      options:
+        - I saw it happen
+        - A check or a log says so
+        - I read it in the code
+        - Somebody told me
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What happens }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      description: Every command or click, from a clean start.
+      placeholder: "1.\n2.\n3."
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: What you expected }
+    validations: { required: true }
+  - type: textarea
+    id: actual
+    attributes: { label: What you got instead }
+    validations: { required: true }
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log lines, as text
+      render: text
+  - type: input
+    id: files
+    attributes: { label: "Files or lines concerned" }
+  - type: textarea
+    id: environment
+    attributes:
+      label: Machine
+      description: The output of scripts/stack.sh doctor, and the commit (git rev-parse HEAD) or the page's address.
+      render: text

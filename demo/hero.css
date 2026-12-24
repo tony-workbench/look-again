@@ -1,0 +1,458 @@
+/* The first screen of the public page: one recorded moment that plays once and stops.
+   Colours, sizes and timings: shared/tokens.css; what they are for: docs/design/ui.md. */
+body:has(.trymain[data-stage='parts']) .stages,
+.trymain:not([data-stage='parts']) .hero,
+.trymain[data-stage='parts'] .side {
+  display: none;
+}
+.trymain[data-stage='parts'] {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 1360px;
+  padding-top: 0;
+  gap: 24px;
+}
+.hero {
+  display: grid;
+  align-content: center;
+  gap: clamp(20px, 4vh, 48px);
+  min-height: calc(100dvh - 80px);
+  padding-block: 8px 24px;
+}
+.hero h1 {
+  margin: 0;
+  font-size: clamp(32px, 5vw, 66px);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.hero :is(.scene, .thread) p {
+  margin: 0;
+}
+.scene {
+  display: grid;
+  grid-template-columns: 264px minmax(0, 1fr) 356px;
+  gap: 32px;
+  align-items: center;
+}
+.who {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* the computer: black while the power is out */
+.lap {
+  width: 240px;
+}
+.lid {
+  height: 164px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  border: 9px solid var(--who-manager);
+  border-radius: 12px 12px 4px 4px;
+  background: var(--paper);
+}
+.lid img {
+  width: 176px;
+  height: 100px;
+  object-fit: contain;
+}
+.lid span {
+  color: var(--who-manager);
+  font-size: 16px;
+}
+.foot {
+  height: 12px;
+  margin: 0 -12px;
+  border-radius: 2px 2px 12px 12px;
+  background: var(--who-deputy);
+}
+
+/* what the two say to each other */
+.thread {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.say,
+.cut {
+  padding: 12px 20px;
+  border-radius: 20px;
+  font-size: 21px;
+  font-weight: 700;
+}
+.say {
+  justify-self: start;
+  max-width: 100%;
+  border-bottom-left-radius: 4px;
+  background: var(--panel);
+}
+.cut {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: var(--r-item);
+  background: var(--off);
+  box-shadow: 0 0 0 1px var(--offline);
+  color: var(--onoff);
+}
+.cut svg {
+  flex: none;
+}
+.say.ask {
+  padding: 20px 24px;
+  border: 3px solid var(--txt);
+  font-size: clamp(24px, 2.7vw, 36px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.say.yes {
+  justify-self: end;
+  border-radius: 20px 20px 4px;
+  background: var(--ok);
+  color: var(--on);
+  font-size: clamp(21px, 2.1vw, 27px);
+  font-weight: 800;
+}
+
+/* the supplier: one box on the shelf, and the second one that was never sent */
+.supplier {
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 12px;
+}
+.supplier p {
+  padding-top: 8px;
+  width: 100%;
+  border-top: 4px solid var(--who-deputy);
+  text-align: center;
+}
+.box {
+  width: 100%;
+  max-width: 172px;
+  height: 156px;
+  display: grid;
+  place-items: center;
+  padding-top: 30px;
+  border-radius: var(--r-small);
+  background: linear-gradient(var(--box) 32px, var(--box2) 32px 34px, var(--box) 34px);
+}
+.lab {
+  width: 118px;
+  height: 100px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 4px;
+  border-radius: 4px;
+  background: var(--paper);
+  color: #14171a /* one-off: ink on the white label in both themes */;
+  font-size: 17px;
+  line-height: 1.2;
+}
+.ghostbox {
+  width: 100%;
+  max-width: 172px;
+  height: 156px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 4px;
+  border: 3px dashed var(--mut);
+  border-radius: var(--r-small);
+  color: var(--txt);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+.ghostbox b {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.heroact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 28px;
+}
+.try .heroact .primary {
+  min-height: 60px;
+  padding: 0 28px;
+  border-radius: var(--r-card);
+  font-size: 20px;
+  font-weight: 800;
+}
+.link {
+  padding: 0;
+  color: var(--txt);
+  border: 0;
+  background: none;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.othertab {
+  flex-basis: 100%;
+  order: -1; /* above the button that was pressed, so it is in the window on every phone */
+  margin: 0;
+  color: var(--bad);
+  font-size: 17px;
+  font-weight: 700;
+}
+.othertab:empty {
+  display: none;
+}
+.src {
+  margin: 0 0 0 auto;
+  color: var(--mut);
+  font-size: 15px;
+}
+
+/* it plays once, for about six seconds, and stops at its end */
+.scene.play .k {
+  animation: heroin 0.35s cubic-bezier(0.2, 1, 0.3, 1) var(--at) both;
+}
+.scene.play .box {
+  animation-name: herobox;
+}
+.scene.play .lid {
+  animation: herodark 1.3s linear 1.7s;
+}
+.scene.play .lid > * {
+  animation: heroblank 1.3s linear 1.7s;
+}
+@keyframes heroin {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes herobox {
+  from {
+    opacity: 0;
+    transform: translateX(-120px);
+  }
+}
+@keyframes herodark {
+  0%,
+  95% {
+    background: var(--off);
+  }
+}
+@keyframes heroblank {
+  0%,
+  95% {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 1080px) {
+  .scene {
+    grid-template-columns: 200px minmax(0, 1fr) 264px;
+    gap: 20px;
+  }
+  .lap {
+    width: 176px;
+  }
+  .lid {
+    height: 124px;
+  }
+  .lid img {
+    width: 130px;
+    height: 72px;
+  }
+  .lid span {
+    font-size: 13px;
+  }
+  .box,
+  .ghostbox {
+    height: 126px;
+  }
+  .lab {
+    width: 96px;
+    height: 80px;
+    font-size: 14px;
+  }
+  .ghostbox b {
+    font-size: 27px;
+  }
+}
+@media (max-width: 840px) {
+  .trymain[data-stage='parts'] {
+    padding: 0 16px 16px;
+  }
+  .hero {
+    min-height: calc(100dvh - 92px);
+    gap: 16px;
+    padding-block: 4px 16px;
+  }
+  .hero h1 br {
+    display: none;
+  }
+  .scene {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr);
+    gap: 12px 16px;
+  }
+  .thread {
+    grid-column: 1/-1;
+    grid-row: 2;
+    gap: 8px;
+  }
+  .who {
+    align-self: end;
+    gap: 8px;
+    font-size: 15px;
+  }
+  .lap {
+    width: 108px;
+  }
+  .lid {
+    height: 76px;
+    border-width: 5px;
+  }
+  .lid img {
+    width: 90px;
+    height: 54px;
+  }
+  .lid span {
+    display: none;
+  }
+  .foot {
+    height: 7px;
+    margin: 0 -8px;
+  }
+  .supplier {
+    gap: 4px 8px;
+  }
+  .supplier p {
+    padding-top: 4px;
+    border-width: 3px;
+  }
+  .box,
+  .ghostbox {
+    height: 92px;
+  }
+  .box {
+    padding-top: 16px;
+    background: linear-gradient(var(--box) 17px, var(--box2) 17px 19px, var(--box) 19px);
+  }
+  .lab {
+    width: calc(100% - 20px);
+    max-width: 84px;
+    height: 64px;
+    font-size: 13px;
+  }
+  .lab svg {
+    width: 34px;
+    height: 25px;
+  }
+  .ghostbox {
+    border-width: 2px;
+    font-size: 14px;
+  }
+  .ghostbox b {
+    font-size: 25px;
+  }
+  .say,
+  .cut {
+    padding: 10px 16px;
+    font-size: 17px;
+  }
+  .say.ask {
+    padding: 14px 18px;
+    font-size: 23px;
+  }
+  .say.yes {
+    font-size: 21px;
+  }
+  .heroact {
+    gap: 4px 24px;
+  }
+  .try .heroact .primary {
+    flex-basis: 100%;
+    min-height: 54px;
+  }
+  .src {
+    flex-basis: 100%;
+    margin: 0;
+    font-size: 14px;
+  }
+}
+@media (max-width: 840px) and (max-height: 720px) {
+  .hero {
+    min-height: 0;
+    gap: 10px;
+    padding-block: 12px;
+  }
+  .link {
+    font-size: 15px;
+  }
+  .heroact {
+    gap: 2px 16px;
+  }
+  .hero h1 {
+    font-size: 27px;
+  }
+  .lid {
+    height: 62px;
+  }
+  .lid img {
+    height: 44px;
+  }
+  .box,
+  .ghostbox {
+    height: 78px;
+  }
+  .lab {
+    height: 52px;
+  }
+  .thread {
+    gap: 6px;
+  }
+  .say,
+  .cut {
+    padding: 7px 14px;
+    font-size: 16px;
+  }
+  .say.ask {
+    padding: 9px 14px;
+    font-size: 21px;
+  }
+  .say.yes {
+    font-size: 19px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene.play *,
+  .scene.play .k {
+    animation: none;
+  }
+}
+
+/* a low window, such as a browser on a small laptop: everything up to the button still fits */
+@media (min-width: 901px) and (max-height: 700px) {
+  .hero {
+    gap: 14px;
+    min-height: calc(100dvh - 72px);
+    padding-block: 4px 12px;
+  }
+  .hero h1 {
+    font-size: clamp(32px, 4.4vw, 54px);
+  }
+  .hero .thread {
+    gap: 8px;
+  }
+  .hero .say.ask {
+    padding: 14px 20px;
+    font-size: clamp(22px, 2.2vw, 28px);
+  }
+}

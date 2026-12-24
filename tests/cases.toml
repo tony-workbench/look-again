@@ -1,0 +1,222 @@
+# What scripts/verify.sh runs, in this order. Each case is one command that must exit 0. It may be slow, but it has to
+# say something as it goes: after 20 minutes without a word, or 3 hours in all, it is stopped (scripts/verify.py).
+#
+#   id        its name in the report and in `scripts/verify.sh --only`
+#   layer     static, unit, records (the committed runs and exams), pages
+#   tier      block    must pass before a change is published
+#             pending  runs and is reported, but does not block (say why in `note`)
+#             later    known gap: not run yet, listed by `--list`
+#             manual   needs an account, money or a person: listed by `--list`, never run here
+#   speed     quick (about a minute together) or full
+#   run       the command; `python` is this environment's, ruff, pyright and the like come from the pinned dev tools
+#   needs     programs, files or packages without which the case is NOT RUN
+#   overlap   other cases that check some of the same things, so their counts are never added up
+#   fails     true when the command must exit non-zero: a control that shows the check can fail
+#   may_skip  tests --strict lets a case skip: { "words in pytest's SKIPPED line" = "why that is fine" }
+
+[[case]]
+id = "lint"
+layer = "static"
+tier = "block"
+speed = "quick"
+what = "ruff finds nothing: errors, unused code, likely bugs, import order, missing annotations"
+run = ["ruff", "check", "."]
+
+[[case]]
+id = "format"
+layer = "static"
+tier = "block"
+speed = "quick"
+what = "every Python file is laid out by ruff format"
+run = ["ruff", "format", "--check", "."]
+
+[[case]]
+id = "types"
+layer = "static"
+tier = "block"
+speed = "quick"
+what = "pyright finds no type error in lookagain/ and scripts/"
+run = ["pyright", "--pythonpath", "{python}"]
+
+[[case]]
+id = "shell"
+layer = "static"
+tier = "block"
+speed = "quick"
+what = "shellcheck finds nothing in the shell scripts and the Git hooks"
+run = ["shellcheck", "-S", "warning", "{shell}"]
+
+[[case]]
+id = "whitespace"
+layer = "static"
+tier = "block"
+speed = "quick"
+what = "no trailing spaces or conflict markers in any tracked file"
+run = ["git", "diff", "--check", "4b825dc642cb6eb9a060e54bf8d69288fbee4904"]
+needs = ["git"]
+
+[[case]]
+id = "tests"
+layer = "unit"
+tier = "block"
+speed = "quick"
+what = "the test suite; with Relate installed it also starts a temporary one for the database tests"
+# -v names a test before it starts, so the log of a stopped run ends with the one that was running; a test that takes
+# ten minutes has the place where it stands written there too
+run = ["python", "-m", "pytest", "-v", "-rfEs", "--durations=0", "-o", "faulthandler_timeout=600", "-p", "no:cacheprovider", "tests"]
+overlap = ["replay-look_again", "replay-l9", "attacks"]
+
+[[case]]
+id = "pages-format"
+layer = "pages"
+tier = "block"
+speed = "quick"
+what = "prettier: the layout of the pages' scripts and styles"
+run = ["npm", "run", "--silent", "format:check"]
+needs = ["npm", "package.json", "node_modules"]
+
+[[case]]
+id = "pages-lint"
+layer = "pages"
+tier = "block"
+speed = "quick"
+what = "eslint: errors and unused code in the pages' scripts"
+run = ["npm", "run", "--silent", "lint"]
+needs = ["npm", "package.json", "node_modules"]
+
+[[case]]
+id = "pages-types"
+layer = "pages"
+tier = "block"
+speed = "quick"
+what = "tsc: types in the pages' scripts"
+run = ["npm", "run", "--silent", "typecheck"]
+needs = ["npm", "package.json", "node_modules"]
+
+[[case]]
+id = "pages-tests"
+layer = "pages"
+tier = "block"
+speed = "quick"
+what = "the pages' unit tests"
+run = ["npm", "test", "--silent"]
+needs = ["npm", "package.json", "node_modules"]
+
+[[case]]
+id = "pages-browser"
+layer = "pages"
+tier = "block"
+speed = "full"
+what = "the demo and the console drawn in a headless browser, with no page error"
+run = ["npm", "run", "--silent", "test:browser"]
+needs = ["npm", "package.json", "node_modules", "browser"]
+
+[[case]]
+id = "replay-look_again"
+layer = "records"
+tier = "block"
+speed = "full"
+what = "the main run replayed from its trace, against Nasiko's saved copy and the supplier's orders"
+run = ["python", "-m", "lookagain.replay", "s0-look_again", "--nasiko-saved", "--supplier-saved"]
+overlap = ["tests", "vetoes"]
+
+[[case]]
+id = "replay-l9"
+layer = "records"
+tier = "block"
+speed = "full"
+what = "the run with a timeout, rate limits and a cut handover, replayed the same way"
+run = ["python", "-m", "lookagain.replay", "s0-l9", "--nasiko-saved", "--supplier-saved"]
+overlap = ["tests"]
+
+[[case]]
+id = "replay-control"
+layer = "records"
+tier = "block"
+speed = "full"
+fails = true
+what = "control: the plain resume, which sent the display order twice, fails the same check"
+run = ["python", "-m", "lookagain.replay", "s0-plain", "--supplier-saved"]
+
+[[case]]
+id = "attacks"
+layer = "records"
+tier = "block"
+speed = "full"
+what = "every try to cheat the gate is stopped and every try to mislead the model is caught"
+run = ["python", "-m", "lookagain.attacks"]
+overlap = ["tests"]
+
+[[case]]
+id = "stops"
+layer = "records"
+tier = "block"
+speed = "full"
+what = "nothing went out while Stop was on in any recorded run"
+run = ["python", "-m", "lookagain.stops"]
+
+[[case]]
+id = "rule-removed"
+layer = "records"
+tier = "block"
+speed = "full"
+what = "control: without the lookup-before-resend rule the recorded line 123 is allowed again"
+run = ["python", "scripts/verify_checks.py", "rule-removed"]
+
+[[case]]
+id = "vetoes"
+layer = "records"
+tier = "block"
+speed = "full"
+what = "the four red lines, by name, in every recorded run of Look Again"
+run = ["python", "scripts/verify_checks.py", "vetoes"]
+overlap = ["replay-look_again", "packed"]
+
+[[case]]
+id = "packed"
+layer = "records"
+tier = "block"
+speed = "full"
+what = "every packed break_it and recovery-1 run checks out from its records; the two the exam failed fail"
+run = ["python", "scripts/verify_checks.py", "packed"]
+
+[[case]]
+id = "exams"
+layer = "records"
+tier = "block"
+speed = "full"
+what = "every exam's stored scores come from its saved answers with the current scorer"
+run = ["python", "scripts/verify_checks.py", "exams"]
+
+[[case]]
+id = "same-code"
+layer = "records"
+tier = "pending"
+speed = "full"
+what = "which stored results were made by the code that is here now"
+run = ["python", "scripts/verify_checks.py", "same-code"]
+note = "The runs were recorded once, on earlier code; the replay cases show their records still hold."
+
+[[case]]
+id = "public-site"
+layer = "pages"
+tier = "manual"
+what = "the public site serves the files of the published commit"
+run = ["python", "scripts/publish.py", "--check"]
+note = "Needs the network. CI runs it every day and after each publication."
+
+[[case]]
+id = "local-crash-run"
+layer = "services"
+tier = "manual"
+what = "one new run on local Dapr, killed after line 123 was sent, up to a clear build"
+run = ["scripts/crash_run.sh"]
+note = "Needs Redis, Relate and Dapr, about five minutes. CI runs it with the stand-in model."
+
+[[case]]
+id = "catalyst-crash-run"
+layer = "services"
+tier = "manual"
+what = "the same run on Diagrid Catalyst with a model"
+run = ["scripts/catalyst.sh", "python", "-m", "lookagain.harness", "--mode", "look_again"]
+note = "Needs a Diagrid account and a paid model key."

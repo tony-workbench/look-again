@@ -1,0 +1,41 @@
+# Is the public site the published commit? Runs after every push to main, giving the deployment up to 15 minutes, and
+# once a day. It reads every served file back, compares its SHA-256 with the commit, and opens the pages in a headless
+# browser. It changes nothing; when it fails, RELEASE.md says how to go back.
+name: public site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site
+  cancel-in-progress: true
+
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Every served file is the commit's
+        run: python scripts/publish.py --check --commit "$GITHUB_SHA" --wait 900
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
+        with:
+          node-version: "22.23.4"
+          cache: npm
+      - name: The pages open and draw
+        run: |
+          npm ci --ignore-scripts --no-fund --no-audit
+          npx playwright-core install --with-deps chromium-headless-shell
+          npm run --silent check-live

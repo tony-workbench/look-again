@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="t d">
+<title id="t">One run, with what can go wrong</title>
+<desc id="d">The main path of a run from the parts list to the first bike, and the branch taken when the worker dies, the supplier does not answer, an offer changes, nobody answers a question, Stop is pressed or the model fails.</desc>
+<style>:root{--bg:#fff;--ink:#1f2328;--soft:#59636e;--line:#818b98;--box:#f6f8fa;--ok:#dafbe1;--okl:#1a7f37;--warn:#fff8c5;--warnl:#9a6700;--bad:#ffebe9;--badl:#cf222e}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--ink:#f0f6fc;--soft:#9198a1;--line:#656c76;--box:#151b23;--ok:#12261e;--okl:#3fb950;--warn:#272115;--warnl:#d29922;--bad:#25171c;--badl:#f85149}}
+.bg{fill:var(--bg)}text{font:14px system-ui,-apple-system,"Segoe UI",sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:12.5px;fill:var(--soft)}
+.n{fill:var(--box);stroke:var(--line);stroke-width:1.5}.ok{fill:var(--ok);stroke:var(--okl)}.warn{fill:var(--warn);stroke:var(--warnl)}.bad{fill:var(--bad);stroke:var(--badl)}
+.e{fill:none;stroke:var(--line);stroke-width:1.75;marker-end:url(#a)}.d{stroke-dasharray:5 4}#a path{fill:var(--line)}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="bg" width="900" height="600" rx="8"/>
+<path class="e " d="M125 86V128"/>
+<path class="e " d="M125 186V228"/>
+<path class="e " d="M125 286V328"/>
+<path class="e " d="M125 386V428"/>
+<path class="e " d="M125 486V518"/>
+<path class="e " d="M220 58H328"/>
+<path class="e " d="M220 158H328"/>
+<path class="e " d="M220 258H328"/>
+<path class="e " d="M220 358H328"/>
+<path class="e " d="M220 458H328"/>
+<path class="e " d="M220 548H328"/>
+<path class="e " d="M580 258H638"/>
+<path class="e " d="M580 358H638"/>
+<rect class="n " x="30" y="30" width="190" height="56" rx="8"/>
+<text class="b" x="125.0" y="54" text-anchor="middle">Read offers</text>
+<text class="s" x="125.0" y="72" text-anchor="middle">161 lines, in parallel</text>
+<rect class="n " x="30" y="130" width="190" height="56" rx="8"/>
+<text class="b" x="125.0" y="154" text-anchor="middle">Pick an offer per line</text>
+<text class="s" x="125.0" y="172" text-anchor="middle">model, checked by code</text>
+<rect class="n " x="30" y="230" width="190" height="56" rx="8"/>
+<text class="b" x="125.0" y="254" text-anchor="middle">Signatures</text>
+<text class="s" x="125.0" y="272" text-anchor="middle">manager, then director</text>
+<rect class="n " x="30" y="330" width="190" height="56" rx="8"/>
+<text class="b" x="125.0" y="354" text-anchor="middle">Place each order</text>
+<text class="s" x="125.0" y="372" text-anchor="middle">rules decide, code sends</text>
+<rect class="n " x="30" y="430" width="190" height="56" rx="8"/>
+<text class="b" x="125.0" y="454" text-anchor="middle">Read confirmations</text>
+<text class="s" x="125.0" y="472" text-anchor="middle">price against approval</text>
+<rect class="n ok" x="30" y="520" width="190" height="56" rx="8"/>
+<text class="b" x="125.0" y="544" text-anchor="middle">Follow deliveries</text>
+<text class="s" x="125.0" y="562" text-anchor="middle">until the build can start</text>
+<rect class="n warn" x="330" y="30" width="250" height="56" rx="8"/>
+<text class="b" x="455.0" y="54" text-anchor="middle">Supplier busy or down</text>
+<text class="s" x="455.0" y="72" text-anchor="middle">wait, then try again</text>
+<rect class="n warn" x="330" y="130" width="250" height="56" rx="8"/>
+<text class="b" x="455.0" y="154" text-anchor="middle">Answer fails its check</text>
+<text class="s" x="455.0" y="172" text-anchor="middle">ask once more, then the plain rule</text>
+<rect class="n warn" x="330" y="230" width="250" height="56" rx="8"/>
+<text class="b" x="455.0" y="254" text-anchor="middle">Nobody answers</text>
+<text class="s" x="455.0" y="272" text-anchor="middle">reminder 2 h, deputy 4 h, end 8 h</text>
+<rect class="n warn" x="330" y="330" width="250" height="56" rx="8"/>
+<text class="b" x="455.0" y="354" text-anchor="middle">No answer to an order</text>
+<text class="s" x="455.0" y="372" text-anchor="middle">look it up 4 times</text>
+<rect class="n warn" x="330" y="430" width="250" height="56" rx="8"/>
+<text class="b" x="455.0" y="454" text-anchor="middle">Price above the approval</text>
+<text class="s" x="455.0" y="472" text-anchor="middle">one card for this line</text>
+<rect class="n bad" x="640" y="30" width="230" height="56" rx="8"/>
+<text class="b" x="755.0" y="54" text-anchor="middle">Worker killed, at any step</text>
+<text class="s" x="755.0" y="72" text-anchor="middle">same run, done steps stay done</text>
+<rect class="n bad" x="640" y="230" width="230" height="56" rx="8"/>
+<text class="b" x="755.0" y="254" text-anchor="middle">No signature</text>
+<text class="s" x="755.0" y="272" text-anchor="middle">nothing is ordered</text>
+<rect class="n warn" x="640" y="330" width="230" height="56" rx="8"/>
+<text class="b" x="755.0" y="354" text-anchor="middle">Still unknown</text>
+<text class="s" x="755.0" y="372" text-anchor="middle">manager says: has it, or send again</text>
+<rect class="n bad" x="640" y="130" width="230" height="56" rx="8"/>
+<text class="b" x="755.0" y="154" text-anchor="middle">Stop pressed or a breaker</text>
+<text class="s" x="755.0" y="172" text-anchor="middle">orders and model calls wait</text>
+<rect class="n warn" x="330" y="520" width="250" height="56" rx="8"/>
+<text class="b" x="455.0" y="544" text-anchor="middle">A part arrives late</text>
+<text class="s" x="455.0" y="562" text-anchor="middle">expedite once, or start later</text>
+</svg>

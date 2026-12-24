@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; media-src 'self' https://tony-workbench.github.io; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="description" content="Film: an order for 500 e-bikes, a power cut in the middle, and nothing bought twice.">
+  <meta name="theme-color" content="#EEF1F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15191D" media="(prefers-color-scheme: dark)">
+  <title>Look Again: Film</title>
+  <link rel="canonical" href="https://tony-workbench.github.io/look-again/demo/watch.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Look Again: Film">
+  <meta property="og:description" content="Film: an order for 500 e-bikes, a power cut in the middle, and nothing bought twice.">
+  <meta property="og:url" content="https://tony-workbench.github.io/look-again/demo/watch.html">
+  <meta property="og:image" content="https://tony-workbench.github.io/look-again/docs/img/look-again.png">
+  <meta property="og:image:alt" content="The power went out mid-order. Look Again asked the supplier, who already had the order, so the second order, $9,000, was not sent.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="recovery.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="top">
+    <a class="brand" href="./"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Look Again</a>
+    <a class="live-link" href="./">Try it <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main" tabindex="-1" class="watch-page">
+    <h1>One order, one power cut</h1>
+    <div class="player" id="player">
+      <div class="picture">
+        <video id="film" controls playsinline preload="metadata" poster="img/video-poster.jpg" width="1920" height="1080" aria-label="Look Again in use: an order, a power cut and what happens next"
+          src="https://tony-workbench.github.io/look-again/video/look-again-recovery.mp4">
+          <track kind="captions" src="recovery.vtt" srclang="en" label="English">
+        </video>
+        <video id="loop" hidden muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true" tabindex="-1"
+          src="https://tony-workbench.github.io/look-again/video/power-cut.mp4"></video>
+        <button id="start" class="start" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>Watch with sound</button>
+      </div>
+      <div class="bar" id="bar" hidden>
+        <button id="toggle">Play</button>
+        <input id="seek" type="range" min="0" max="1" step="0.1" value="0" aria-label="Position in the film">
+        <span id="time" class="counter">0:00</span>
+        <button id="sound" aria-pressed="false">Mute</button>
+        <button id="full">Full screen</button>
+      </div>
+      <p id="line" aria-hidden="true"></p>
+    </div>
+    <ol class="chapters" id="chapters" aria-label="Chapters"></ol>
+    <p><a href="./">Do it yourself</a> <a href="walkthrough.html">The recorded run in ten pictures</a></p>
+    <p class="made" id="made">A visit to the demo page, recorded in one go. The suppliers are simulated and the voice is a computer's.</p>
+  </main>
+  <script type="module" src="watch.js"></script>
+</body>
+</html>

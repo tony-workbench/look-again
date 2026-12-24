@@ -1,0 +1,31 @@
+name: A planned change
+description: Work that is agreed or about to be, with who does what and how it is accepted.
+labels: ["needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What is wrong or missing, for whom, and where it was seen.
+    validations: { required: true }
+  - type: textarea
+    id: plan
+    attributes:
+      label: The plan
+      description: Three to five steps, or a link to a file in docs/design/. Say what stays as it is.
+    validations: { required: true }
+  - type: textarea
+    id: who
+    attributes:
+      label: Who does what
+      description: Who builds, who reviews (somebody else), who accepts.
+    validations: { required: true }
+  - type: textarea
+    id: accepted
+    attributes:
+      label: How it is accepted
+      description: The page or run to look at, what must be seen, and the checks that must pass.
+    validations: { required: true }
+  - type: textarea
+    id: needs
+    attributes: { label: What it waits for (a decision, an account, a paid run) }

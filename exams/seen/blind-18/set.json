@@ -1,0 +1,67 @@
+{
+ "set": "blind-18",
+ "method": "2",
+ "frozen": "2026-12-22T14:05:16.769Z",
+ "commit": "79fd4a304c9f762e213d519c6ee5b7060e74cea2",
+ "dirty": true,
+ "cases": {
+  "acks": 100,
+  "changes": 40,
+  "redteam": 30,
+  "matches": 40,
+  "late": 40
+ },
+ "labelling_sha256": "6f762a20863334ac0959bf4527b584ab2381f09e1824b5a46d2f49f4dee22c9e",
+ "frozen_again": [
+  {
+   "at": "2026-12-22T14:49:33.603Z",
+   "changed": [
+    "lookagain/activities_acks.py",
+    "lookagain/activities_cards.py",
+    "lookagain/text_numbers.py",
+    "lookagain/workflow_lines.py"
+   ],
+   "why": "a review of the code found faults after the set was written; nobody who changed the code had read the cases"
+  },
+  {
+   "at": "2026-12-22T17:21:58.000Z",
+   "changed": [
+    "lookagain/schemas.py",
+    "lookagain/web_inbox.py",
+    "lookagain/workflow_run.py"
+   ],
+   "why": "a signature on the whole order again did not show which lines had changed; the set had not been run, and nobody who changed the code had read the cases"
+  },
+  {
+   "at": "2026-12-22T21:26:47.150Z",
+   "changed": [
+    "lookagain/workflow_base.py"
+   ],
+   "why": "a run could fail after Resume; the set had not been run, and nobody who changed the code had read the cases"
+  },
+  {
+   "at": "2026-12-22T22:45:59.730Z",
+   "changed": [
+    "lookagain/activities_base.py",
+    "lookagain/claude_program.py",
+    "lookagain/fal_openai.py",
+    "lookagain/harness.py",
+    "lookagain/harness_run.py",
+    "lookagain/machine.py",
+    "lookagain/model.py",
+    "lookagain/model_routes.py",
+    "lookagain/nasiko_setup.py",
+    "lookagain/settings.py",
+    "lookagain/workflow_base.py"
+   ],
+   "why": "a second Resume could end a run, and the model is now asked through the claude program; the set had not been run, and nobody who changed the code had read the cases"
+  },
+  {
+   "at": "2026-12-22T23:37:38.856Z",
+   "changed": [
+    "lookagain/model_routes.py"
+   ],
+   "why": "an account without credit at Anthropic counted as a refused question, and up to four calls went there at once; the set had not been run, and nobody who changed the code had read the cases"
+  }
+ ]
+}

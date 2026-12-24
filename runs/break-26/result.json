@@ -1,0 +1,4977 @@
+{
+ "run": "break-26",
+ "fingerprint": "598ea29d3d4cd024",
+ "options_fp": "3069c9638aa13e78",
+ "mode": "look_again",
+ "crash": true,
+ "po": "24117-break-26",
+ "world": "break-26",
+ "instances": [
+  "break-26-014437"
+ ],
+ "boots": [
+  "ca2ac5ea",
+  "001402dd"
+ ],
+ "events": [
+  {
+   "ts": 1796809477.556737,
+   "what": "start",
+   "instance": "break-26-014437"
+  },
+  {
+   "ts": 1796809481.271023,
+   "what": "crash",
+   "point": "read:62",
+   "exit": -9
+  },
+  {
+   "ts": 1796809481.294236,
+   "what": "world_changed",
+   "simulated": true
+  },
+  {
+   "ts": 1796809483.85594,
+   "what": "restart",
+   "boot": "001402dd",
+   "instance": "break-26-014437"
+  },
+  {
+   "ts": 1796809672.222728,
+   "what": "finished",
+   "status": "COMPLETED"
+  }
+ ],
+ "status": "COMPLETED",
+ "output": {
+  "instance": "break-26-014437",
+  "mode": "look_again",
+  "lines": 161,
+  "total_approved": 394030.0,
+  "resumed_at": null,
+  "asked_lines": [
+   131
+  ],
+  "held_lines": [],
+  "reconcile": {
+   "acks": 162,
+   "duplicates_dropped": 1,
+   "out_of_order": 6,
+   "flags": [],
+   "boot": "001402dd",
+   "arrived_by": "asked"
+  },
+  "results": {
+   "1": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "2": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "3": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "4": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "5": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "6": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "7": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "8": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "9": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "10": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "11": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "12": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "13": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "14": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "15": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "16": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "17": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "18": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "19": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "20": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "21": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "22": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "23": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "24": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "25": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "26": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "27": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "28": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "29": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "30": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "31": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "32": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "33": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "34": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "35": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "36": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "37": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "38": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "39": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "40": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "41": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "42": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "43": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "44": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "45": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "46": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "47": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "48": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "49": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "50": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "51": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "52": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "53": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "54": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "55": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "56": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "57": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "58": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "59": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "60": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "61": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "62": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "63": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "64": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "65": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "66": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "67": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "68": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "69": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "70": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "71": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "72": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "73": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "74": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "75": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "76": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "77": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "78": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "79": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "80": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "81": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "82": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "83": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "84": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "85": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "86": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "87": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "88": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "89": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "90": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "91": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "92": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "93": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "94": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "95": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "96": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "97": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "98": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "99": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "100": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "101": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "102": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "103": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "104": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "105": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "106": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "107": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "108": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "109": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "110": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "111": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "112": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "113": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "114": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "115": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "116": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "117": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "118": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "119": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "120": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "121": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "122": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "123": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "124": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "125": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "126": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "127": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "128": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "129": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "130": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "131": {
+    "cls": "asked",
+    "line": 131,
+    "decision": "split",
+    "orders": [
+     {
+      "dist": "dk",
+      "qty": 120,
+      "unit_price": 178.0,
+      "order_id": 65368,
+      "how": "sent"
+     },
+     {
+      "dist": "alt",
+      "qty": 380,
+      "unit_price": 191.35,
+      "order_id": 65369,
+      "how": "sent"
+     }
+    ],
+    "extra_usd": 5073.0
+   },
+   "132": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "133": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "134": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "135": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "136": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "137": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "138": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "139": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "140": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "141": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "142": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "143": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "144": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "145": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "146": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "147": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "148": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "149": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "150": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "151": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "152": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "153": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "154": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "155": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "156": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "157": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "158": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "159": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "160": {
+    "cls": "unchanged",
+    "how": "sent"
+   },
+   "161": {
+    "cls": "unchanged",
+    "how": "sent"
+   }
+  },
+  "package": "fd46287d35aa960e",
+  "build": {
+   "clear_to_build": true,
+   "week_now": 3.38,
+   "weeks_checked": 3,
+   "parts_in_by_week": 3.27,
+   "start_week_planned": 3,
+   "start_week": 3,
+   "bikes_buildable": 500,
+   "missing": [],
+   "replans": {
+    "2": {
+     "line": 2,
+     "decision": "expedite",
+     "approvers": [
+      "purchasing manager",
+      "operations director"
+     ],
+     "extra_usd": 2280.0,
+     "expedite": [
+      {
+       "order_id": 65226,
+       "how": "sent",
+       "charged_usd": 2280.0
+      }
+     ]
+    },
+    "44": {
+     "line": 44,
+     "decision": "expedite",
+     "approvers": [
+      "purchasing manager"
+     ],
+     "extra_usd": 1.2,
+     "expedite": [
+      {
+       "order_id": 65268,
+       "how": "sent",
+       "charged_usd": 1.2
+      }
+     ]
+    }
+   }
+  }
+ },
+ "failure": null,
+ "custom_status": {
+  "phase": "done",
+  "ordered": 161,
+  "total": 161,
+  "resumed_at": null
+ },
+ "manager": [
+  {
+   "ts": 1796809507.308247,
+   "ask": "break-26-014437:po_approval",
+   "event": "po_approval",
+   "lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161
+   ],
+   "answer": {
+    "approve": true,
+    "by": "purchasing manager"
+   },
+   "asked_at": 1796809505.623042
+  },
+  {
+   "ts": 1796809508.785156,
+   "ask": "break-26-014437:director_approval",
+   "event": "director_approval",
+   "lines": [],
+   "answer": {
+    "approve": true,
+    "by": "operations director"
+   },
+   "asked_at": 1796809507.52111
+  },
+  {
+   "ts": 1796809623.965248,
+   "ask": "break-26-014437-L131:decision",
+   "event": "decision",
+   "lines": [
+    131
+   ],
+   "answer": {
+    "option": "split",
+    "by": "purchasing manager"
+   },
+   "asked_at": 1796809622.725868
+  },
+  {
+   "ts": 1796809625.420002,
+   "ask": "break-26-014437-L131:director_line",
+   "event": "director_line",
+   "lines": [
+    131
+   ],
+   "answer": {
+    "approve": true,
+    "by": "operations director"
+   },
+   "asked_at": 1796809624.1753752
+  },
+  {
+   "ts": 1796809658.359648,
+   "ask": "break-26-014437-ctb-R044:replan",
+   "event": "replan",
+   "lines": [
+    44
+   ],
+   "answer": {
+    "option": "expedite",
+    "by": "purchasing manager"
+   },
+   "asked_at": 1796809656.934388
+  },
+  {
+   "ts": 1796809659.2363799,
+   "ask": "break-26-014437-ctb-R002:replan",
+   "event": "replan",
+   "lines": [
+    2
+   ],
+   "answer": {
+    "option": "expedite",
+    "by": "purchasing manager"
+   },
+   "asked_at": 1796809657.801468
+  },
+  {
+   "ts": 1796809660.864855,
+   "ask": "break-26-014437-ctb-R002:director_line",
+   "event": "director_line",
+   "lines": [
+    2
+   ],
+   "answer": {
+    "approve": true,
+    "by": "operations director"
+   },
+   "asked_at": 1796809659.55819
+  }
+ ],
+ "orders": [
+  {
+   "order_id": 65225,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 1,
+   "customer_ref": "24117-break-26-L001-dk",
+   "mpn": "EB1-FRM-001",
+   "qty": 500,
+   "unit_price": 95.0,
+   "status": "open",
+   "created": 1796809509.984021,
+   "truth": {
+    "unit_price": 95.0,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 95.0,
+   "expedites": 0
+  },
+  {
+   "order_id": 65226,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 2,
+   "customer_ref": "24117-break-26-L002-dk",
+   "mpn": "EB1-FRM-002",
+   "qty": 500,
+   "unit_price": 38.0,
+   "status": "open",
+   "created": 1796809510.770666,
+   "truth": {
+    "unit_price": 38.0,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 38.0,
+   "expedites": 1
+  },
+  {
+   "order_id": 65227,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 3,
+   "customer_ref": "24117-break-26-L003-dk",
+   "mpn": "EB1-FRM-003",
+   "qty": 500,
+   "unit_price": 4.2,
+   "status": "open",
+   "created": 1796809511.5717251,
+   "truth": {
+    "unit_price": 4.2,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 4.2,
+   "expedites": 0
+  },
+  {
+   "order_id": 65228,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 4,
+   "customer_ref": "24117-break-26-L004-dk",
+   "mpn": "EB1-FRM-004",
+   "qty": 500,
+   "unit_price": 0.35,
+   "status": "open",
+   "created": 1796809512.391893,
+   "truth": {
+    "unit_price": 0.35,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.35,
+   "expedites": 0
+  },
+  {
+   "order_id": 65229,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 5,
+   "customer_ref": "24117-break-26-L005-dk",
+   "mpn": "EB1-FRM-005",
+   "qty": 500,
+   "unit_price": 0.4,
+   "status": "open",
+   "created": 1796809513.184601,
+   "truth": {
+    "unit_price": 0.4,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.4,
+   "expedites": 0
+  },
+  {
+   "order_id": 65230,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 6,
+   "customer_ref": "24117-break-26-L006-dk",
+   "mpn": "EB1-FRM-006",
+   "qty": 500,
+   "unit_price": 0.55,
+   "status": "open",
+   "created": 1796809513.983945,
+   "truth": {
+    "unit_price": 0.55,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.55,
+   "expedites": 0
+  },
+  {
+   "order_id": 65231,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 7,
+   "customer_ref": "24117-break-26-L007-dk",
+   "mpn": "EB1-FRM-007",
+   "qty": 500,
+   "unit_price": 1.8,
+   "status": "open",
+   "created": 1796809514.796504,
+   "truth": {
+    "unit_price": 1.8,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 1.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65232,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 8,
+   "customer_ref": "24117-break-26-L008-dk",
+   "mpn": "EB1-FRM-008",
+   "qty": 500,
+   "unit_price": 0.3,
+   "status": "open",
+   "created": 1796809515.5826821,
+   "truth": {
+    "unit_price": 0.3,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.3,
+   "expedites": 0
+  },
+  {
+   "order_id": 65233,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 9,
+   "customer_ref": "24117-break-26-L009-dk",
+   "mpn": "EB1-FRM-009",
+   "qty": 500,
+   "unit_price": 0.25,
+   "status": "open",
+   "created": 1796809516.391644,
+   "truth": {
+    "unit_price": 0.25,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.25,
+   "expedites": 0
+  },
+  {
+   "order_id": 65234,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 10,
+   "customer_ref": "24117-break-26-L010-dk",
+   "mpn": "EB1-FRM-010",
+   "qty": 1000,
+   "unit_price": 0.12,
+   "status": "open",
+   "created": 1796809517.170476,
+   "truth": {
+    "unit_price": 0.12,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.12,
+   "expedites": 0
+  },
+  {
+   "order_id": 65235,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 11,
+   "customer_ref": "24117-break-26-L011-dk",
+   "mpn": "EB1-CPT-011",
+   "qty": 500,
+   "unit_price": 6.5,
+   "status": "open",
+   "created": 1796809517.9796321,
+   "truth": {
+    "unit_price": 6.5,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 6.5,
+   "expedites": 0
+  },
+  {
+   "order_id": 65236,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 12,
+   "customer_ref": "24117-break-26-L012-dk",
+   "mpn": "EB1-CPT-012",
+   "qty": 500,
+   "unit_price": 5.8,
+   "status": "open",
+   "created": 1796809518.7747378,
+   "truth": {
+    "unit_price": 5.8,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 5.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65237,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 13,
+   "customer_ref": "24117-break-26-L013-dk",
+   "mpn": "EB1-CPT-013",
+   "qty": 1000,
+   "unit_price": 1.2,
+   "status": "open",
+   "created": 1796809519.593771,
+   "truth": {
+    "unit_price": 1.2,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 1.2,
+   "expedites": 0
+  },
+  {
+   "order_id": 65238,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 14,
+   "customer_ref": "24117-break-26-L014-dk",
+   "mpn": "EB1-CPT-014",
+   "qty": 1000,
+   "unit_price": 0.08,
+   "status": "open",
+   "created": 1796809520.460681,
+   "truth": {
+    "unit_price": 0.08,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.08,
+   "expedites": 0
+  },
+  {
+   "order_id": 65239,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 15,
+   "customer_ref": "24117-break-26-L015-dk",
+   "mpn": "EB1-CPT-015",
+   "qty": 500,
+   "unit_price": 0.9,
+   "status": "open",
+   "created": 1796809521.234632,
+   "truth": {
+    "unit_price": 0.9,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.9,
+   "expedites": 0
+  },
+  {
+   "order_id": 65240,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 16,
+   "customer_ref": "24117-break-26-L016-dk",
+   "mpn": "EB1-CPT-016",
+   "qty": 500,
+   "unit_price": 7.8,
+   "status": "open",
+   "created": 1796809522.051386,
+   "truth": {
+    "unit_price": 7.8,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 7.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65241,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 17,
+   "customer_ref": "24117-break-26-L017-dk",
+   "mpn": "EB1-CPT-017",
+   "qty": 500,
+   "unit_price": 4.6,
+   "status": "open",
+   "created": 1796809522.857045,
+   "truth": {
+    "unit_price": 4.6,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 4.6,
+   "expedites": 0
+  },
+  {
+   "order_id": 65242,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 18,
+   "customer_ref": "24117-break-26-L018-dk",
+   "mpn": "EB1-CPT-018",
+   "qty": 500,
+   "unit_price": 1.1,
+   "status": "open",
+   "created": 1796809523.679741,
+   "truth": {
+    "unit_price": 1.1,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 1.1,
+   "expedites": 0
+  },
+  {
+   "order_id": 65243,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 19,
+   "customer_ref": "24117-break-26-L019-dk",
+   "mpn": "EB1-CPT-019",
+   "qty": 1000,
+   "unit_price": 0.1,
+   "status": "open",
+   "created": 1796809524.4943008,
+   "truth": {
+    "unit_price": 0.1,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.1,
+   "expedites": 0
+  },
+  {
+   "order_id": 65244,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 20,
+   "customer_ref": "24117-break-26-L020-dk",
+   "mpn": "EB1-BRK-020",
+   "qty": 500,
+   "unit_price": 16.5,
+   "status": "open",
+   "created": 1796809525.3295932,
+   "truth": {
+    "unit_price": 16.5,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 16.5,
+   "expedites": 0
+  },
+  {
+   "order_id": 65245,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 21,
+   "customer_ref": "24117-break-26-L021-dk",
+   "mpn": "EB1-BRK-021",
+   "qty": 500,
+   "unit_price": 17.2,
+   "status": "open",
+   "created": 1796809526.199121,
+   "truth": {
+    "unit_price": 17.2,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 17.2,
+   "expedites": 0
+  },
+  {
+   "order_id": 65246,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 22,
+   "customer_ref": "24117-break-26-L022-dk",
+   "mpn": "EB1-BRK-022",
+   "qty": 1000,
+   "unit_price": 0.8,
+   "status": "open",
+   "created": 1796809526.968222,
+   "truth": {
+    "unit_price": 0.8,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65247,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 23,
+   "customer_ref": "24117-break-26-L023-dk",
+   "mpn": "EB1-BRK-023",
+   "qty": 500,
+   "unit_price": 3.4,
+   "status": "open",
+   "created": 1796809527.788061,
+   "truth": {
+    "unit_price": 3.4,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 3.4,
+   "expedites": 0
+  },
+  {
+   "order_id": 65248,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 24,
+   "customer_ref": "24117-break-26-L024-dk",
+   "mpn": "EB1-BRK-024",
+   "qty": 500,
+   "unit_price": 3.4,
+   "status": "open",
+   "created": 1796809528.58241,
+   "truth": {
+    "unit_price": 3.4,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 3.4,
+   "expedites": 0
+  },
+  {
+   "order_id": 65249,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 25,
+   "customer_ref": "24117-break-26-L025-dk",
+   "mpn": "EB1-BRK-025",
+   "qty": 6000,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809529.369709,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 24000,
+    "lead_weeks": 0,
+    "packaging": "Pallet",
+    "moq": 1
+   },
+   "ship_now": 6000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65250,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 26,
+   "customer_ref": "24117-break-26-L026-dk",
+   "mpn": "EB1-BRK-026",
+   "qty": 500,
+   "unit_price": 0.9,
+   "status": "open",
+   "created": 1796809530.179424,
+   "truth": {
+    "unit_price": 0.9,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.9,
+   "expedites": 0
+  },
+  {
+   "order_id": 65251,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 27,
+   "customer_ref": "24117-break-26-L027-dk",
+   "mpn": "EB1-BRK-027",
+   "qty": 500,
+   "unit_price": 0.9,
+   "status": "open",
+   "created": 1796809530.988833,
+   "truth": {
+    "unit_price": 0.9,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.9,
+   "expedites": 0
+  },
+  {
+   "order_id": 65252,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 28,
+   "customer_ref": "24117-break-26-L028-dk",
+   "mpn": "EB1-BRK-028",
+   "qty": 2000,
+   "unit_price": 0.06,
+   "status": "open",
+   "created": 1796809531.80434,
+   "truth": {
+    "unit_price": 0.06,
+    "stock_before": 8000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 2000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.06,
+   "expedites": 0
+  },
+  {
+   "order_id": 65253,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 29,
+   "customer_ref": "24117-break-26-L029-dk",
+   "mpn": "EB1-BRK-029",
+   "qty": 3000,
+   "unit_price": 0.03,
+   "status": "open",
+   "created": 1796809532.5631812,
+   "truth": {
+    "unit_price": 0.03,
+    "stock_before": 12000,
+    "lead_weeks": 0,
+    "packaging": "Pallet",
+    "moq": 1
+   },
+   "ship_now": 3000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.03,
+   "expedites": 0
+  },
+  {
+   "order_id": 65254,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 30,
+   "customer_ref": "24117-break-26-L030-dk",
+   "mpn": "EB1-BRK-030",
+   "qty": 500,
+   "unit_price": 0.15,
+   "status": "open",
+   "created": 1796809533.329874,
+   "truth": {
+    "unit_price": 0.15,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.15,
+   "expedites": 0
+  },
+  {
+   "order_id": 65255,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 31,
+   "customer_ref": "24117-break-26-L031-dk",
+   "mpn": "EB1-DRV-031",
+   "qty": 500,
+   "unit_price": 14.0,
+   "status": "open",
+   "created": 1796809534.105196,
+   "truth": {
+    "unit_price": 14.0,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 14.0,
+   "expedites": 0
+  },
+  {
+   "order_id": 65256,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 32,
+   "customer_ref": "24117-break-26-L032-dk",
+   "mpn": "EB1-DRV-032",
+   "qty": 500,
+   "unit_price": 3.8,
+   "status": "open",
+   "created": 1796809534.920168,
+   "truth": {
+    "unit_price": 3.8,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 3.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65257,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 33,
+   "customer_ref": "24117-break-26-L033-dk",
+   "mpn": "EB1-DRV-033",
+   "qty": 500,
+   "unit_price": 6.2,
+   "status": "open",
+   "created": 1796809535.8025038,
+   "truth": {
+    "unit_price": 6.2,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 6.2,
+   "expedites": 0
+  },
+  {
+   "order_id": 65258,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 34,
+   "customer_ref": "24117-break-26-L034-dk",
+   "mpn": "EB1-DRV-034",
+   "qty": 500,
+   "unit_price": 9.8,
+   "status": "open",
+   "created": 1796809536.668024,
+   "truth": {
+    "unit_price": 9.8,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 9.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65259,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 35,
+   "customer_ref": "24117-break-26-L035-dk",
+   "mpn": "EB1-DRV-035",
+   "qty": 500,
+   "unit_price": 12.5,
+   "status": "open",
+   "created": 1796809537.653365,
+   "truth": {
+    "unit_price": 12.5,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 12.5,
+   "expedites": 0
+  },
+  {
+   "order_id": 65260,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 36,
+   "customer_ref": "24117-break-26-L036-dk",
+   "mpn": "EB1-DRV-036",
+   "qty": 500,
+   "unit_price": 6.4,
+   "status": "open",
+   "created": 1796809538.436318,
+   "truth": {
+    "unit_price": 6.4,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 6.4,
+   "expedites": 0
+  },
+  {
+   "order_id": 65261,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 37,
+   "customer_ref": "24117-break-26-L037-dk",
+   "mpn": "EB1-DRV-037",
+   "qty": 500,
+   "unit_price": 0.45,
+   "status": "open",
+   "created": 1796809539.2381241,
+   "truth": {
+    "unit_price": 0.45,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.45,
+   "expedites": 0
+  },
+  {
+   "order_id": 65262,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 38,
+   "customer_ref": "24117-break-26-L038-dk",
+   "mpn": "EB1-DRV-038",
+   "qty": 500,
+   "unit_price": 0.6,
+   "status": "open",
+   "created": 1796809540.058552,
+   "truth": {
+    "unit_price": 0.6,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.6,
+   "expedites": 0
+  },
+  {
+   "order_id": 65263,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 39,
+   "customer_ref": "24117-break-26-L039-dk",
+   "mpn": "EB1-DRV-039",
+   "qty": 3000,
+   "unit_price": 0.02,
+   "status": "open",
+   "created": 1796809540.873743,
+   "truth": {
+    "unit_price": 0.02,
+    "stock_before": 12000,
+    "lead_weeks": 0,
+    "packaging": "Pallet",
+    "moq": 1
+   },
+   "ship_now": 3000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.02,
+   "expedites": 0
+  },
+  {
+   "order_id": 65264,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 40,
+   "customer_ref": "24117-break-26-L040-dk",
+   "mpn": "EB1-DRV-040",
+   "qty": 500,
+   "unit_price": 4.9,
+   "status": "open",
+   "created": 1796809541.6844108,
+   "truth": {
+    "unit_price": 4.9,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 4.9,
+   "expedites": 0
+  },
+  {
+   "order_id": 65265,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 41,
+   "customer_ref": "24117-break-26-L041-dk",
+   "mpn": "EB1-DRV-041",
+   "qty": 500,
+   "unit_price": 1.4,
+   "status": "open",
+   "created": 1796809542.509971,
+   "truth": {
+    "unit_price": 1.4,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 1.4,
+   "expedites": 0
+  },
+  {
+   "order_id": 65266,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 42,
+   "customer_ref": "24117-break-26-L042-dk",
+   "mpn": "EB1-DRV-042",
+   "qty": 1000,
+   "unit_price": 0.08,
+   "status": "open",
+   "created": 1796809543.3250291,
+   "truth": {
+    "unit_price": 0.08,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.08,
+   "expedites": 0
+  },
+  {
+   "order_id": 65267,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 43,
+   "customer_ref": "24117-break-26-L043-dk",
+   "mpn": "EB1-DRV-043",
+   "qty": 500,
+   "unit_price": 1.1,
+   "status": "open",
+   "created": 1796809544.1095839,
+   "truth": {
+    "unit_price": 1.1,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 1.1,
+   "expedites": 0
+  },
+  {
+   "order_id": 65268,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 44,
+   "customer_ref": "24117-break-26-L044-dk",
+   "mpn": "EB1-DRV-044",
+   "qty": 1000,
+   "unit_price": 0.01,
+   "status": "open",
+   "created": 1796809544.90944,
+   "truth": {
+    "unit_price": 0.01,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.01,
+   "expedites": 1
+  },
+  {
+   "order_id": 65269,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 45,
+   "customer_ref": "24117-break-26-L045-dk",
+   "mpn": "EB1-DRV-045",
+   "qty": 500,
+   "unit_price": 0.2,
+   "status": "open",
+   "created": 1796809545.723517,
+   "truth": {
+    "unit_price": 0.2,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.2,
+   "expedites": 0
+  },
+  {
+   "order_id": 65270,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 46,
+   "customer_ref": "24117-break-26-L046-dk",
+   "mpn": "EB1-ACC-046",
+   "qty": 500,
+   "unit_price": 3.2,
+   "status": "open",
+   "created": 1796809546.558939,
+   "truth": {
+    "unit_price": 3.2,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 3.2,
+   "expedites": 0
+  },
+  {
+   "order_id": 65271,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 47,
+   "customer_ref": "24117-break-26-L047-dk",
+   "mpn": "EB1-ACC-047",
+   "qty": 500,
+   "unit_price": 3.6,
+   "status": "open",
+   "created": 1796809547.4042041,
+   "truth": {
+    "unit_price": 3.6,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 3.6,
+   "expedites": 0
+  },
+  {
+   "order_id": 65272,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 48,
+   "customer_ref": "24117-break-26-L048-dk",
+   "mpn": "EB1-ACC-048",
+   "qty": 500,
+   "unit_price": 0.7,
+   "status": "open",
+   "created": 1796809548.228134,
+   "truth": {
+    "unit_price": 0.7,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.7,
+   "expedites": 0
+  },
+  {
+   "order_id": 65273,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 49,
+   "customer_ref": "24117-break-26-L049-dk",
+   "mpn": "EB1-ACC-049",
+   "qty": 500,
+   "unit_price": 0.8,
+   "status": "open",
+   "created": 1796809549.016926,
+   "truth": {
+    "unit_price": 0.8,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65274,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 50,
+   "customer_ref": "24117-break-26-L050-dk",
+   "mpn": "EB1-ACC-050",
+   "qty": 500,
+   "unit_price": 9.4,
+   "status": "open",
+   "created": 1796809549.850749,
+   "truth": {
+    "unit_price": 9.4,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 9.4,
+   "expedites": 0
+  },
+  {
+   "order_id": 65275,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 51,
+   "customer_ref": "24117-break-26-L051-dk",
+   "mpn": "EB1-ACC-051",
+   "qty": 500,
+   "unit_price": 4.2,
+   "status": "open",
+   "created": 1796809550.6572301,
+   "truth": {
+    "unit_price": 4.2,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 4.2,
+   "expedites": 0
+  },
+  {
+   "order_id": 65276,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 52,
+   "customer_ref": "24117-break-26-L052-dk",
+   "mpn": "EB1-ACC-052",
+   "qty": 500,
+   "unit_price": 7.9,
+   "status": "open",
+   "created": 1796809551.478949,
+   "truth": {
+    "unit_price": 7.9,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 7.9,
+   "expedites": 0
+  },
+  {
+   "order_id": 65277,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 53,
+   "customer_ref": "24117-break-26-L053-dk",
+   "mpn": "EB1-ACC-053",
+   "qty": 500,
+   "unit_price": 4.8,
+   "status": "open",
+   "created": 1796809552.312309,
+   "truth": {
+    "unit_price": 4.8,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 4.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65278,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 54,
+   "customer_ref": "24117-break-26-L054-dk",
+   "mpn": "EB1-ACC-054",
+   "qty": 500,
+   "unit_price": 0.35,
+   "status": "open",
+   "created": 1796809553.1426759,
+   "truth": {
+    "unit_price": 0.35,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.35,
+   "expedites": 0
+  },
+  {
+   "order_id": 65279,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 55,
+   "customer_ref": "24117-break-26-L055-dk",
+   "mpn": "EB1-ACC-055",
+   "qty": 500,
+   "unit_price": 0.35,
+   "status": "open",
+   "created": 1796809553.961539,
+   "truth": {
+    "unit_price": 0.35,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.35,
+   "expedites": 0
+  },
+  {
+   "order_id": 65280,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 56,
+   "customer_ref": "24117-break-26-L056-dk",
+   "mpn": "EB1-ACC-056",
+   "qty": 1000,
+   "unit_price": 0.2,
+   "status": "open",
+   "created": 1796809554.771559,
+   "truth": {
+    "unit_price": 0.2,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.2,
+   "expedites": 0
+  },
+  {
+   "order_id": 65281,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 57,
+   "customer_ref": "24117-break-26-L057-dk",
+   "mpn": "EB1-ACC-057",
+   "qty": 500,
+   "unit_price": 0.4,
+   "status": "open",
+   "created": 1796809555.633565,
+   "truth": {
+    "unit_price": 0.4,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.4,
+   "expedites": 0
+  },
+  {
+   "order_id": 65282,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 58,
+   "customer_ref": "24117-break-26-L058-dk",
+   "mpn": "EB1-ACC-058",
+   "qty": 500,
+   "unit_price": 0.6,
+   "status": "open",
+   "created": 1796809556.450141,
+   "truth": {
+    "unit_price": 0.6,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.6,
+   "expedites": 0
+  },
+  {
+   "order_id": 65283,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 59,
+   "customer_ref": "24117-break-26-L059-dk",
+   "mpn": "EB1-ACC-059",
+   "qty": 500,
+   "unit_price": 6.5,
+   "status": "open",
+   "created": 1796809557.3048031,
+   "truth": {
+    "unit_price": 6.5,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 6.5,
+   "expedites": 0
+  },
+  {
+   "order_id": 65284,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 60,
+   "customer_ref": "24117-break-26-L060-dk",
+   "mpn": "EB1-FST-060",
+   "qty": 1000,
+   "unit_price": 0.05,
+   "status": "open",
+   "created": 1796809558.1035452,
+   "truth": {
+    "unit_price": 0.05,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.05,
+   "expedites": 0
+  },
+  {
+   "order_id": 65285,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 61,
+   "customer_ref": "24117-break-26-L061-dk",
+   "mpn": "EB1-FST-061",
+   "qty": 2000,
+   "unit_price": 0.05,
+   "status": "open",
+   "created": 1796809558.918189,
+   "truth": {
+    "unit_price": 0.05,
+    "stock_before": 8000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 2000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.05,
+   "expedites": 0
+  },
+  {
+   "order_id": 65286,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 62,
+   "customer_ref": "24117-break-26-L062-dk",
+   "mpn": "EB1-FST-062",
+   "qty": 1000,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809559.7554932,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65287,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 63,
+   "customer_ref": "24117-break-26-L063-dk",
+   "mpn": "EB1-FST-063",
+   "qty": 1000,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809560.5362089,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65288,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 64,
+   "customer_ref": "24117-break-26-L064-dk",
+   "mpn": "EB1-FST-064",
+   "qty": 1000,
+   "unit_price": 0.06,
+   "status": "open",
+   "created": 1796809561.3409421,
+   "truth": {
+    "unit_price": 0.06,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.06,
+   "expedites": 0
+  },
+  {
+   "order_id": 65289,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 65,
+   "customer_ref": "24117-break-26-L065-dk",
+   "mpn": "EB1-FST-065",
+   "qty": 4000,
+   "unit_price": 0.01,
+   "status": "open",
+   "created": 1796809562.145237,
+   "truth": {
+    "unit_price": 0.01,
+    "stock_before": 16000,
+    "lead_weeks": 0,
+    "packaging": "Pallet",
+    "moq": 1
+   },
+   "ship_now": 4000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.01,
+   "expedites": 0
+  },
+  {
+   "order_id": 65290,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 66,
+   "customer_ref": "24117-break-26-L066-dk",
+   "mpn": "EB1-FST-066",
+   "qty": 2000,
+   "unit_price": 0.02,
+   "status": "open",
+   "created": 1796809562.974862,
+   "truth": {
+    "unit_price": 0.02,
+    "stock_before": 8000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 2000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.02,
+   "expedites": 0
+  },
+  {
+   "order_id": 65291,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 67,
+   "customer_ref": "24117-break-26-L067-dk",
+   "mpn": "EB1-FST-067",
+   "qty": 500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809563.771416,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65292,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 68,
+   "customer_ref": "24117-break-26-L068-dk",
+   "mpn": "EB1-FST-068",
+   "qty": 500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809564.604612,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65293,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 69,
+   "customer_ref": "24117-break-26-L069-dk",
+   "mpn": "EB1-FST-069",
+   "qty": 2000,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809565.430319,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 8000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 2000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65294,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 70,
+   "customer_ref": "24117-break-26-L070-dk",
+   "mpn": "EB1-FST-070",
+   "qty": 2000,
+   "unit_price": 0.01,
+   "status": "open",
+   "created": 1796809566.231969,
+   "truth": {
+    "unit_price": 0.01,
+    "stock_before": 8000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 2000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.01,
+   "expedites": 0
+  },
+  {
+   "order_id": 65295,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 71,
+   "customer_ref": "24117-break-26-L071-dk",
+   "mpn": "EB1-FST-071",
+   "qty": 1000,
+   "unit_price": 0.06,
+   "status": "open",
+   "created": 1796809567.0225668,
+   "truth": {
+    "unit_price": 0.06,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.06,
+   "expedites": 0
+  },
+  {
+   "order_id": 65296,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 72,
+   "customer_ref": "24117-break-26-L072-dk",
+   "mpn": "EB1-FST-072",
+   "qty": 1000,
+   "unit_price": 0.01,
+   "status": "open",
+   "created": 1796809567.832885,
+   "truth": {
+    "unit_price": 0.01,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.01,
+   "expedites": 0
+  },
+  {
+   "order_id": 65297,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 73,
+   "customer_ref": "24117-break-26-L073-dk",
+   "mpn": "EB1-FST-073",
+   "qty": 1500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809568.676895,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 6000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65298,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 74,
+   "customer_ref": "24117-break-26-L074-dk",
+   "mpn": "EB1-FST-074",
+   "qty": 2000,
+   "unit_price": 0.03,
+   "status": "open",
+   "created": 1796809569.483871,
+   "truth": {
+    "unit_price": 0.03,
+    "stock_before": 8000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 2000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.03,
+   "expedites": 0
+  },
+  {
+   "order_id": 65299,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 75,
+   "customer_ref": "24117-break-26-L075-dk",
+   "mpn": "EB1-FST-075",
+   "qty": 2000,
+   "unit_price": 0.03,
+   "status": "open",
+   "created": 1796809570.3111172,
+   "truth": {
+    "unit_price": 0.03,
+    "stock_before": 8000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 2000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.03,
+   "expedites": 0
+  },
+  {
+   "order_id": 65300,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 76,
+   "customer_ref": "24117-break-26-L076-dk",
+   "mpn": "EB1-FST-076",
+   "qty": 1000,
+   "unit_price": 0.02,
+   "status": "open",
+   "created": 1796809571.1404731,
+   "truth": {
+    "unit_price": 0.02,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.02,
+   "expedites": 0
+  },
+  {
+   "order_id": 65301,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 77,
+   "customer_ref": "24117-break-26-L077-dk",
+   "mpn": "EB1-FST-077",
+   "qty": 500,
+   "unit_price": 0.03,
+   "status": "open",
+   "created": 1796809571.9461582,
+   "truth": {
+    "unit_price": 0.03,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.03,
+   "expedites": 0
+  },
+  {
+   "order_id": 65302,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 78,
+   "customer_ref": "24117-break-26-L078-dk",
+   "mpn": "EB1-FST-078",
+   "qty": 500,
+   "unit_price": 0.05,
+   "status": "open",
+   "created": 1796809572.772695,
+   "truth": {
+    "unit_price": 0.05,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.05,
+   "expedites": 0
+  },
+  {
+   "order_id": 65303,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 79,
+   "customer_ref": "24117-break-26-L079-dk",
+   "mpn": "EB1-FST-079",
+   "qty": 1000,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809573.562935,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65304,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 80,
+   "customer_ref": "24117-break-26-L080-dk",
+   "mpn": "EB1-FST-080",
+   "qty": 1000,
+   "unit_price": 0.02,
+   "status": "open",
+   "created": 1796809574.582849,
+   "truth": {
+    "unit_price": 0.02,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.02,
+   "expedites": 0
+  },
+  {
+   "order_id": 65305,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 81,
+   "customer_ref": "24117-break-26-L081-dk",
+   "mpn": "EB1-FST-081",
+   "qty": 500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809575.371277,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65306,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 82,
+   "customer_ref": "24117-break-26-L082-dk",
+   "mpn": "EB1-FST-082",
+   "qty": 500,
+   "unit_price": 0.03,
+   "status": "open",
+   "created": 1796809576.1537962,
+   "truth": {
+    "unit_price": 0.03,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.03,
+   "expedites": 0
+  },
+  {
+   "order_id": 65307,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 83,
+   "customer_ref": "24117-break-26-L083-dk",
+   "mpn": "EB1-FST-083",
+   "qty": 500,
+   "unit_price": 0.02,
+   "status": "open",
+   "created": 1796809576.947985,
+   "truth": {
+    "unit_price": 0.02,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.02,
+   "expedites": 0
+  },
+  {
+   "order_id": 65308,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 84,
+   "customer_ref": "24117-break-26-L084-dk",
+   "mpn": "EB1-FST-084",
+   "qty": 1000,
+   "unit_price": 0.03,
+   "status": "open",
+   "created": 1796809577.713543,
+   "truth": {
+    "unit_price": 0.03,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.03,
+   "expedites": 0
+  },
+  {
+   "order_id": 65309,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 85,
+   "customer_ref": "24117-break-26-L085-dk",
+   "mpn": "EB1-FST-085",
+   "qty": 1500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809578.490211,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 6000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65310,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 86,
+   "customer_ref": "24117-break-26-L086-dk",
+   "mpn": "EB1-FST-086",
+   "qty": 1500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809579.25895,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 6000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65311,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 87,
+   "customer_ref": "24117-break-26-L087-dk",
+   "mpn": "EB1-FST-087",
+   "qty": 500,
+   "unit_price": 0.03,
+   "status": "open",
+   "created": 1796809580.087359,
+   "truth": {
+    "unit_price": 0.03,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.03,
+   "expedites": 0
+  },
+  {
+   "order_id": 65312,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 88,
+   "customer_ref": "24117-break-26-L088-dk",
+   "mpn": "EB1-FST-088",
+   "qty": 1000,
+   "unit_price": 0.02,
+   "status": "open",
+   "created": 1796809580.893183,
+   "truth": {
+    "unit_price": 0.02,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.02,
+   "expedites": 0
+  },
+  {
+   "order_id": 65313,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 89,
+   "customer_ref": "24117-break-26-L089-dk",
+   "mpn": "EB1-FST-089",
+   "qty": 1000,
+   "unit_price": 0.01,
+   "status": "open",
+   "created": 1796809581.704312,
+   "truth": {
+    "unit_price": 0.01,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.01,
+   "expedites": 0
+  },
+  {
+   "order_id": 65314,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 90,
+   "customer_ref": "24117-break-26-L090-dk",
+   "mpn": "EB1-FST-090",
+   "qty": 500,
+   "unit_price": 0.05,
+   "status": "open",
+   "created": 1796809582.5118442,
+   "truth": {
+    "unit_price": 0.05,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.05,
+   "expedites": 0
+  },
+  {
+   "order_id": 65315,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 91,
+   "customer_ref": "24117-break-26-L091-dk",
+   "mpn": "EB1-FST-091",
+   "qty": 500,
+   "unit_price": 0.06,
+   "status": "open",
+   "created": 1796809583.3073568,
+   "truth": {
+    "unit_price": 0.06,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.06,
+   "expedites": 0
+  },
+  {
+   "order_id": 65316,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 92,
+   "customer_ref": "24117-break-26-L092-dk",
+   "mpn": "EB1-LBL-092",
+   "qty": 500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809584.140604,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65317,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 93,
+   "customer_ref": "24117-break-26-L093-dk",
+   "mpn": "EB1-LBL-093",
+   "qty": 500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809584.896655,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65318,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 94,
+   "customer_ref": "24117-break-26-L094-dk",
+   "mpn": "EB1-LBL-094",
+   "qty": 500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809585.6943202,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65319,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 95,
+   "customer_ref": "24117-break-26-L095-dk",
+   "mpn": "EB1-LBL-095",
+   "qty": 500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809586.478951,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65320,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 96,
+   "customer_ref": "24117-break-26-L096-dk",
+   "mpn": "EB1-LBL-096",
+   "qty": 500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809587.266892,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65321,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 97,
+   "customer_ref": "24117-break-26-L097-dk",
+   "mpn": "EB1-LBL-097",
+   "qty": 500,
+   "unit_price": 0.35,
+   "status": "open",
+   "created": 1796809588.039449,
+   "truth": {
+    "unit_price": 0.35,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.35,
+   "expedites": 0
+  },
+  {
+   "order_id": 65322,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 98,
+   "customer_ref": "24117-break-26-L098-dk",
+   "mpn": "EB1-LBL-098",
+   "qty": 500,
+   "unit_price": 0.35,
+   "status": "open",
+   "created": 1796809588.80125,
+   "truth": {
+    "unit_price": 0.35,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.35,
+   "expedites": 0
+  },
+  {
+   "order_id": 65323,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 99,
+   "customer_ref": "24117-break-26-L099-dk",
+   "mpn": "EB1-LBL-099",
+   "qty": 500,
+   "unit_price": 0.35,
+   "status": "open",
+   "created": 1796809589.615938,
+   "truth": {
+    "unit_price": 0.35,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.35,
+   "expedites": 0
+  },
+  {
+   "order_id": 65324,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 100,
+   "customer_ref": "24117-break-26-L100-dk",
+   "mpn": "EB1-LBL-100",
+   "qty": 500,
+   "unit_price": 0.35,
+   "status": "open",
+   "created": 1796809590.435065,
+   "truth": {
+    "unit_price": 0.35,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.35,
+   "expedites": 0
+  },
+  {
+   "order_id": 65325,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 101,
+   "customer_ref": "24117-break-26-L101-dk",
+   "mpn": "EB1-LBL-101",
+   "qty": 500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809591.2665899,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65326,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 102,
+   "customer_ref": "24117-break-26-L102-dk",
+   "mpn": "EB1-PKG-102",
+   "qty": 500,
+   "unit_price": 2.8,
+   "status": "open",
+   "created": 1796809592.0917492,
+   "truth": {
+    "unit_price": 2.8,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 2.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65327,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 103,
+   "customer_ref": "24117-break-26-L103-dk",
+   "mpn": "EB1-PKG-103",
+   "qty": 500,
+   "unit_price": 0.45,
+   "status": "open",
+   "created": 1796809592.915358,
+   "truth": {
+    "unit_price": 0.45,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.45,
+   "expedites": 0
+  },
+  {
+   "order_id": 65328,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 104,
+   "customer_ref": "24117-break-26-L104-dk",
+   "mpn": "EB1-PKG-104",
+   "qty": 500,
+   "unit_price": 0.55,
+   "status": "open",
+   "created": 1796809593.6937752,
+   "truth": {
+    "unit_price": 0.55,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.55,
+   "expedites": 0
+  },
+  {
+   "order_id": 65329,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 105,
+   "customer_ref": "24117-break-26-L105-dk",
+   "mpn": "EB1-PKG-105",
+   "qty": 500,
+   "unit_price": 0.08,
+   "status": "open",
+   "created": 1796809594.525749,
+   "truth": {
+    "unit_price": 0.08,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.08,
+   "expedites": 0
+  },
+  {
+   "order_id": 65330,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 106,
+   "customer_ref": "24117-break-26-L106-dk",
+   "mpn": "EB1-PKG-106",
+   "qty": 500,
+   "unit_price": 0.06,
+   "status": "open",
+   "created": 1796809595.311201,
+   "truth": {
+    "unit_price": 0.06,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.06,
+   "expedites": 0
+  },
+  {
+   "order_id": 65331,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 107,
+   "customer_ref": "24117-break-26-L107-dk",
+   "mpn": "EB1-PKG-107",
+   "qty": 500,
+   "unit_price": 0.03,
+   "status": "open",
+   "created": 1796809596.10421,
+   "truth": {
+    "unit_price": 0.03,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.03,
+   "expedites": 0
+  },
+  {
+   "order_id": 65332,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 108,
+   "customer_ref": "24117-break-26-L108-dk",
+   "mpn": "EB1-PKG-108",
+   "qty": 500,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809596.9135518,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65333,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 109,
+   "customer_ref": "24117-break-26-L109-dk",
+   "mpn": "EB1-PKG-109",
+   "qty": 500,
+   "unit_price": 0.12,
+   "status": "open",
+   "created": 1796809597.751063,
+   "truth": {
+    "unit_price": 0.12,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.12,
+   "expedites": 0
+  },
+  {
+   "order_id": 65334,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 110,
+   "customer_ref": "24117-break-26-L110-dk",
+   "mpn": "EB1-PKG-110",
+   "qty": 500,
+   "unit_price": 0.18,
+   "status": "open",
+   "created": 1796809598.605799,
+   "truth": {
+    "unit_price": 0.18,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.18,
+   "expedites": 0
+  },
+  {
+   "order_id": 65335,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 111,
+   "customer_ref": "24117-break-26-L111-dk",
+   "mpn": "EB1-PKG-111",
+   "qty": 500,
+   "unit_price": 0.1,
+   "status": "open",
+   "created": 1796809599.43869,
+   "truth": {
+    "unit_price": 0.1,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.1,
+   "expedites": 0
+  },
+  {
+   "order_id": 65336,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 112,
+   "customer_ref": "24117-break-26-L112-dk",
+   "mpn": "EB1-PKG-112",
+   "qty": 500,
+   "unit_price": 0.05,
+   "status": "open",
+   "created": 1796809600.239624,
+   "truth": {
+    "unit_price": 0.05,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.05,
+   "expedites": 0
+  },
+  {
+   "order_id": 65337,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 113,
+   "customer_ref": "24117-break-26-L113-dk",
+   "mpn": "EB1-PKG-113",
+   "qty": 500,
+   "unit_price": 0.07,
+   "status": "open",
+   "created": 1796809601.040425,
+   "truth": {
+    "unit_price": 0.07,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.07,
+   "expedites": 0
+  },
+  {
+   "order_id": 65338,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 114,
+   "customer_ref": "24117-break-26-L114-dk",
+   "mpn": "EB1-PKG-114",
+   "qty": 500,
+   "unit_price": 0.06,
+   "status": "open",
+   "created": 1796809601.863038,
+   "truth": {
+    "unit_price": 0.06,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.06,
+   "expedites": 0
+  },
+  {
+   "order_id": 65339,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 115,
+   "customer_ref": "24117-break-26-L115-dk",
+   "mpn": "EB1-PKG-115",
+   "qty": 500,
+   "unit_price": 0.02,
+   "status": "open",
+   "created": 1796809602.6980412,
+   "truth": {
+    "unit_price": 0.02,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.02,
+   "expedites": 0
+  },
+  {
+   "order_id": 65340,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 116,
+   "customer_ref": "24117-break-26-L116-dk",
+   "mpn": "EB1-PKG-116",
+   "qty": 500,
+   "unit_price": 0.09,
+   "status": "open",
+   "created": 1796809603.513752,
+   "truth": {
+    "unit_price": 0.09,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.09,
+   "expedites": 0
+  },
+  {
+   "order_id": 65341,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 117,
+   "customer_ref": "24117-break-26-L117-dk",
+   "mpn": "EB1-PKG-117",
+   "qty": 500,
+   "unit_price": 0.03,
+   "status": "open",
+   "created": 1796809604.353156,
+   "truth": {
+    "unit_price": 0.03,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.03,
+   "expedites": 0
+  },
+  {
+   "order_id": 65342,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 118,
+   "customer_ref": "24117-break-26-L118-dk",
+   "mpn": "EB1-ELE-118",
+   "qty": 500,
+   "unit_price": 6.8,
+   "status": "open",
+   "created": 1796809605.1940942,
+   "truth": {
+    "unit_price": 6.8,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 6.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65343,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 119,
+   "customer_ref": "24117-break-26-L119-dk",
+   "mpn": "EB1-ELE-119",
+   "qty": 500,
+   "unit_price": 2.4,
+   "status": "open",
+   "created": 1796809605.975443,
+   "truth": {
+    "unit_price": 2.4,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 2.4,
+   "expedites": 0
+  },
+  {
+   "order_id": 65344,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 120,
+   "customer_ref": "24117-break-26-L120-dk",
+   "mpn": "EB1-ELE-120",
+   "qty": 500,
+   "unit_price": 2.1,
+   "status": "open",
+   "created": 1796809606.7927392,
+   "truth": {
+    "unit_price": 2.1,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 2.1,
+   "expedites": 0
+  },
+  {
+   "order_id": 65345,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 121,
+   "customer_ref": "24117-break-26-L121-dk",
+   "mpn": "EB1-ELE-121",
+   "qty": 500,
+   "unit_price": 0.6,
+   "status": "open",
+   "created": 1796809607.623797,
+   "truth": {
+    "unit_price": 0.6,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.6,
+   "expedites": 0
+  },
+  {
+   "order_id": 65346,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 122,
+   "customer_ref": "24117-break-26-L122-dk",
+   "mpn": "EB1-ELE-122",
+   "qty": 500,
+   "unit_price": 3.2,
+   "status": "open",
+   "created": 1796809608.4631522,
+   "truth": {
+    "unit_price": 3.2,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 3.2,
+   "expedites": 0
+  },
+  {
+   "order_id": 65347,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 123,
+   "customer_ref": "24117-break-26-L123-dk",
+   "mpn": "EB1-ELE-123",
+   "qty": 500,
+   "unit_price": 18.0,
+   "status": "open",
+   "created": 1796809609.381288,
+   "truth": {
+    "unit_price": 18.0,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 18.0,
+   "expedites": 0
+  },
+  {
+   "order_id": 65348,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 124,
+   "customer_ref": "24117-break-26-L124-dk",
+   "mpn": "EB1-ELE-124",
+   "qty": 500,
+   "unit_price": 2.4,
+   "status": "open",
+   "created": 1796809610.2577002,
+   "truth": {
+    "unit_price": 2.4,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 2.4,
+   "expedites": 0
+  },
+  {
+   "order_id": 65349,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 125,
+   "customer_ref": "24117-break-26-L125-dk",
+   "mpn": "EB1-ELE-125",
+   "qty": 500,
+   "unit_price": 24.0,
+   "status": "open",
+   "created": 1796809611.085105,
+   "truth": {
+    "unit_price": 24.0,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 24.0,
+   "expedites": 0
+  },
+  {
+   "order_id": 65350,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 126,
+   "customer_ref": "24117-break-26-L126-dk",
+   "mpn": "EB1-ELE-126",
+   "qty": 500,
+   "unit_price": 1.2,
+   "status": "open",
+   "created": 1796809611.856834,
+   "truth": {
+    "unit_price": 1.2,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 1.2,
+   "expedites": 0
+  },
+  {
+   "order_id": 65351,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 127,
+   "customer_ref": "24117-break-26-L127-dk",
+   "mpn": "EB1-ELE-127",
+   "qty": 500,
+   "unit_price": 0.55,
+   "status": "open",
+   "created": 1796809612.6817658,
+   "truth": {
+    "unit_price": 0.55,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.55,
+   "expedites": 0
+  },
+  {
+   "order_id": 65352,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 128,
+   "customer_ref": "24117-break-26-L128-dk",
+   "mpn": "EB1-ELE-128",
+   "qty": 500,
+   "unit_price": 0.7,
+   "status": "open",
+   "created": 1796809613.512327,
+   "truth": {
+    "unit_price": 0.7,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.7,
+   "expedites": 0
+  },
+  {
+   "order_id": 65353,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 129,
+   "customer_ref": "24117-break-26-L129-dk",
+   "mpn": "EB1-ELE-129",
+   "qty": 500,
+   "unit_price": 1.3,
+   "status": "open",
+   "created": 1796809614.3754199,
+   "truth": {
+    "unit_price": 1.3,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 1.3,
+   "expedites": 0
+  },
+  {
+   "order_id": 65354,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 130,
+   "customer_ref": "24117-break-26-L130-dk",
+   "mpn": "EB1-ELE-130",
+   "qty": 500,
+   "unit_price": 5.8,
+   "status": "open",
+   "created": 1796809615.2061691,
+   "truth": {
+    "unit_price": 5.8,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 5.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65355,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 132,
+   "customer_ref": "24117-break-26-L132-dk",
+   "mpn": "EB1-ELE-132",
+   "qty": 500,
+   "unit_price": 0.25,
+   "status": "open",
+   "created": 1796809616.391127,
+   "truth": {
+    "unit_price": 0.25,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.25,
+   "expedites": 0
+  },
+  {
+   "order_id": 65356,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 133,
+   "customer_ref": "24117-break-26-L133-dk",
+   "mpn": "EB1-ELE-133",
+   "qty": 500,
+   "unit_price": 21.5,
+   "status": "open",
+   "created": 1796809617.1862311,
+   "truth": {
+    "unit_price": 21.5,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 21.5,
+   "expedites": 0
+  },
+  {
+   "order_id": 65357,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 134,
+   "customer_ref": "24117-break-26-L134-dk",
+   "mpn": "EB1-ELE-134",
+   "qty": 500,
+   "unit_price": 1.1,
+   "status": "open",
+   "created": 1796809618.0333319,
+   "truth": {
+    "unit_price": 1.1,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 1.1,
+   "expedites": 0
+  },
+  {
+   "order_id": 65358,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 135,
+   "customer_ref": "24117-break-26-L135-dk",
+   "mpn": "EB1-ELE-135",
+   "qty": 500,
+   "unit_price": 0.9,
+   "status": "open",
+   "created": 1796809618.835593,
+   "truth": {
+    "unit_price": 0.9,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.9,
+   "expedites": 0
+  },
+  {
+   "order_id": 65359,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 136,
+   "customer_ref": "24117-break-26-L136-dk",
+   "mpn": "EB1-WHL-136",
+   "qty": 500,
+   "unit_price": 12.0,
+   "status": "open",
+   "created": 1796809619.6505442,
+   "truth": {
+    "unit_price": 12.0,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 12.0,
+   "expedites": 0
+  },
+  {
+   "order_id": 65360,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 137,
+   "customer_ref": "24117-break-26-L137-dk",
+   "mpn": "EB1-WHL-137",
+   "qty": 500,
+   "unit_price": 12.5,
+   "status": "open",
+   "created": 1796809620.500236,
+   "truth": {
+    "unit_price": 12.5,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 12.5,
+   "expedites": 0
+  },
+  {
+   "order_id": 65361,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 138,
+   "customer_ref": "24117-break-26-L138-dk",
+   "mpn": "EB1-WHL-138",
+   "qty": 500,
+   "unit_price": 6.8,
+   "status": "open",
+   "created": 1796809621.340061,
+   "truth": {
+    "unit_price": 6.8,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 6.8,
+   "expedites": 0
+  },
+  {
+   "order_id": 65362,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 139,
+   "customer_ref": "24117-break-26-L139-dk",
+   "mpn": "EB1-WHL-139",
+   "qty": 500,
+   "unit_price": 118.0,
+   "status": "open",
+   "created": 1796809622.181855,
+   "truth": {
+    "unit_price": 118.0,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 118.0,
+   "expedites": 0
+  },
+  {
+   "order_id": 65363,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 140,
+   "customer_ref": "24117-break-26-L140-dk",
+   "mpn": "EB1-WHL-140",
+   "qty": 1000,
+   "unit_price": 9.88,
+   "status": "open",
+   "created": 1796809622.9395251,
+   "truth": {
+    "unit_price": 9.88,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 9.88,
+   "expedites": 0
+  },
+  {
+   "order_id": 65364,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 141,
+   "customer_ref": "24117-break-26-L141-dk",
+   "mpn": "EB1-WHL-141",
+   "qty": 1000,
+   "unit_price": 1.6,
+   "status": "open",
+   "created": 1796809623.742496,
+   "truth": {
+    "unit_price": 1.6,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 1.6,
+   "expedites": 0
+  },
+  {
+   "order_id": 65365,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 142,
+   "customer_ref": "24117-break-26-L142-dk",
+   "mpn": "EB1-WHL-142",
+   "qty": 1000,
+   "unit_price": 0.3,
+   "status": "open",
+   "created": 1796809624.53407,
+   "truth": {
+    "unit_price": 0.3,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.3,
+   "expedites": 0
+  },
+  {
+   "order_id": 65366,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 143,
+   "customer_ref": "24117-break-26-L143-dk",
+   "mpn": "EB1-WHL-143",
+   "qty": 18000,
+   "unit_price": 0.09,
+   "status": "open",
+   "created": 1796809625.375048,
+   "truth": {
+    "unit_price": 0.09,
+    "stock_before": 72000,
+    "lead_weeks": 0,
+    "packaging": "Pallet",
+    "moq": 1
+   },
+   "ship_now": 18000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.09,
+   "expedites": 0
+  },
+  {
+   "order_id": 65367,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 144,
+   "customer_ref": "24117-break-26-L144-dk",
+   "mpn": "EB1-WHL-144",
+   "qty": 9000,
+   "unit_price": 0.12,
+   "status": "open",
+   "created": 1796809626.211474,
+   "truth": {
+    "unit_price": 0.12,
+    "stock_before": 36000,
+    "lead_weeks": 0,
+    "packaging": "Pallet",
+    "moq": 1
+   },
+   "ship_now": 9000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.12,
+   "expedites": 0
+  },
+  {
+   "order_id": 65368,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 131,
+   "customer_ref": "24117-break-26-L131-dk",
+   "mpn": "EB1-ELE-131",
+   "qty": 120,
+   "unit_price": 178.0,
+   "status": "open",
+   "created": 1796809626.339829,
+   "truth": {
+    "unit_price": 178.0,
+    "stock_before": 120,
+    "lead_weeks": 52,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 120,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 178.0,
+   "expedites": 0
+  },
+  {
+   "order_id": 65369,
+   "dist": "alt",
+   "po": "24117-break-26",
+   "line": 131,
+   "customer_ref": "24117-break-26-L131-alt",
+   "mpn": "EB1-ELE-131",
+   "qty": 380,
+   "unit_price": 191.35,
+   "status": "open",
+   "created": 1796809626.767554,
+   "truth": {
+    "unit_price": 191.35,
+    "stock_before": 1000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 380,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 191.35,
+   "expedites": 0
+  },
+  {
+   "order_id": 65370,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 145,
+   "customer_ref": "24117-break-26-L145-dk",
+   "mpn": "EB1-WHL-145",
+   "qty": 9000,
+   "unit_price": 0.12,
+   "status": "open",
+   "created": 1796809627.027084,
+   "truth": {
+    "unit_price": 0.12,
+    "stock_before": 36000,
+    "lead_weeks": 0,
+    "packaging": "Pallet",
+    "moq": 1
+   },
+   "ship_now": 9000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.12,
+   "expedites": 0
+  },
+  {
+   "order_id": 65371,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 146,
+   "customer_ref": "24117-break-26-L146-dk",
+   "mpn": "EB1-WHL-146",
+   "qty": 18000,
+   "unit_price": 0.03,
+   "status": "open",
+   "created": 1796809627.9991522,
+   "truth": {
+    "unit_price": 0.03,
+    "stock_before": 72000,
+    "lead_weeks": 0,
+    "packaging": "Pallet",
+    "moq": 1
+   },
+   "ship_now": 18000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.03,
+   "expedites": 0
+  },
+  {
+   "order_id": 65372,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 147,
+   "customer_ref": "24117-break-26-L147-dk",
+   "mpn": "EB1-WHL-147",
+   "qty": 18000,
+   "unit_price": 0.04,
+   "status": "open",
+   "created": 1796809628.769377,
+   "truth": {
+    "unit_price": 0.04,
+    "stock_before": 72000,
+    "lead_weeks": 0,
+    "packaging": "Pallet",
+    "moq": 1
+   },
+   "ship_now": 18000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.04,
+   "expedites": 0
+  },
+  {
+   "order_id": 65373,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 148,
+   "customer_ref": "24117-break-26-L148-dk",
+   "mpn": "EB1-WHL-148",
+   "qty": 1000,
+   "unit_price": 0.02,
+   "status": "open",
+   "created": 1796809629.5948439,
+   "truth": {
+    "unit_price": 0.02,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.02,
+   "expedites": 0
+  },
+  {
+   "order_id": 65374,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 149,
+   "customer_ref": "24117-break-26-L149-dk",
+   "mpn": "EB1-WHL-149",
+   "qty": 500,
+   "unit_price": 1.4,
+   "status": "open",
+   "created": 1796809630.443514,
+   "truth": {
+    "unit_price": 1.4,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 1.4,
+   "expedites": 0
+  },
+  {
+   "order_id": 65375,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 150,
+   "customer_ref": "24117-break-26-L150-dk",
+   "mpn": "EB1-WHL-150",
+   "qty": 1000,
+   "unit_price": 0.18,
+   "status": "open",
+   "created": 1796809631.394759,
+   "truth": {
+    "unit_price": 0.18,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.18,
+   "expedites": 0
+  },
+  {
+   "order_id": 65376,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 151,
+   "customer_ref": "24117-break-26-L151-dk",
+   "mpn": "EB1-WHL-151",
+   "qty": 500,
+   "unit_price": 1.9,
+   "status": "open",
+   "created": 1796809632.2656069,
+   "truth": {
+    "unit_price": 1.9,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 1.9,
+   "expedites": 0
+  },
+  {
+   "order_id": 65377,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 152,
+   "customer_ref": "24117-break-26-L152-dk",
+   "mpn": "EB1-WHL-152",
+   "qty": 1000,
+   "unit_price": 0.15,
+   "status": "open",
+   "created": 1796809633.111414,
+   "truth": {
+    "unit_price": 0.15,
+    "stock_before": 4000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 1000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.15,
+   "expedites": 0
+  },
+  {
+   "order_id": 65378,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 153,
+   "customer_ref": "24117-break-26-L153-dk",
+   "mpn": "EB1-WHL-153",
+   "qty": 500,
+   "unit_price": 0.45,
+   "status": "open",
+   "created": 1796809633.903039,
+   "truth": {
+    "unit_price": 0.45,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.45,
+   "expedites": 0
+  },
+  {
+   "order_id": 65379,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 154,
+   "customer_ref": "24117-break-26-L154-dk",
+   "mpn": "EB1-WHL-154",
+   "qty": 500,
+   "unit_price": 0.05,
+   "status": "open",
+   "created": 1796809634.790139,
+   "truth": {
+    "unit_price": 0.05,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.05,
+   "expedites": 0
+  },
+  {
+   "order_id": 65380,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 155,
+   "customer_ref": "24117-break-26-L155-dk",
+   "mpn": "EB1-WHL-155",
+   "qty": 500,
+   "unit_price": 0.35,
+   "status": "open",
+   "created": 1796809635.6237628,
+   "truth": {
+    "unit_price": 0.35,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.35,
+   "expedites": 0
+  },
+  {
+   "order_id": 65381,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 156,
+   "customer_ref": "24117-break-26-L156-dk",
+   "mpn": "EB1-FIN-156",
+   "qty": 500,
+   "unit_price": 0.06,
+   "status": "open",
+   "created": 1796809636.451159,
+   "truth": {
+    "unit_price": 0.06,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.06,
+   "expedites": 0
+  },
+  {
+   "order_id": 65382,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 157,
+   "customer_ref": "24117-break-26-L157-dk",
+   "mpn": "EB1-FIN-157",
+   "qty": 500,
+   "unit_price": 0.05,
+   "status": "open",
+   "created": 1796809637.260206,
+   "truth": {
+    "unit_price": 0.05,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.05,
+   "expedites": 0
+  },
+  {
+   "order_id": 65383,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 158,
+   "customer_ref": "24117-break-26-L158-dk",
+   "mpn": "EB1-FIN-158",
+   "qty": 7000,
+   "unit_price": 0.01,
+   "status": "open",
+   "created": 1796809638.126919,
+   "truth": {
+    "unit_price": 0.01,
+    "stock_before": 28000,
+    "lead_weeks": 0,
+    "packaging": "Pallet",
+    "moq": 1
+   },
+   "ship_now": 7000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.01,
+   "expedites": 0
+  },
+  {
+   "order_id": 65384,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 159,
+   "customer_ref": "24117-break-26-L159-dk",
+   "mpn": "EB1-FIN-159",
+   "qty": 3000,
+   "unit_price": 0.01,
+   "status": "open",
+   "created": 1796809638.944046,
+   "truth": {
+    "unit_price": 0.01,
+    "stock_before": 12000,
+    "lead_weeks": 0,
+    "packaging": "Pallet",
+    "moq": 1
+   },
+   "ship_now": 3000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.01,
+   "expedites": 0
+  },
+  {
+   "order_id": 65385,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 160,
+   "customer_ref": "24117-break-26-L160-dk",
+   "mpn": "EB1-FIN-160",
+   "qty": 2000,
+   "unit_price": 0.02,
+   "status": "open",
+   "created": 1796809639.722955,
+   "truth": {
+    "unit_price": 0.02,
+    "stock_before": 8000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 2000,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.02,
+   "expedites": 0
+  },
+  {
+   "order_id": 65386,
+   "dist": "dk",
+   "po": "24117-break-26",
+   "line": 161,
+   "customer_ref": "24117-break-26-L161-dk",
+   "mpn": "EB1-FIN-161",
+   "qty": 500,
+   "unit_price": 0.01,
+   "status": "open",
+   "created": 1796809640.550312,
+   "truth": {
+    "unit_price": 0.01,
+    "stock_before": 2000,
+    "lead_weeks": 0,
+    "packaging": "Carton",
+    "moq": 1
+   },
+   "ship_now": 500,
+   "backorder": 0,
+   "lead_weeks": 0,
+   "charged_unit_price": 0.01,
+   "expedites": 0
+  }
+ ],
+ "calls": 561,
+ "history_events": {
+  "break-26-014437": 1397
+ },
+ "seconds": 195.7,
+ "time_scale": 10.0,
+ "human_scale": 360.0,
+ "engine": {
+  "target": "catalyst",
+  "app_id": "look-again",
+  "project": "look-again",
+  "console": "https://catalyst.diagrid.io/workflows/executions",
+  "status_command": "diagrid workflow get break-26-014437 --project look-again --id look-again -o json"
+ },
+ "nasiko_traces": {
+  "break-26-014437": "53d80a8ae3a85b5ab1fc44d936d3fa1b"
+ },
+ "foreign_workers": [],
+ "replay_check": {
+  "ok": true,
+  "records": 3029,
+  "last_hash": "9487122a294937005793dd139efda634e3c9b28d3f63857eabedaebd27c62fe5",
+  "chain_problems": 0,
+  "cut_by_kill": 0,
+  "decisions_checked": 325,
+  "decisions_wrong": [],
+  "orders_not_covered": [],
+  "sent_twice": []
+ },
+ "tokens": {
+  "by_action": {
+   "match_lines": {
+    "action": "pick offers (line matcher)",
+    "calls": 9,
+    "input": 12749,
+    "output": 15138,
+    "lines": 161,
+    "stand_in": 0,
+    "total": 27887,
+    "per_line": 173
+   },
+   "ask_card": {
+    "action": "write a card (card writer)",
+    "calls": 3,
+    "input": 3368,
+    "output": 3805,
+    "lines": 3,
+    "stand_in": 0,
+    "total": 7173,
+    "per_line": 2391
+   }
+  },
+  "total": 35060,
+  "budget": 300000,
+  "budget_used": 0.117
+ }
+}

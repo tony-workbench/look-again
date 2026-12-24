@@ -1,0 +1,826 @@
+{
+ "schema_version": 2,
+ "commit": "9fdfaf5c22b08b8c4d8668fc3c0d30086110a07f",
+ "dirty": true,
+ "tree": {
+  "lookagain": "121a2301b9a1b06670a1286798fefca21963a8a9",
+  "policy": "73ee929e9cf20e7c86a8d7ead26c6efd269ffa85"
+ },
+ "machine": {
+  "os": "Darwin 27.2.0 arm64",
+  "python": "3.12.10",
+  "cpu_count": 10,
+  "load_1m": 41.25,
+  "idle_share": 0.0,
+  "under_load": true
+ },
+ "started": "2026-12-23T15:18:31.024Z",
+ "ended": "2026-12-23T15:24:13.352Z",
+ "model": "stand-in",
+ "model_via": "stand-in",
+ "model_per_job": {
+  "match": "stand-in",
+  "read_ack": "stand-in",
+  "ask_card": "stand-in",
+  "replan": "stand-in",
+  "read_status": "stand-in",
+  "read_open": "stand-in"
+ },
+ "prompt": {
+  "version": "4",
+  "hashes": {
+   "system": "13c6ce2029100da8",
+   "agents": "27ca6089aec984c3",
+   "match": "ebcc529411b5b098",
+   "read_ack": "4febc48fbc1e2a09",
+   "ask_card": "262fe49969dcdad1",
+   "replan": "0f4c63460cf4872a",
+   "read_status": "5f8e4952e5ec11ed",
+   "read_open": "cc4b66dc5d2a7d51",
+   "again": "17e35959590ea1de",
+   "all": "ca11335d15c218d7"
+  }
+ },
+ "code_sha256": "d84ae55d94a6f448089fb3cc7954b6978bb7e816c7ff65d0c3d9d05b66b51b1a",
+ "limits": "One computer, no network between the parts, the stand-in in the model's place and a simulated supplier. One request at a time beside the runs, so this is the time of an answer, not how many can be served.",
+ "stages": [
+  {
+   "stage": "idle",
+   "runs": [],
+   "load_1m": [
+    16.21,
+    16.35
+   ],
+   "console": {
+    "GET /": {
+     "count": 55,
+     "p50_ms": 3.4,
+     "p95_ms": 18.3,
+     "max_ms": 30.3
+    },
+    "GET /api/asks": {
+     "count": 55,
+     "p50_ms": 4.2,
+     "p95_ms": 25.1,
+     "max_ms": 47.2
+    },
+    "GET /api/audit/{run}": {
+     "count": 55,
+     "p50_ms": 32.0,
+     "p95_ms": 84.3,
+     "max_ms": 273.7
+    },
+    "GET /api/board/{run}": {
+     "count": 55,
+     "p50_ms": 23.3,
+     "p95_ms": 67.2,
+     "max_ms": 74.1
+    },
+    "GET /api/inbox": {
+     "count": 55,
+     "p50_ms": 4.5,
+     "p95_ms": 25.6,
+     "max_ms": 29.1
+    },
+    "GET /api/live": {
+     "count": 55,
+     "p50_ms": 46.0,
+     "p95_ms": 80.6,
+     "max_ms": 134.4
+    },
+    "GET /api/runs": {
+     "count": 55,
+     "p50_ms": 31.8,
+     "p95_ms": 71.5,
+     "max_ms": 131.7
+    },
+    "GET /api/trace/{run}": {
+     "count": 55,
+     "p50_ms": 36.4,
+     "p95_ms": 86.8,
+     "max_ms": 218.8
+    },
+    "GET /health": {
+     "count": 55,
+     "p50_ms": 2.7,
+     "p95_ms": 23.4,
+     "max_ms": 83.8
+    }
+   },
+   "supplier_beside_the_runs": {
+    "GET /orders (lookup)": {
+     "count": 330,
+     "p50_ms": 3.3,
+     "p95_ms": 13.0,
+     "max_ms": 41.6
+    },
+    "GET /products/{part}": {
+     "count": 330,
+     "p50_ms": 3.3,
+     "p95_ms": 14.9,
+     "max_ms": 34.6
+    }
+   },
+   "supplier_calls_of_the_runs": {},
+   "failed": {}
+  },
+  {
+   "stage": "one run",
+   "runs": [
+    {
+     "run": "times-one",
+     "status": "COMPLETED",
+     "failure": null,
+     "seconds": 97.0,
+     "orders": 162,
+     "twice": 0,
+     "stops": 0
+    }
+   ],
+   "load_1m": [
+    16.35,
+    40.81
+   ],
+   "console": {
+    "GET /": {
+     "count": 161,
+     "p50_ms": 3.8,
+     "p95_ms": 25.4,
+     "max_ms": 115.9
+    },
+    "GET /api/asks": {
+     "count": 161,
+     "p50_ms": 4.4,
+     "p95_ms": 30.0,
+     "max_ms": 107.6
+    },
+    "GET /api/audit/{run}": {
+     "count": 3,
+     "p50_ms": 31.6,
+     "p95_ms": 32.0,
+     "max_ms": 32.0
+    },
+    "GET /api/board/{run}": {
+     "count": 3,
+     "p50_ms": 25.9,
+     "p95_ms": 50.7,
+     "max_ms": 50.7
+    },
+    "GET /api/inbox": {
+     "count": 161,
+     "p50_ms": 5.2,
+     "p95_ms": 28.6,
+     "max_ms": 122.1
+    },
+    "GET /api/live": {
+     "count": 161,
+     "p50_ms": 50.9,
+     "p95_ms": 106.0,
+     "max_ms": 238.4
+    },
+    "GET /api/runs": {
+     "count": 161,
+     "p50_ms": 38.0,
+     "p95_ms": 75.4,
+     "max_ms": 182.3
+    },
+    "GET /api/trace/{run}": {
+     "count": 4,
+     "p50_ms": 36.5,
+     "p95_ms": 43.2,
+     "max_ms": 43.2
+    },
+    "GET /health": {
+     "count": 161,
+     "p50_ms": 3.0,
+     "p95_ms": 20.8,
+     "max_ms": 36.6
+    }
+   },
+   "supplier_beside_the_runs": {
+    "GET /orders (lookup)": {
+     "count": 845,
+     "p50_ms": 3.9,
+     "p95_ms": 18.9,
+     "max_ms": 53.5
+    },
+    "GET /products/{part}": {
+     "count": 845,
+     "p50_ms": 4.1,
+     "p95_ms": 18.6,
+     "max_ms": 53.1
+    }
+   },
+   "supplier_calls_of_the_runs": {
+    "delivery_status": {
+     "count": 5,
+     "p50_ms": 10.0,
+     "p95_ms": 17.9,
+     "max_ms": 17.9
+    },
+    "expedite": {
+     "count": 2,
+     "p50_ms": 15.5,
+     "p95_ms": 43.8,
+     "max_ms": 43.8
+    },
+    "expedite_lookup": {
+     "count": 4,
+     "p50_ms": 9.0,
+     "p95_ms": 14.9,
+     "max_ms": 14.9
+    },
+    "publish_acks": {
+     "count": 1,
+     "p50_ms": 11.6,
+     "p95_ms": 11.6,
+     "max_ms": 11.6
+    },
+    "read_offer": {
+     "count": 336,
+     "p50_ms": 8.7,
+     "p95_ms": 39.1,
+     "max_ms": 79.6
+    },
+    "submit_order": {
+     "count": 162,
+     "p50_ms": 3.7,
+     "p95_ms": 20.6,
+     "max_ms": 46.2
+    },
+    "subscribe_acks": {
+     "count": 1,
+     "p50_ms": 159.0,
+     "p95_ms": 159.0,
+     "max_ms": 159.0
+    }
+   },
+   "failed": {
+    "GET /api/board/{run}: 404": 157,
+    "GET /api/audit/{run}: 404": 157,
+    "GET /api/trace/{run}: 404": 156
+   }
+  },
+  {
+   "stage": "three runs at once",
+   "runs": [
+    {
+     "run": "times-a",
+     "status": "FAILED",
+     "failure": "TaskFailedError: times-a-072233: Activity task #192 failed: storage locked",
+     "seconds": 21.4,
+     "orders": 0,
+     "twice": 0,
+     "stops": 0
+    },
+    {
+     "run": "times-b",
+     "status": "FAILED",
+     "failure": "TaskFailedError: times-b-072233: Activity task #193 failed: storage locked",
+     "seconds": 27.7,
+     "orders": 0,
+     "twice": 0,
+     "stops": 0
+    },
+    {
+     "run": "times-c",
+     "status": "stopped after 90 s",
+     "failure": null,
+     "seconds": null,
+     "orders": 162,
+     "twice": 0,
+     "stops": 0
+    }
+   ],
+   "load_1m": [
+    40.81,
+    41.25
+   ],
+   "console": {
+    "GET /": {
+     "count": 145,
+     "p50_ms": 4.5,
+     "p95_ms": 28.6,
+     "max_ms": 53.3
+    },
+    "GET /api/asks": {
+     "count": 145,
+     "p50_ms": 5.5,
+     "p95_ms": 32.0,
+     "max_ms": 123.9
+    },
+    "GET /api/audit/{run}": {
+     "count": 106,
+     "p50_ms": 33.6,
+     "p95_ms": 82.6,
+     "max_ms": 110.8
+    },
+    "GET /api/board/{run}": {
+     "count": 106,
+     "p50_ms": 11.5,
+     "p95_ms": 28.9,
+     "max_ms": 57.1
+    },
+    "GET /api/inbox": {
+     "count": 145,
+     "p50_ms": 5.1,
+     "p95_ms": 29.6,
+     "max_ms": 78.1
+    },
+    "GET /api/live": {
+     "count": 145,
+     "p50_ms": 38.4,
+     "p95_ms": 116.1,
+     "max_ms": 455.3
+    },
+    "GET /api/runs": {
+     "count": 145,
+     "p50_ms": 37.8,
+     "p95_ms": 86.8,
+     "max_ms": 388.3
+    },
+    "GET /api/trace/{run}": {
+     "count": 106,
+     "p50_ms": 15.4,
+     "p95_ms": 51.2,
+     "max_ms": 104.0
+    },
+    "GET /health": {
+     "count": 145,
+     "p50_ms": 2.9,
+     "p95_ms": 20.2,
+     "max_ms": 31.6
+    }
+   },
+   "supplier_beside_the_runs": {
+    "GET /orders (lookup)": {
+     "count": 780,
+     "p50_ms": 3.9,
+     "p95_ms": 21.1,
+     "max_ms": 666.9
+    },
+    "GET /products/{part}": {
+     "count": 780,
+     "p50_ms": 3.8,
+     "p95_ms": 22.9,
+     "max_ms": 234.7
+    }
+   },
+   "supplier_calls_of_the_runs": {
+    "delivery_status": {
+     "count": 2,
+     "p50_ms": 10.1,
+     "p95_ms": 11.1,
+     "max_ms": 11.1
+    },
+    "publish_acks": {
+     "count": 1,
+     "p50_ms": 5.8,
+     "p95_ms": 5.8,
+     "max_ms": 5.8
+    },
+    "read_offer": {
+     "count": 685,
+     "p50_ms": 25.0,
+     "p95_ms": 176.5,
+     "max_ms": 314.4
+    },
+    "submit_order": {
+     "count": 162,
+     "p50_ms": 3.8,
+     "p95_ms": 14.2,
+     "max_ms": 33.4
+    },
+    "subscribe_acks": {
+     "count": 1,
+     "p50_ms": 146.4,
+     "p95_ms": 146.4,
+     "max_ms": 146.4
+    }
+   },
+   "failed": {
+    "GET /api/trace/{run}: 404": 37,
+    "GET /api/board/{run}: 404": 37,
+    "GET /api/audit/{run}: 404": 37
+   }
+  }
+ ],
+ "on_earlier_code": [
+  {
+   "schema_version": 2,
+   "commit": "4882213f085dbf719da5203888e607aa6d3a0113",
+   "dirty": true,
+   "tree": {
+    "lookagain": "4238a2264295b880eaf1f09ee5a5bc793cf67bca",
+    "policy": "73ee929e9cf20e7c86a8d7ead26c6efd269ffa85"
+   },
+   "machine": {
+    "os": "Darwin 27.2.0 arm64",
+    "python": "3.12.10",
+    "cpu_count": 10,
+    "load_1m": 23.54,
+    "idle_share": 0.0,
+    "under_load": true
+   },
+   "started": "2026-12-22T21:22:46.217Z",
+   "ended": "2026-12-22T21:28:05.709Z",
+   "model": "stand-in",
+   "model_via": "stand-in",
+   "model_per_job": {
+    "match": "stand-in",
+    "read_ack": "stand-in",
+    "ask_card": "stand-in",
+    "replan": "stand-in"
+   },
+   "prompt": {
+    "version": "2",
+    "hashes": {
+     "system": "13c6ce2029100da8",
+     "agents": "7d1689d0a7ac2fa5",
+     "match": "ebcc529411b5b098",
+     "read_ack": "bb1dd03bd26a966b",
+     "ask_card": "262fe49969dcdad1",
+     "replan": "0f4c63460cf4872a",
+     "again": "17e35959590ea1de",
+     "all": "b59f37f69e800c37"
+    }
+   },
+   "code_sha256": "9e72abf3b05c4dad6492b047e1b7c8239c18f713264935b1edb47ee02383cbde",
+   "limits": "One computer, no network between the parts, the stand-in in the model's place and a simulated supplier. One request at a time beside the runs, so this is the time of an answer, not how many can be served.",
+   "stages": [
+    {
+     "stage": "idle",
+     "runs": [],
+     "load_1m": [
+      17.32,
+      22.13
+     ],
+     "console": {
+      "GET /": {
+       "count": 53,
+       "p50_ms": 3.4,
+       "p95_ms": 13.9,
+       "max_ms": 35.8
+      },
+      "GET /api/asks": {
+       "count": 53,
+       "p50_ms": 5.1,
+       "p95_ms": 10.9,
+       "max_ms": 14.8
+      },
+      "GET /api/audit/{run}": {
+       "count": 53,
+       "p50_ms": 30.8,
+       "p95_ms": 74.6,
+       "max_ms": 82.1
+      },
+      "GET /api/board/{run}": {
+       "count": 53,
+       "p50_ms": 24.9,
+       "p95_ms": 109.7,
+       "max_ms": 149.4
+      },
+      "GET /api/inbox": {
+       "count": 53,
+       "p50_ms": 5.3,
+       "p95_ms": 14.6,
+       "max_ms": 17.0
+      },
+      "GET /api/live": {
+       "count": 53,
+       "p50_ms": 51.1,
+       "p95_ms": 83.1,
+       "max_ms": 134.6
+      },
+      "GET /api/runs": {
+       "count": 53,
+       "p50_ms": 50.2,
+       "p95_ms": 94.7,
+       "max_ms": 118.3
+      },
+      "GET /api/trace/{run}": {
+       "count": 53,
+       "p50_ms": 40.6,
+       "p95_ms": 97.8,
+       "max_ms": 121.1
+      },
+      "GET /health": {
+       "count": 53,
+       "p50_ms": 2.4,
+       "p95_ms": 13.6,
+       "max_ms": 73.8
+      }
+     },
+     "supplier_beside_the_runs": {
+      "GET /orders (lookup)": {
+       "count": 337,
+       "p50_ms": 2.7,
+       "p95_ms": 8.0,
+       "max_ms": 29.1
+      },
+      "GET /products/{part}": {
+       "count": 337,
+       "p50_ms": 2.7,
+       "p95_ms": 8.3,
+       "max_ms": 20.8
+      }
+     },
+     "supplier_calls_of_the_runs": {},
+     "failed": {}
+    },
+    {
+     "stage": "one run",
+     "runs": [
+      {
+       "run": "times-one",
+       "status": "COMPLETED",
+       "failure": null,
+       "seconds": 81.2,
+       "orders": 162,
+       "twice": 0,
+       "stops": 0
+      }
+     ],
+     "load_1m": [
+      22.13,
+      17.29
+     ],
+     "console": {
+      "GET /": {
+       "count": 145,
+       "p50_ms": 3.3,
+       "p95_ms": 11.3,
+       "max_ms": 57.2
+      },
+      "GET /api/asks": {
+       "count": 145,
+       "p50_ms": 4.9,
+       "p95_ms": 16.6,
+       "max_ms": 164.7
+      },
+      "GET /api/audit/{run}": {
+       "count": 3,
+       "p50_ms": 33.4,
+       "p95_ms": 67.8,
+       "max_ms": 67.8
+      },
+      "GET /api/board/{run}": {
+       "count": 4,
+       "p50_ms": 22.0,
+       "p95_ms": 36.0,
+       "max_ms": 36.0
+      },
+      "GET /api/inbox": {
+       "count": 145,
+       "p50_ms": 4.9,
+       "p95_ms": 19.2,
+       "max_ms": 32.8
+      },
+      "GET /api/live": {
+       "count": 145,
+       "p50_ms": 43.4,
+       "p95_ms": 60.1,
+       "max_ms": 95.9
+      },
+      "GET /api/runs": {
+       "count": 145,
+       "p50_ms": 43.8,
+       "p95_ms": 67.0,
+       "max_ms": 82.1
+      },
+      "GET /api/trace/{run}": {
+       "count": 4,
+       "p50_ms": 62.1,
+       "p95_ms": 72.8,
+       "max_ms": 72.8
+      },
+      "GET /health": {
+       "count": 145,
+       "p50_ms": 2.4,
+       "p95_ms": 9.5,
+       "max_ms": 16.1
+      }
+     },
+     "supplier_beside_the_runs": {
+      "GET /orders (lookup)": {
+       "count": 758,
+       "p50_ms": 2.8,
+       "p95_ms": 10.4,
+       "max_ms": 92.5
+      },
+      "GET /products/{part}": {
+       "count": 758,
+       "p50_ms": 2.8,
+       "p95_ms": 9.3,
+       "max_ms": 43.2
+      }
+     },
+     "supplier_calls_of_the_runs": {
+      "delivery_status": {
+       "count": 5,
+       "p50_ms": 7.9,
+       "p95_ms": 17.0,
+       "max_ms": 17.0
+      },
+      "expedite": {
+       "count": 2,
+       "p50_ms": 3.9,
+       "p95_ms": 4.3,
+       "max_ms": 4.3
+      },
+      "expedite_lookup": {
+       "count": 4,
+       "p50_ms": 7.3,
+       "p95_ms": 8.1,
+       "max_ms": 8.1
+      },
+      "publish_acks": {
+       "count": 1,
+       "p50_ms": 7.3,
+       "p95_ms": 7.3,
+       "max_ms": 7.3
+      },
+      "read_offer": {
+       "count": 336,
+       "p50_ms": 5.7,
+       "p95_ms": 40.5,
+       "max_ms": 105.1
+      },
+      "submit_order": {
+       "count": 162,
+       "p50_ms": 3.4,
+       "p95_ms": 9.5,
+       "max_ms": 23.0
+      },
+      "subscribe_acks": {
+       "count": 1,
+       "p50_ms": 162.7,
+       "p95_ms": 162.7,
+       "max_ms": 162.7
+      }
+     },
+     "failed": {
+      "GET /api/audit/{run}: 404": 140,
+      "GET /api/trace/{run}: 404": 139,
+      "GET /api/board/{run}: 404": 139
+     }
+    },
+    {
+     "stage": "three runs at once",
+     "runs": [
+      {
+       "run": "times-a",
+       "status": "FAILED",
+       "failure": "TaskFailedError: times-a-132626: Activity task #192 failed: storage locked",
+       "seconds": 24.2,
+       "orders": 0,
+       "twice": 0,
+       "stops": 0
+      },
+      {
+       "run": "times-b",
+       "status": "FAILED",
+       "failure": "TaskFailedError: times-b-132626: Activity task #192 failed: storage locked",
+       "seconds": 23.1,
+       "orders": 0,
+       "twice": 0,
+       "stops": 0
+      },
+      {
+       "run": "times-c",
+       "status": "stopped after 90 s",
+       "failure": null,
+       "seconds": null,
+       "orders": 162,
+       "twice": 0,
+       "stops": 0
+      }
+     ],
+     "load_1m": [
+      17.29,
+      23.54
+     ],
+     "console": {
+      "GET /": {
+       "count": 153,
+       "p50_ms": 3.1,
+       "p95_ms": 16.1,
+       "max_ms": 48.5
+      },
+      "GET /api/asks": {
+       "count": 153,
+       "p50_ms": 4.8,
+       "p95_ms": 17.9,
+       "max_ms": 120.4
+      },
+      "GET /api/audit/{run}": {
+       "count": 111,
+       "p50_ms": 29.7,
+       "p95_ms": 45.9,
+       "max_ms": 108.7
+      },
+      "GET /api/board/{run}": {
+       "count": 111,
+       "p50_ms": 10.5,
+       "p95_ms": 24.6,
+       "max_ms": 30.9
+      },
+      "GET /api/inbox": {
+       "count": 153,
+       "p50_ms": 5.2,
+       "p95_ms": 19.5,
+       "max_ms": 45.3
+      },
+      "GET /api/live": {
+       "count": 153,
+       "p50_ms": 33.6,
+       "p95_ms": 75.4,
+       "max_ms": 162.8
+      },
+      "GET /api/runs": {
+       "count": 153,
+       "p50_ms": 44.0,
+       "p95_ms": 67.6,
+       "max_ms": 110.6
+      },
+      "GET /api/trace/{run}": {
+       "count": 111,
+       "p50_ms": 13.4,
+       "p95_ms": 24.3,
+       "max_ms": 48.5
+      },
+      "GET /health": {
+       "count": 153,
+       "p50_ms": 2.2,
+       "p95_ms": 12.8,
+       "max_ms": 77.7
+      }
+     },
+     "supplier_beside_the_runs": {
+      "GET /orders (lookup)": {
+       "count": 821,
+       "p50_ms": 2.9,
+       "p95_ms": 14.1,
+       "max_ms": 486.3
+      },
+      "GET /products/{part}": {
+       "count": 821,
+       "p50_ms": 2.9,
+       "p95_ms": 14.8,
+       "max_ms": 235.3
+      }
+     },
+     "supplier_calls_of_the_runs": {
+      "delivery_status": {
+       "count": 4,
+       "p50_ms": 10.2,
+       "p95_ms": 20.8,
+       "max_ms": 20.8
+      },
+      "expedite": {
+       "count": 2,
+       "p50_ms": 3.4,
+       "p95_ms": 4.1,
+       "max_ms": 4.1
+      },
+      "expedite_lookup": {
+       "count": 4,
+       "p50_ms": 10.0,
+       "p95_ms": 10.7,
+       "max_ms": 10.7
+      },
+      "publish_acks": {
+       "count": 1,
+       "p50_ms": 4.4,
+       "p95_ms": 4.4,
+       "max_ms": 4.4
+      },
+      "read_offer": {
+       "count": 684,
+       "p50_ms": 20.9,
+       "p95_ms": 170.9,
+       "max_ms": 295.5
+      },
+      "submit_order": {
+       "count": 162,
+       "p50_ms": 3.1,
+       "p95_ms": 5.7,
+       "max_ms": 43.1
+      },
+      "subscribe_acks": {
+       "count": 1,
+       "p50_ms": 94.5,
+       "p95_ms": 94.5,
+       "max_ms": 94.5
+      }
+     },
+     "failed": {
+      "GET /api/trace/{run}: 404": 42,
+      "GET /api/board/{run}: 404": 42,
+      "GET /api/audit/{run}: 404": 42
+     }
+    }
+   ]
+  }
+ ]
+}

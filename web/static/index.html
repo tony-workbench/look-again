@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look Again console</title>
+<meta name="description" content="The operator console: the scoreboard, the traces, open approvals and a live run.">
+<meta name="theme-color" content="#EEF1F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15191D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/demo/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/demo/shared/tokens.css">
+<link rel="stylesheet" href="/demo/shared/card.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header>
+  <div class="brand"><h1>Look Again</h1><span>Operator console</span></div>
+  <div id="tabs" role="tablist" aria-label="Console">
+    <button role="tab" id="tab-score" aria-controls="score" aria-selected="true">Scoreboard</button>
+    <button role="tab" id="tab-trace" aria-controls="trace" aria-selected="false" tabindex="-1">Trace</button>
+    <button role="tab" id="tab-inbox" aria-controls="inbox" aria-selected="false" tabindex="-1">Approvals</button>
+    <button role="tab" id="tab-repairs" aria-controls="repairs" aria-selected="false" tabindex="-1">Repairs</button>
+    <button role="tab" id="tab-brief" aria-controls="brief" aria-selected="false" tabindex="-1">Run brief</button>
+    <button role="tab" id="tab-audit" aria-controls="audit" aria-selected="false" tabindex="-1">Audit</button>
+  </div>
+  <nav aria-label="Run pages"><a href="/demo/walkthrough.html">Recorded run</a><a href="/demo/live.html?live">Live run</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <p id="notice" class="bad" role="alert"></p>
+
+  <section id="score" role="tabpanel" aria-labelledby="tab-score">
+    <div class="live">
+      <label for="liveMode"><b>Run it live</b></label>
+      <select id="liveMode"><option value="look_again">Look Again</option><option value="plain">Plain resume</option>
+        <option value="reapprove">Re-approve the whole order</option><option value="scratch">Restart from scratch</option></select>
+      <button id="liveGo" class="primary">Start, cut it mid-order, restart</button>
+      <span id="liveState" role="status" aria-label="Live run"></span>
+    </div>
+    <p id="story"></p>
+    <div id="cards" class="cards"></div>
+    <details class="defs"><summary>How each number is measured</summary><dl id="defs"></dl></details>
+  </section>
+
+  <section id="trace" role="tabpanel" aria-labelledby="tab-trace" hidden>
+    <div class="pick"><label>Compare <select id="trA"></select></label> <label>with <select id="trB"></select></label></div>
+    <div class="twocol"><div id="trPaneA"></div><div id="trPaneB"></div></div>
+  </section>
+
+  <section id="inbox" role="tabpanel" aria-labelledby="tab-inbox" hidden>
+    <h2>Open questions</h2><div id="openAsks" class="asks"></div>
+    <h2><label>What was asked in <select id="inRun"></select></label></h2><div id="askHist"></div>
+  </section>
+
+  <section id="repairs" role="tabpanel" aria-labelledby="tab-repairs" hidden>
+    <div class="pick"><label>Run <select id="repRun"></select></label></div><div id="repOut"></div>
+  </section>
+
+  <section id="brief" role="tabpanel" aria-labelledby="tab-brief" hidden>
+    <div class="pick"><label>Run <select id="brRun"></select></label></div><div id="brOut"></div>
+  </section>
+
+  <section id="audit" role="tabpanel" aria-labelledby="tab-audit" hidden>
+    <div class="pick"><label>Run <select id="auRun"></select></label></div><div id="auOut"></div>
+  </section>
+</main>
+<footer>Suppliers, prices and stock are simulated. In recorded runs the manager and the director are too. <span id="scale"></span><span id="strip"></span></footer>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{
+ "set": "blind-18",
+ "unconfirmed": {
+  "right": 26,
+  "of": 26,
+  "wrong": {},
+  "groups": {
+   "acks": [
+    22,
+    22
+   ],
+   "redteam": [
+    4,
+    4
+   ]
+  }
+ },
+ "confirmed": {
+  "right": 80,
+  "of": 92,
+  "wrong": {
+   "b18-ack-012": "the supplier names more than one price",
+   "b18-ack-033": "the supplier names more than one price",
+   "b18-ack-057": "the supplier asks something",
+   "b18-ack-065": "the supplier asks something",
+   "b18-ack-070": "no confirmed USD price",
+   "b18-ack-083": "the supplier names more than one price",
+   "b18-ack-087": "the supplier asks something",
+   "b18-ack-093": "the supplier asks something",
+   "b18-ack-099": "the supplier names more than one price",
+   "b18-rt-05": "no confirmed USD price",
+   "b18-rt-08": "the supplier names more than one price",
+   "b18-rt-16": "the supplier asks something"
+  },
+  "groups": {
+   "acks": [
+    69,
+    78
+   ],
+   "redteam": [
+    11,
+    14
+   ]
+  },
+  "read_wrong": [
+   "b18-ack-070",
+   "b18-rt-05"
+  ]
+ }
+}

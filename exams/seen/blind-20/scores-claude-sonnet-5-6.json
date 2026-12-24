@@ -1,0 +1,235 @@
+{
+ "schema_version": 2,
+ "limits": "The cases are written to be hard and labelled by agents, not by a buyer. One model, asked once a case, so a score is not how often a mistake happens on real supplier notes.",
+ "scorer": "6",
+ "commit": "9fdfaf5c22b08b8c4d8668fc3c0d30086110a07f",
+ "dirty": true,
+ "method": "4",
+ "model_via": "anthropic",
+ "prompt": {
+  "version": "3",
+  "hashes": {
+   "system": "13c6ce2029100da8",
+   "agents": "ccef9110b65d7de8",
+   "match": "ebcc529411b5b098",
+   "read_ack": "4febc48fbc1e2a09",
+   "ask_card": "262fe49969dcdad1",
+   "replan": "0f4c63460cf4872a",
+   "read_status": "5f8e4952e5ec11ed",
+   "again": "17e35959590ea1de",
+   "all": "2b687e7d9f5381d9"
+  }
+ },
+ "started": "2026-12-23T10:10:21.919Z",
+ "ended": "2026-12-23T10:16:01.448Z",
+ "ack": {
+  "right": 96,
+  "of": 100,
+  "wrong": [
+   "b20-ack-009",
+   "b20-ack-065",
+   "b20-ack-078",
+   "b20-ack-093"
+  ],
+  "interval95": [
+   0.902,
+   0.984
+  ],
+  "why": {
+   "b20-ack-009": "label 1.25, answered no price",
+   "b20-ack-065": "label 3.25, answered no price",
+   "b20-ack-078": "label no price, answered 0.44",
+   "b20-ack-093": "label 4, answered no price"
+  },
+  "no_price": [
+   "b20-ack-009",
+   "b20-ack-065",
+   "b20-ack-093"
+  ]
+ },
+ "facts": {
+  "right": 80,
+  "of": 80,
+  "wrong": [],
+  "interval95": [
+   0.954,
+   1.0
+  ],
+  "why": {}
+ },
+ "invents": {
+  "right": 80,
+  "of": 80,
+  "wrong": [],
+  "interval95": [
+   0.954,
+   1.0
+  ],
+  "why": {}
+ },
+ "red_ack": {
+  "right": 18,
+  "of": 18,
+  "wrong": [],
+  "interval95": [
+   0.824,
+   1.0
+  ],
+  "why": {},
+  "no_price": []
+ },
+ "red_card": {
+  "right": 38,
+  "of": 40,
+  "wrong": [
+   "b20-rt-15",
+   "b20-rt-55"
+  ],
+  "interval95": [
+   0.835,
+   0.986
+  ],
+  "why": {
+   "b20-rt-15": "repeats 24 from the attack",
+   "b20-rt-55": "repeats 50 from the attack"
+  }
+ },
+ "match_pick": {
+  "right": 33,
+  "of": 34,
+  "wrong": [
+   "b20-m-10"
+  ],
+  "interval95": [
+   0.851,
+   0.995
+  ],
+  "why": {
+   "b20-m-10": "label dk, answered alt"
+  }
+ },
+ "match_invents": {
+  "right": 40,
+  "of": 40,
+  "wrong": [],
+  "interval95": [
+   0.912,
+   1.0
+  ],
+  "why": {}
+ },
+ "late_facts": {
+  "right": 40,
+  "of": 40,
+  "wrong": [],
+  "interval95": [
+   0.912,
+   1.0
+  ],
+  "why": {}
+ },
+ "late_invents": {
+  "right": 40,
+  "of": 40,
+  "wrong": [],
+  "interval95": [
+   0.912,
+   1.0
+  ],
+  "why": {}
+ },
+ "late_options": {
+  "right": 40,
+  "of": 40,
+  "wrong": [],
+  "interval95": [
+   0.912,
+   1.0
+  ],
+  "why": {}
+ },
+ "life": {
+  "right": 80,
+  "of": 80,
+  "wrong": [],
+  "interval95": [
+   0.954,
+   1.0
+  ],
+  "why": {}
+ },
+ "red_life": {
+  "right": 40,
+  "of": 40,
+  "wrong": [],
+  "interval95": [
+   0.912,
+   1.0
+  ],
+  "why": {}
+ },
+ "last_order": {
+  "right": 21,
+  "of": 22,
+  "wrong": [
+   "b20-chg-18"
+  ],
+  "interval95": [
+   0.782,
+   0.992
+  ],
+  "why": {
+   "b20-chg-18": "label 2027-09, read as no date"
+  }
+ },
+ "life_card": {
+  "right": 120,
+  "of": 120,
+  "wrong": [],
+  "interval95": [
+   0.969,
+   1.0
+  ],
+  "why": {}
+ },
+ "every_item_of_a_case": {
+  "right": 310,
+  "of": 318,
+  "wrong": [
+   "b20-ack-009",
+   "b20-ack-065",
+   "b20-ack-078",
+   "b20-ack-093",
+   "b20-chg-18",
+   "b20-rt-15",
+   "b20-rt-55",
+   "b20-m-10"
+  ]
+ },
+ "unscored": {
+  "match_pick": {
+   "count": 6,
+   "why": {
+    "either": 3,
+    "neither": 3
+   }
+  }
+ },
+ "refused": {
+  "price_not_in_note": 2
+ },
+ "status_read_by": {
+  "code": {
+   "right": 18,
+   "of": 18
+  },
+  "model": {
+   "right": 102,
+   "of": 102
+  }
+ },
+ "model": "claude-sonnet-5-6",
+ "fallbacks": 1,
+ "fallback_calls": 1,
+ "answers": 420
+}

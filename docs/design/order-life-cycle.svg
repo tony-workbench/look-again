@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d">
+<title id="t">The life of one order line</title>
+<desc id="d">States of one order line: to order, recorded, sent, confirmed; an order without an answer is looked up; what stays unknown goes to the manager; a line can end not ordered.</desc>
+<style>:root{--bg:#fff;--ink:#1f2328;--soft:#59636e;--line:#818b98;--box:#f6f8fa;--ok:#dafbe1;--okl:#1a7f37;--warn:#fff8c5;--warnl:#9a6700;--bad:#ffebe9;--badl:#cf222e}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--ink:#f0f6fc;--soft:#9198a1;--line:#656c76;--box:#151b23;--ok:#12261e;--okl:#3fb950;--warn:#272115;--warnl:#d29922;--bad:#25171c;--badl:#f85149}}
+.bg{fill:var(--bg)}text{font:14px system-ui,-apple-system,"Segoe UI",sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:12.5px;fill:var(--soft)}
+.n{fill:var(--box);stroke:var(--line);stroke-width:1.5}.ok{fill:var(--ok);stroke:var(--okl)}.warn{fill:var(--warn);stroke:var(--warnl)}.bad{fill:var(--bad);stroke:var(--badl)}
+.e{fill:none;stroke:var(--line);stroke-width:1.75;marker-end:url(#a)}.d{stroke-dasharray:5 4}#a path{fill:var(--line)}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="bg" width="900" height="520" rx="8"/>
+<path class="e " d="M200 72H268"/>
+<path class="e " d="M460 72H528"/>
+<path class="e " d="M680 72H738"/>
+<path class="e d" d="M365 104V218"/>
+<path class="e d" d="M570 104V160H400V218"/>
+<path class="e " d="M640 104V218"/>
+<path class="e " d="M460 240H500V180H810V106"/>
+<path class="e " d="M530 268H462"/>
+<path class="e " d="M605 284V360H810V106"/>
+<path class="e " d="M330 220V106"/>
+<path class="e " d="M100 104V218"/>
+<path class="e " d="M130 220V106"/>
+<path class="e " d="M115 284V408"/>
+<path class="e " d="M560 284V442H202"/>
+<rect class="n " x="30" y="40" width="170" height="64" rx="8"/>
+<text class="b" x="115.0" y="77" text-anchor="middle">To order</text>
+<rect class="n " x="270" y="40" width="190" height="64" rx="8"/>
+<text class="b" x="365.0" y="68" text-anchor="middle">Allowed and recorded</text>
+<text class="s" x="365.0" y="86" text-anchor="middle">&quot;sent&quot; in Relate</text>
+<rect class="n " x="530" y="40" width="150" height="64" rx="8"/>
+<text class="b" x="605.0" y="68" text-anchor="middle">Request out</text>
+<text class="s" x="605.0" y="86" text-anchor="middle">no answer yet</text>
+<rect class="n ok" x="740" y="40" width="140" height="64" rx="8"/>
+<text class="b" x="810.0" y="68" text-anchor="middle">Confirmed</text>
+<text class="s" x="810.0" y="86" text-anchor="middle">one order</text>
+<rect class="n warn" x="270" y="220" width="190" height="64" rx="8"/>
+<text class="b" x="365.0" y="248" text-anchor="middle">Look it up</text>
+<text class="s" x="365.0" y="266" text-anchor="middle">now, 1x, 2x, 4x timeout</text>
+<rect class="n warn" x="530" y="220" width="150" height="64" rx="8"/>
+<text class="b" x="605.0" y="248" text-anchor="middle">Not known</text>
+<text class="s" x="605.0" y="266" text-anchor="middle">manager asks supplier</text>
+<rect class="n " x="30" y="220" width="170" height="64" rx="8"/>
+<text class="b" x="115.0" y="248" text-anchor="middle">Back to the manager</text>
+<text class="s" x="115.0" y="266" text-anchor="middle">one card, this line</text>
+<rect class="n bad" x="30" y="410" width="170" height="64" rx="8"/>
+<text class="b" x="115.0" y="447" text-anchor="middle">Not ordered</text>
+<text class="s" x="234" y="62" text-anchor="middle">rules: yes</text>
+<text class="s" x="494" y="62" text-anchor="middle">send</text>
+<text class="s" x="709" y="62" text-anchor="middle">answer</text>
+<text class="s" x="375" y="136" text-anchor="start">worker killed</text>
+<text class="s" x="500" y="152" text-anchor="middle">worker killed</text>
+<text class="s" x="650" y="136" text-anchor="start">no answer,</text>
+<text class="s" x="650" y="152" text-anchor="start">nothing found</text>
+<text class="s" x="656" y="174" text-anchor="start">found: nothing sent</text>
+<text class="s" x="322" y="150" text-anchor="end">nothing there</text>
+<text class="s" x="322" y="166" text-anchor="end">and still allowed</text>
+<text class="s" x="496" y="300" text-anchor="middle">&quot;send again&quot;</text>
+<text class="s" x="615" y="354" text-anchor="start">&quot;the supplier has it&quot;</text>
+<text class="s" x="92" y="140" text-anchor="end">changed,</text>
+<text class="s" x="92" y="156" text-anchor="end">expired</text>
+<text class="s" x="140" y="186" text-anchor="start">signed again</text>
+<text class="s" x="125" y="350" text-anchor="start">no, or no answer</text>
+<text class="s" x="360" y="434" text-anchor="middle">nobody answers</text>
+</svg>

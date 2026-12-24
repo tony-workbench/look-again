@@ -1,0 +1,76 @@
+/* The one typeface and the one set of colours, sizes and timings of the public pages, the console and the
+   phone inbox. What each one is for: docs/design/ui.md. A value used twice belongs here. */
+@font-face {
+  font-family: Figtree;
+  src: url('fonts/Figtree-latin.woff2') format('woff2');
+  font-weight: 300 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --bg: #eef1f4;
+  --panel: #ffffff;
+  --panel2: #e2e8ed;
+  --line: #c8d1d9;
+  --txt: #14171a;
+  --mut: #525c66;
+  --ok: #0b7540;
+  --bad: #c22118;
+  --acc: #ffcc00;
+  --onacc: #14171a;
+  --warntxt: #6b5200;
+  --on: #ffffff;
+  --hover: #dde4ea;
+  --cellbg: #cfd8df;
+  --kept: #66727d;
+  --lookup: #245f94;
+  --stale: #8a2b12;
+  --offline: #000000;
+  --shadow: 0 8px 22px rgba(20, 23, 26, 0.18);
+
+  /* the same in both themes */
+  --paper: #ffffff;
+  --off: #000000;
+  --onoff: #ffffff;
+  --who-manager: #37414a;
+  --who-director: #4f5a65;
+  --who-deputy: #66727d;
+  --box: #cfa877;
+  --box2: #b48c5b;
+  --lift: 0 1px 3px rgba(20, 23, 26, 0.16);
+  --font: Figtree, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: ui-monospace, Menlo, monospace;
+  --r-small: 6px;
+  --r-item: 8px;
+  --r-control: 10px;
+  --r-box: 12px;
+  --r-card: 14px;
+  --r-pill: 999px;
+  --tap: 44px;
+  --t-hover: 0.14s ease;
+  --t-move: 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fade: 0.28s ease;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #15191d;
+    --panel: #20262c;
+    --panel2: #2b333a;
+    --line: #434e58;
+    --txt: #f1f4f6;
+    --mut: #aab5bf;
+    --ok: #5ccb8f;
+    --bad: #ff8377;
+    --acc: #ffd633;
+    --warntxt: #ffd633;
+    --on: #14171a;
+    --hover: #333c44;
+    --cellbg: #3a444d;
+    --kept: #93a0ab;
+    --lookup: #86b9e8;
+    --stale: #e2906f;
+    --offline: #8d99a4;
+    --shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
+  }
+}

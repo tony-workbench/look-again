@@ -1,0 +1,36 @@
+{
+  "name": "look-again-pages",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checks for the web pages: the public demo, the console and the phone inbox. The pages themselves need no build.",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint --max-warnings 0 .",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/browser/unit/*.test.mjs\"",
+    "test:browser": "node --test --test-force-exit --test-concurrency=2 \"tests/browser/pages/*.test.mjs\"",
+    "test:engines": "ENGINES=chromium,firefox,webkit node --test --test-force-exit --test-concurrency=2 \"tests/browser/pages/*.test.mjs\"",
+    "stamp": "node tests/browser/tools/stamp.mjs",
+    "screens": "node tests/browser/tools/screens.mjs",
+    "compare": "node tests/browser/tools/compare.mjs",
+    "live-run": "node tests/browser/tools/live-run.mjs",
+    "page-load": "node tests/browser/tools/page-load.mjs",
+    "check-live": "node tests/browser/tools/check-live.mjs",
+    "test-counts": "node tests/browser/tools/test-counts.mjs",
+    "report": "ENGINES=chromium,webkit,firefox node --test --test-force-exit --test-concurrency=2 --test-reporter=./tests/browser/tools/report.mjs --test-reporter-destination=stdout 'tests/browser/pages/*.test.mjs'"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.12",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2"
+  }
+}

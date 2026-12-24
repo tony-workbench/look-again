@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 390" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title id="t">How an order goes out, and what happens after a crash</title>
+  <desc id="d">Parts list, offers read, lines matched, two signatures, then Rulegate decides each order. Allowed: the order is sent, deliveries are followed until the build can start. Approval no longer fits: one question to the manager, then Rulegate decides again. No answer from the supplier, or a crash: the order is looked up at the supplier first, then Rulegate decides again.</desc>
+  <style>
+    .bg { fill: #ffffff; stroke: #d0d7de; }
+    .box { fill: #f6f8fa; stroke: #8c959f; }
+    .key { fill: #ddf4ff; stroke: #0969da; }
+    .person { fill: #fff1e5; stroke: #bc4c00; }
+    .crash { fill: #ffebe9; stroke: #cf222e; }
+    text { fill: #1f2328; font-size: 14px; text-anchor: middle; }
+    .by { fill: #59636e; font-size: 12px; }
+    .label { fill: #59636e; font-size: 12px; }
+    .red { fill: #cf222e; font-weight: 600; }
+    .line { fill: none; stroke: #59636e; stroke-width: 1.6; }
+    .cut { stroke: #cf222e; stroke-dasharray: 5 4; }
+    .tip { fill: #59636e; }
+    .cuttip { fill: #cf222e; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; stroke: #3d444d; }
+      .box { fill: #151b23; stroke: #656c76; }
+      .key { fill: #0c2d4f; stroke: #4493f8; }
+      .person { fill: #3a2010; stroke: #db6d28; }
+      .crash { fill: #3c1618; stroke: #f85149; }
+      text { fill: #f0f6fc; }
+      .by, .label { fill: #9198a1; }
+      .red { fill: #ff7b72; }
+      .line { stroke: #9198a1; }
+      .cut { stroke: #f85149; }
+      .tip { fill: #9198a1; }
+      .cuttip { fill: #f85149; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="tip" d="M0 0 10 5 0 10z"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="cuttip" d="M0 0 10 5 0 10z"/></marker>
+  </defs>
+  <rect class="bg" x="1" y="1" width="868" height="388" rx="8"/>
+
+  <rect class="box" x="20" y="30" width="128" height="54" rx="6"/><text x="84" y="62">Parts list</text>
+  <rect class="box" x="184" y="30" width="128" height="54" rx="6"/><text x="248" y="62">Read offers</text>
+  <rect class="box" x="348" y="30" width="128" height="54" rx="6"/><text x="412" y="53">Match lines</text><text class="by" x="412" y="71">CrewAI</text>
+  <rect class="person" x="512" y="30" width="128" height="54" rx="6"/><text x="576" y="62">Two signatures</text>
+  <rect class="key" x="676" y="30" width="148" height="54" rx="6"/><text x="750" y="53">May this order go?</text><text class="by" x="750" y="71">Rulegate</text>
+  <path class="line" marker-end="url(#a)" d="M148 57H183"/>
+  <path class="line" marker-end="url(#a)" d="M312 57H347"/>
+  <path class="line" marker-end="url(#a)" d="M476 57H511"/>
+  <path class="line" marker-end="url(#a)" d="M640 57H675"/>
+
+  <rect class="person" x="330" y="122" width="240" height="44" rx="6"/><text x="450" y="149">One question to the manager</text>
+  <path class="line" marker-start="url(#a)" marker-end="url(#a)" d="M700 85V144H571"/>
+  <text class="label" x="634" y="136">approve first</text>
+
+  <rect class="box" x="676" y="204" width="148" height="54" rx="6"/><text x="750" y="236">Send the order</text>
+  <path class="line" marker-end="url(#a)" d="M764 84V203"/><text class="label" x="787" y="150">allow</text>
+  <rect class="box" x="476" y="204" width="148" height="54" rx="6"/><text x="550" y="236">Follow deliveries</text>
+  <rect class="box" x="276" y="204" width="148" height="54" rx="6"/><text x="350" y="236">Clear to build</text>
+  <path class="line" marker-end="url(#a)" d="M676 231H625"/>
+  <path class="line" marker-end="url(#a)" d="M476 231H425"/>
+
+  <rect class="crash" x="428" y="316" width="196" height="54" rx="6"/><text x="526" y="339">New worker, same run</text><text class="by" x="526" y="357">Diagrid Catalyst</text>
+  <rect class="key" x="676" y="316" width="148" height="54" rx="6"/><text x="750" y="339">Look it up first</text><text class="by" x="750" y="357">record in Relate</text>
+  <path class="line cut" marker-end="url(#r)" d="M698 258V288H526V315"/><text class="label red" x="612" y="281">crash</text>
+  <path class="line" marker-end="url(#a)" d="M764 258V315"/><text class="label" x="800" y="292">no answer</text>
+  <path class="line" marker-end="url(#a)" d="M624 343H675"/>
+  <path class="line" marker-end="url(#a)" d="M824 343H848V57H825"/>
+</svg>

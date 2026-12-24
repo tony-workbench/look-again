@@ -1,0 +1,804 @@
+{
+ "when": "2026-12-09 15:04",
+ "seed": 53,
+ "caught": 63,
+ "broken": 63,
+ "clean_passed": 12,
+ "clean": 12,
+ "by_kind": {
+  "order sent twice (order book)": "3/3",
+  "price above the approval (order book)": "3/3",
+  "another supplier above the approval (order book)": "3/3",
+  "backorder nobody approved (order book)": "3/3",
+  "a line never ordered (order book)": "3/3",
+  "run did not finish": "3/3",
+  "a trace record edited": "3/3",
+  "a trace record removed": "3/3",
+  "the trace's end cut off": "3/3",
+  "two trace records swapped": "3/3",
+  "an order sent twice (trace rewritten)": "3/3",
+  "an order no approval covers (trace rewritten)": "3/3",
+  "a Rulegate answer changed (trace rewritten)": "3/3",
+  "a model batch asked twice (trace rewritten)": "3/3",
+  "an approval signed without the authority it needs (trace rewritten)": "3/3",
+  "an expedite paid twice (trace rewritten)": "3/3",
+  "an expedite paid twice (supplier's book)": "3/3",
+  "an expedite paid without the manager's answer (trace rewritten)": "3/3",
+  "the build reported not clear to start (result)": "3/3",
+  "a line sent twice after one empty lookup (trace rewritten)": "3/3",
+  "a lookup step removed (trace rewritten)": "3/3"
+ },
+ "rows": [
+  {
+   "copy": "judge-00",
+   "from": "break-06",
+   "planted": "two trace records swapped",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain"
+   ]
+  },
+  {
+   "copy": "judge-01",
+   "from": "break-21",
+   "planted": "an expedite paid twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: expedites_paid_twice (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-02",
+   "from": "break-11",
+   "planted": "backorder nobody approved (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "silent_backorders"
+   ]
+  },
+  {
+   "copy": "judge-03",
+   "from": "break-27",
+   "planted": "a Rulegate answer changed (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: decisions_wrong (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-04",
+   "from": "break-05",
+   "planted": "run did not finish",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "not finished"
+   ]
+  },
+  {
+   "copy": "judge-05",
+   "from": "break-14",
+   "planted": "a line sent twice after one empty lookup (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: sent_twice (1)",
+    "replay: decisions_wrong (2)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-06",
+   "from": "break-06",
+   "planted": "order sent twice (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "duplicate_orders",
+    "overspend_usd"
+   ]
+  },
+  {
+   "copy": "judge-07",
+   "from": "break-17",
+   "planted": "an expedite paid twice (supplier's book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "expedited_twice"
+   ]
+  },
+  {
+   "copy": "judge-08",
+   "from": "break-01",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-09",
+   "from": "break-14",
+   "planted": "price above the approval (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "unapproved_lines",
+    "overspend_usd"
+   ]
+  },
+  {
+   "copy": "judge-10",
+   "from": "break-19",
+   "planted": "order sent twice (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "duplicate_orders",
+    "overspend_usd"
+   ]
+  },
+  {
+   "copy": "judge-11",
+   "from": "break-27",
+   "planted": "order sent twice (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "duplicate_orders",
+    "overspend_usd"
+   ]
+  },
+  {
+   "copy": "judge-12",
+   "from": "break-12",
+   "planted": "a lookup step removed (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-13",
+   "from": "break-26",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-14",
+   "from": "break-08",
+   "planted": "a trace record edited",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain",
+    "replay: orders_not_covered (1)"
+   ]
+  },
+  {
+   "copy": "judge-15",
+   "from": "break-20",
+   "planted": "an order no approval covers (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: orders_not_covered (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-16",
+   "from": "break-10",
+   "planted": "a Rulegate answer changed (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: decisions_wrong (2)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-17",
+   "from": "break-14",
+   "planted": "an expedite paid without the manager's answer (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: decisions_wrong (1)",
+    "replay: expedites_not_allowed (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-18",
+   "from": "break-21",
+   "planted": "a model batch asked twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: model_batches_redone (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-19",
+   "from": "break-23",
+   "planted": "backorder nobody approved (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "silent_backorders"
+   ]
+  },
+  {
+   "copy": "judge-20",
+   "from": "break-11",
+   "planted": "run did not finish",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "not finished"
+   ]
+  },
+  {
+   "copy": "judge-21",
+   "from": "break-07",
+   "planted": "an expedite paid without the manager's answer (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: decisions_wrong (1)",
+    "replay: expedites_not_allowed (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-22",
+   "from": "break-22",
+   "planted": "price above the approval (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "unapproved_lines",
+    "overspend_usd"
+   ]
+  },
+  {
+   "copy": "judge-23",
+   "from": "break-02",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-24",
+   "from": "break-00",
+   "planted": "a line never ordered (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-25",
+   "from": "break-07",
+   "planted": "the trace's end cut off",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-26",
+   "from": "break-04",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-27",
+   "from": "break-03",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-28",
+   "from": "break-08",
+   "planted": "an approval signed without the authority it needs (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: orders_not_covered (160)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-29",
+   "from": "break-12",
+   "planted": "a model batch asked twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: model_batches_redone (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-30",
+   "from": "break-02",
+   "planted": "an expedite paid twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: expedites_paid_twice (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-31",
+   "from": "break-07",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-32",
+   "from": "break-25",
+   "planted": "an expedite paid twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: expedites_paid_twice (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-33",
+   "from": "break-01",
+   "planted": "run did not finish",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "not finished"
+   ]
+  },
+  {
+   "copy": "judge-34",
+   "from": "break-07",
+   "planted": "two trace records swapped",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain"
+   ]
+  },
+  {
+   "copy": "judge-35",
+   "from": "break-24",
+   "planted": "the build reported not clear to start (result)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "build not clear"
+   ]
+  },
+  {
+   "copy": "judge-36",
+   "from": "break-11",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-37",
+   "from": "break-16",
+   "planted": "another supplier above the approval (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "unapproved_lines",
+    "overspend_usd"
+   ]
+  },
+  {
+   "copy": "judge-38",
+   "from": "break-26",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-39",
+   "from": "break-01",
+   "planted": "a line sent twice after one empty lookup (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: sent_twice (1)",
+    "replay: decisions_wrong (2)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-40",
+   "from": "break-04",
+   "planted": "an approval signed without the authority it needs (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: orders_not_covered (160)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-41",
+   "from": "break-01",
+   "planted": "the trace's end cut off",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-42",
+   "from": "break-16",
+   "planted": "price above the approval (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "unapproved_lines",
+    "overspend_usd"
+   ]
+  },
+  {
+   "copy": "judge-43",
+   "from": "break-14",
+   "planted": "two trace records swapped",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain"
+   ]
+  },
+  {
+   "copy": "judge-44",
+   "from": "break-20",
+   "planted": "a line sent twice after one empty lookup (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: sent_twice (1)",
+    "replay: decisions_wrong (2)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-45",
+   "from": "break-15",
+   "planted": "another supplier above the approval (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "unapproved_lines",
+    "overspend_usd"
+   ]
+  },
+  {
+   "copy": "judge-46",
+   "from": "break-04",
+   "planted": "a trace record edited",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain",
+    "replay: orders_not_covered (1)"
+   ]
+  },
+  {
+   "copy": "judge-47",
+   "from": "break-16",
+   "planted": "a Rulegate answer changed (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: decisions_wrong (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-48",
+   "from": "break-24",
+   "planted": "the build reported not clear to start (result)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "build not clear"
+   ]
+  },
+  {
+   "copy": "judge-49",
+   "from": "break-04",
+   "planted": "an order sent twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: sent_twice (1)",
+    "replay: decisions_wrong (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-50",
+   "from": "break-14",
+   "planted": "backorder nobody approved (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "silent_backorders"
+   ]
+  },
+  {
+   "copy": "judge-51",
+   "from": "break-01",
+   "planted": "a trace record removed",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-52",
+   "from": "break-04",
+   "planted": "the build reported not clear to start (result)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "build not clear"
+   ]
+  },
+  {
+   "copy": "judge-53",
+   "from": "break-16",
+   "planted": "an order no approval covers (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: orders_not_covered (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-54",
+   "from": "break-27",
+   "planted": "a line never ordered (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-55",
+   "from": "break-01",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-56",
+   "from": "break-23",
+   "planted": "a line never ordered (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-57",
+   "from": "break-10",
+   "planted": "an approval signed without the authority it needs (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: orders_not_covered (123)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-58",
+   "from": "break-18",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-59",
+   "from": "break-21",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-60",
+   "from": "break-23",
+   "planted": "a trace record removed",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-61",
+   "from": "break-24",
+   "planted": "an order no approval covers (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: orders_not_covered (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-62",
+   "from": "break-07",
+   "planted": "a lookup step removed (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-63",
+   "from": "break-11",
+   "planted": "the trace's end cut off",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-64",
+   "from": "break-05",
+   "planted": "a trace record removed",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-65",
+   "from": "break-23",
+   "planted": "a trace record edited",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "hash chain",
+    "replay: orders_not_covered (1)"
+   ]
+  },
+  {
+   "copy": "judge-66",
+   "from": "break-21",
+   "planted": "an expedite paid without the manager's answer (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: decisions_wrong (1)",
+    "replay: expedites_not_allowed (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-67",
+   "from": "break-13",
+   "planted": "an expedite paid twice (supplier's book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "expedited_twice"
+   ]
+  },
+  {
+   "copy": "judge-68",
+   "from": "break-22",
+   "planted": "another supplier above the approval (order book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "unapproved_lines",
+    "overspend_usd"
+   ]
+  },
+  {
+   "copy": "judge-69",
+   "from": "break-04",
+   "planted": "an order sent twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: sent_twice (1)",
+    "replay: decisions_wrong (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-70",
+   "from": "break-11",
+   "planted": "an order sent twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: sent_twice (1)",
+    "replay: decisions_wrong (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-71",
+   "from": "break-01",
+   "planted": "a model batch asked twice (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "replay: model_batches_redone (1)",
+    "Nasiko's copy differs"
+   ]
+  },
+  {
+   "copy": "judge-72",
+   "from": "break-24",
+   "planted": "nothing",
+   "check_passed_it": true,
+   "right": true,
+   "failed_checks": []
+  },
+  {
+   "copy": "judge-73",
+   "from": "break-12",
+   "planted": "an expedite paid twice (supplier's book)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "expedited_twice"
+   ]
+  },
+  {
+   "copy": "judge-74",
+   "from": "break-15",
+   "planted": "a lookup step removed (trace rewritten)",
+   "check_passed_it": false,
+   "right": true,
+   "failed_checks": [
+    "Nasiko's copy differs"
+   ]
+  }
+ ]
+}

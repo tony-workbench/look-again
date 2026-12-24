@@ -1,0 +1,12 @@
+# Every change needs the owner. The lines below name the files where a mistake reaches further than this repository's
+# code, so a change to one of them is looked at on its own: what CI runs, what is published, what is spent, the rules.
+*                       @tony-workbench
+/.github/               @tony-workbench
+/hooks/                 @tony-workbench
+/scripts/               @tony-workbench
+/policy/                @tony-workbench
+/lookagain/rules.py     @tony-workbench
+/requirements*.txt      @tony-workbench
+/constraints.txt        @tony-workbench
+/uv.lock                @tony-workbench
+/package-lock.json      @tony-workbench

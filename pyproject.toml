@@ -1,0 +1,40 @@
+# One project for uv: `uv sync --locked` installs exactly uv.lock into .venv. The pip way is requirements.txt with
+# constraints.txt; tests/test_tool_pins.py keeps the two the same.
+[project]
+name = "look-again"
+version = "1.0.0"
+description = "A purchasing agent that finishes the same order after a crash, without ordering anything twice"
+readme = "README.md"
+license = "LicenseRef-PolyForm-Strict-1.0.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11,<3.14"  # crewai does not install on 3.14
+dependencies = [
+    "crewai==1.15.50",
+    "dapr==1.19.0",
+    "fastapi==0.165.2",
+    "httpx==0.28.1",
+    "neo4j==6.4.1",
+    "pytest==9.2.0",
+    "rulegate",
+    "uvicorn==0.54.0",
+]
+
+[project.urls]
+Repository = "https://github.com/tony-workbench/look-again"
+Demo = "https://tony-workbench.github.io/look-again/demo/"
+
+[dependency-groups]
+# The checking tools. requirements-dev.txt is the same list with hashes, for pip:
+#   uv export --only-group dev --no-header --no-annotate -o requirements-dev.txt
+dev = [
+    "pip-audit==2.9.0",
+    "pyright==1.1.414",
+    "ruff==0.17.7",
+    "shellcheck-py==0.12.0.1",
+]
+
+[tool.uv]
+package = false
+default-groups = []
+[tool.uv.sources]
+rulegate = { git = "https://github.com/tony-workbench/rulegate", rev = "8379e1dcc8f2fcf8ceb22920d464080017139cf1" }

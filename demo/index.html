@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-co2dHTHZQSh9ICmaPASu9M0t/ceugVrDSf18hwhT5ww='; img-src 'self' data:; style-src 'self' 'unsafe-inline'; media-src 'self' https://tony-workbench.github.io; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="description" content="Order a parts list from simulated suppliers in your browser, pull the plug halfway, and see it pick up without ordering anything twice.">
+<meta name="theme-color" content="#EEF1F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15191D" media="(prefers-color-scheme: dark)">
+<title>Look Again: purchasing agent demo, in the browser</title>
+<meta name="page-version" content="6d9ab136">
+<link rel="canonical" href="https://tony-workbench.github.io/look-again/demo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Look Again: purchasing agent demo, in the browser">
+<meta property="og:description" content="Order a parts list from simulated suppliers in your browser, pull the plug halfway, and see it pick up without ordering anything twice.">
+<meta property="og:url" content="https://tony-workbench.github.io/look-again/demo/">
+<meta property="og:image" content="https://tony-workbench.github.io/look-again/docs/img/look-again.png">
+<meta property="og:image:alt" content="The power went out mid-order. Look Again asked the supplier, who already had the order, so the second order, $9,000, was not sent.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="importmap">{"imports":{"./shared/card.js":"./shared/card.js?v=ad8606f1","./shared/pieces.js":"./shared/pieces.js?v=77bf924c","./shared/ui.js":"./shared/ui.js?v=d1c55d6e","./try/bike.js":"./try/bike.js?v=fa685866","./try/content.js":"./try/content.js?v=e2a52db6","./try/format.js":"./try/format.js?v=f1fa6139","./try/journal.js":"./try/journal.js?v=4a74cfc6","./try/letters.js":"./try/letters.js?v=b61f5b0d","./try/offers.js":"./try/offers.js?v=98e5ff81","./try/order.js":"./try/order.js?v=ac5246a0","./try/parts-list.js":"./try/parts-list.js?v=11b6bd28"}}</script>
+<link rel="stylesheet" href="shared/tokens.css?v=550c0d65">
+<link rel="stylesheet" href="shared/card.css?v=4a5f000d">
+<link rel="stylesheet" href="style.css?v=9518c726">
+<link rel="stylesheet" href="try.css?v=652caee2">
+<link rel="stylesheet" href="hero.css?v=5440bf32">
+</head>
+<body class="try">
+<a class="skip" href="#main">Skip to the content</a>
+<header>
+  <a class="brand" href="index.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><b>Look Again</b></a><span class="tagline">buys the parts for your build</span>
+  <ol class="stages" id="stages" aria-label="Steps"></ol>
+  <button id="restart" class="quiet">Start over</button>
+</header>
+<main id="main" tabindex="-1" class="trymain" data-stage="parts">
+<section class="hero" id="hero" aria-labelledby="heroTitle">
+  <h1 id="heroTitle">The power went out mid-order. <br>Look Again asked before reordering.</h1>
+  <div class="scene play" id="scene">
+    <div class="who" id="pc"><div class="lap"><div class="lid"><img src="img/parts/bike.webp" alt="" width="1800" height="1004"><span>500 e-bikes to build</span></div><div class="foot"></div></div><p>Your computer</p></div>
+    <div class="thread">
+      <p class="say k" style="--at:.3s">Order 500 e-bike screens</p>
+      <p class="cut k" style="--at:1.7s"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 5 13h6l-1 9 8-12h-6z"/></svg>Power cut. No reply.</p>
+      <p class="say ask k" style="--at:3.3s">Did you already get my order?</p>
+      <p class="say yes k" style="--at:4.5s">Yes. We have it.</p>
+    </div>
+    <div class="who supplier">
+      <div class="box k" style="--at:.9s"><div class="lab"><svg viewBox="0 0 48 36" width="48" height="36" aria-hidden="true"><rect x="2" y="2" width="44" height="32" rx="6" fill="#14171a"/><path d="M10 24a14 14 0 0 1 28 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="m24 24 7-8" stroke="#ffcc00" stroke-width="4" stroke-linecap="round"/></svg><b>500 screens</b></div></div>
+      <div class="ghostbox k" style="--at:5.4s"><span>No 2nd order</span><b>$9,000</b><span>saved</span></div>
+      <p>Supplier</p>
+    </div>
+  </div>
+  <div class="heroact"><button class="primary" id="sample">Try it: cut the power yourself</button><button class="link" id="ownList">My own parts list</button><button class="link" id="again">Play again</button><a class="link" href="watch.html">Watch film</a><p class="src">Above: a recorded run, simulated supplier</p><p class="othertab" id="otherTab" role="alert"></p></div>
+</section>
+  <section class="stage" aria-label="Parts list">
+    <div id="stageBody"></div>
+    <div class="bike" id="bike" hidden></div>
+    <div class="grid" id="grid" role="group" aria-label="Parts lines"></div>
+    <label class="openline" id="pickLine" hidden>Open a line <select id="pick"></select></label>
+    <p class="legend" id="legend"></p>
+    <div id="detailBelow"></div>
+  </section>
+  <aside class="side">
+    <div class="message" role="status" aria-label="Where the order is"><span class="status" id="status"></span>
+    <h1 id="title" tabindex="-1"></h1></div>
+    <p class="big" id="big"></p>
+    <div id="card"></div>
+    <div class="act" id="act"></div>
+    <p class="notsaved" id="notice" role="alert"></p>
+    <div id="detail"></div>
+    <details class="log"><summary>What it remembers</summary><ol id="log"></ol></details>
+  </aside>
+</main>
+<script src="try/early.js"></script>
+<div class="off" id="off" role="alert" hidden><p><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 5 13h6l-1 9 8-12h-6z"/></svg><b>Power cut</b><span>The order is out. No reply came back.</span></p></div>
+<footer class="simnote"><span>Suppliers, prices and stock are simulated. Your order is saved on this device.</span><nav aria-label="More"><a href="walkthrough.html">Recorded run</a><a href="live.html#workflow">Under the hood</a><a href="watch.html">Film</a></nav></footer>
+<script type="module" src="try.js?v=55157515"></script>
+</body>
+</html>
